@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-09T08:25:00+11:00",
- "last_result": "No new incidents",
+ "last_checked": "2026-12-09T08:30:00+11:00",
+ "last_result": "1 new (DoorDash)",
  "incidents": [
   {
    "id": "2026-12-08-australia-post",
@@ -17,6 +17,22 @@
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
    "updated_at": "2026-12-08T22:35:00+11:00"
+  },
+  {
+   "id": "2026-12-04-doordash",
+   "disclosed": "2026-12-04",
+   "org": "DoorDash (US, Canada, Australia, NZ)",
+   "sector": "Food delivery",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed; customers in Australia and NZ included",
+   "data_exposed": "Names, email addresses, phone numbers and delivery addresses, taken between 22 Oct and 25 Nov using automated AI tools. No passwords, payment cards or government IDs.",
+   "action": "Expect convincing phishing texts, emails and calls quoting your real address or order details. Don't click links in 'DoorDash' messages about refunds or account problems; open the app directly. Attackers increasingly use AI to find weaknesses, so keep public-facing systems patched.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14534-bad-delivery-doordash-confirms-ai-powered-cyber-attack",
+   "status": "Confirmed",
+   "added_at": "2026-12-09T08:30:00+11:00",
+   "updated_at": "2026-12-09T08:30:00+11:00"
   },
   {
    "id": "2026-12-04-woolworths",
