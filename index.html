@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HACKED // Australian Breach Watch by Sterling IT</title>
+<meta name="description" content="Live tracker of data breaches and cyber incidents affecting Australians, with plain-English advice on what to do. Updated every 2 hours by Sterling IT.">
+<meta property="og:title" content="HACKED // Australian Breach Watch">
+<meta property="og:description" content="Data breaches affecting Australians, what was taken, and what to do. Updated every 2 hours by Sterling IT.">
+<meta property="og:url" content="https://hacked.sterlingit.com.au/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#020a04">
+<style>
+:root { --g: #00ff41; --g2: #00b32c; --dim: #0a7a2a; --red: #ff2a3d; --amb: #ffb000; --bg: #020a04; --ink: #9dffb4; --hi: #d6ffe0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--g); }
+body { font-family: "Share Tech Mono", "VT323", "OCR A Std", "Lucida Console", "Courier New", ui-monospace, monospace; text-shadow: 0 0 6px rgba(0,255,65,.5); line-height: 1.45; }
+#rain { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: .5; pointer-events: none; }
+.scan { position: fixed; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(2,10,4,.1) 0%, rgba(2,10,4,.85) 80%), repeating-linear-gradient(0deg, rgba(0,0,0,.35) 0 1px, transparent 1px 3px); }
+main { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; padding: 28px clamp(14px, 4vw, 40px) 48px; display: flex; flex-direction: column; gap: 26px; }
+a { color: var(--g); }
+.boot { margin: 0; font-size: 12px; color: var(--g2); letter-spacing: .08em; }
+h1 { margin: 6px 0 0; font-weight: 400; font-size: clamp(34px, 8vw, 72px); letter-spacing: .14em; line-height: 1; text-transform: uppercase; }
+h1 .gl { display: inline-block; }
+h1 .cur { display: inline-block; width: .5em; height: .85em; margin-left: .12em; background: var(--g); vertical-align: -0.06em; box-shadow: 0 0 12px var(--g); }
+.sub { margin: 10px 0 0; color: var(--g2); font-size: clamp(14px, 2vw, 17px); }
+.sub::before, .take::before { content: "> "; color: var(--g); }
+.take { margin: 0; font-size: clamp(15px, 2.2vw, 18px); padding: 14px 16px; border-left: 3px solid var(--g); background: rgba(0,255,65,.06); color: var(--hi); }
+.take b { font-weight: 400; color: #fff; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+.card { position: relative; background: rgba(0,20,6,.78); border: 1px solid var(--dim); padding: 16px; box-shadow: 0 0 18px rgba(0,255,65,.12);
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px)); }
+.label { margin: 0 0 8px; color: var(--g2); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+.label::before { content: "[ "; } .label::after { content: " ]"; }
+.big { margin: 0; font-size: clamp(30px, 5vw, 44px); color: #c6ffd3; text-shadow: 0 0 10px rgba(0,255,65,.8); font-variant-numeric: tabular-nums; }
+.big.bad { color: var(--red); text-shadow: 0 0 12px rgba(255,42,61,.9); }
+.big.small { font-size: clamp(20px, 3vw, 26px); }
+.note { margin: 6px 0 0; color: var(--dim); font-size: 11px; text-shadow: none; }
+h2 { margin: 0; font-weight: 400; font-size: 17px; letter-spacing: .2em; text-transform: uppercase; }
+h2::before { content: "// "; color: var(--g2); }
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+.seg { display: inline-flex; border: 1px solid var(--dim); }
+.seg button { font: inherit; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: transparent; color: var(--g2); border: 0; padding: 7px 13px; cursor: pointer; text-shadow: inherit; }
+.seg button + button { border-left: 1px solid var(--dim); }
+.seg button[aria-pressed="true"] { background: var(--g); color: var(--bg); text-shadow: none; }
+.list { display: grid; gap: 14px; }
+.inc { background: rgba(0,14,4,.85); border: 1px solid var(--dim); border-left: 4px solid var(--g2); padding: 16px 18px; box-shadow: 0 0 16px rgba(0,255,65,.08); }
+.inc.critical { border-left-color: var(--red); }
+.inc.high { border-left-color: var(--amb); }
+.inc-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
+.org { font-size: 20px; color: var(--hi); }
+.meta { color: var(--g2); font-size: 12px; }
+.pill { display: inline-block; padding: 1px 8px; border: 1px solid currentColor; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+.pill.critical { color: var(--red); background: rgba(255,42,61,.12); text-shadow: 0 0 8px rgba(255,42,61,.9); }
+.pill.high { color: var(--amb); }
+.pill.medium { color: var(--g); }
+.pill.low { color: var(--dim); text-shadow: none; }
+.new { background: var(--red); color: var(--bg); text-shadow: none; font-size: 10px; padding: 0 6px; letter-spacing: .1em; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 24px; margin-top: 12px; }
+.k { margin: 0 0 3px; color: var(--g2); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.v { margin: 0; color: var(--ink); font-size: 14px; }
+.src { margin: 12px 0 0; font-size: 12px; color: var(--g2); }
+.empty { padding: 20px; border: 1px dashed var(--dim); color: var(--g2); }
+.tips ol { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; color: var(--ink); }
+.tips b { color: var(--hi); font-weight: 400; }
+.cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; border: 1px solid var(--g); background: rgba(0,255,65,.08); padding: 18px 20px; }
+.cta p { margin: 0; color: var(--hi); }
+.btn { display: inline-block; padding: 10px 18px; background: var(--g); color: var(--bg); text-decoration: none; text-shadow: none; letter-spacing: .1em; text-transform: uppercase; font-size: 14px; }
+.btn:hover { background: #fff; }
+footer { color: var(--dim); font-size: 12px; text-shadow: none; border-top: 1px dashed var(--dim); padding-top: 14px; }
+footer p { margin: 0 0 8px; }
+footer a { color: var(--g2); }
+@media (prefers-reduced-motion: no-preference) {
+  h1 .cur { animation: blink 1s steps(1) infinite; }
+  h1 .gl { animation: glitch 6s infinite; }
+  .pill.critical, .big.bad { animation: pulse 1.4s ease-in-out infinite; }
+}
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes pulse { 50% { opacity: .55; } }
+@keyframes glitch {
+  0%, 92%, 100% { transform: none; text-shadow: 0 0 6px rgba(0,255,65,.5); }
+  93% { transform: translate(2px,-1px) skewX(-8deg); text-shadow: -3px 0 var(--red), 3px 0 #00e5ff; }
+  95% { transform: translate(-2px,1px); text-shadow: 3px 0 var(--red), -3px 0 #00e5ff; }
+  97% { transform: none; }
+}
+.count { position: absolute; top: 0; right: 0; text-align: right; border: 1px solid var(--dim); background: rgba(0,20,6,.85); padding: 8px 12px; box-shadow: 0 0 14px rgba(0,255,65,.15); }
+.count-l { display: block; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--g2); }
+.count-v { display: block; font-size: 24px; color: var(--hi); font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+header { position: relative; padding-right: 170px; }
+@media (max-width: 640px) { header { padding-right: 0; } .count { position: static; display: inline-block; margin-bottom: 12px; text-align: left; } }
+@media print { #rain, .scan, .seg { display: none; } body { background: #fff; } * { color: #000 !important; text-shadow: none !important; background: none !important; } }
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<div class="scan" aria-hidden="true"></div>
+<main>
+  <header>
+    <div class="count" aria-live="off"><span class="count-l">Next scan in</span><span class="count-v" id="countdown">--:--:--</span></div>
+    <p class="boot">STERLING IT // THREAT INTELLIGENCE FEED :: LINK SECURE :: SCAN INTERVAL 120 MIN</p>
+    <h1><span class="gl">Hacked</span><span class="cur" aria-hidden="true"></span></h1>
+    <p class="sub">Australian Breach Watch: data breaches and cyber incidents affecting Australians, what was taken, and what to do about it. Updated every 2 hours.</p>
+  </header>
+
+  <p class="take" id="take">Loading the latest feed…</p>
+
+  <section class="tiles" aria-label="Summary">
+    <div class="card"><p class="label">Incidents disclosed</p><p class="big" id="k-count">—</p><p class="note">Last 7 days</p></div>
+    <div class="card"><p class="label">Major incidents</p><p class="big" id="k-major">—</p><p class="note">Last 7 days, rated Critical</p></div>
+    <div class="card"><p class="label">Records exposed (approx.)</p><p class="big" id="k-records">—</p><p class="note">Last 7 days, where disclosed</p></div>
+    <div class="card"><p class="label">Last checked</p><p class="big small" id="k-checked">—</p><p class="note">Sydney time</p></div>
+  </section>
+
+  <section class="tips" aria-labelledby="tips-h">
+    <div class="head"><h2 id="tips-h">Protect yourself now</h2></div>
+    <ol>
+      <li><b>Don't click links in unexpected texts or emails</b>, even if they look like Woolworths, Australia Post or your bank. Open the official app or type the address yourself.</li>
+      <li><b>Treat calls asking for a code, password, payment or remote access as a scam</b> until proven otherwise. Hang up and call back on a number you look up yourself.</li>
+      <li><b>Verify any change of bank details by phone</b>, on a number you already have, never one in the email.</li>
+      <li><b>Turn on multi-factor authentication</b> for email, banking and accounting systems.</li>
+      <li><b>Ask your mobile carrier for a port-out PIN</b> to stop criminals hijacking your number.</li>
+      <li><b>If your identity has been misused</b>, contact IDCARE (free) on 1800 595 160 and report scams at <a href="https://www.scamwatch.gov.au/" rel="noopener">scamwatch.gov.au</a>.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="inc-h">
+    <div class="head">
+      <h2 id="inc-h">Incident feed</h2>
+      <div class="seg" role="group" aria-label="Time window">
+        <button type="button" data-win="7" aria-pressed="false">7 days</button>
+        <button type="button" data-win="30" aria-pressed="true">30 days</button>
+        <button type="button" data-win="all" aria-pressed="false">All</button>
+      </div>
+    </div>
+    <div class="list" id="list"><div class="empty">Loading incidents…</div></div>
+  </section>
+
+  <section class="cta">
+    <p>Worried about your business? Sterling IT has been protecting Australian businesses since 1995.</p>
+    <a class="btn" href="tel:+61280006666">Call 02 8000 6666</a>
+  </section>
+
+  <footer>
+    <p><b>General information only.</b> This page summarises publicly reported incidents and offers general guidance. It is not advice for your specific circumstances. Figures are as reported by the organisation involved or reputable media at the time of each check and may change as investigations continue. Always follow official advice from the affected organisation.</p>
+    <p>Severity: Critical = about 1M+ Australians affected, ID/health/financial/login data exposed at scale, or a flaw actively exploited in widely used business systems. High = sensitive data for a smaller group, or a large contact-details breach. Medium = limited personal data, or a global breach that includes Australians. Low = under investigation, no evidence of data taken.</p>
+    <p>© Sterling IT · Unit G.07, 25 Solent Circuit, Norwest NSW 2153 · <a href="https://sterlingit.com.au/">sterlingit.com.au</a> · 02 8000 6666</p>
+  </footer>
+</main>
+
+<script>
+(() => {
+  // Matrix rain
+  const cv = document.getElementById('rain');
+  const ctx = cv.getContext('2d');
+  const glyphs = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン0123456789ABCDEF<>/$#%';
+  const size = 16;
+  let w = 0, h = 0, drops = [], last = 0;
+  const fit = () => {
+    const dpr = window.devicePixelRatio || 1;
+    w = window.innerWidth; h = window.innerHeight;
+    cv.width = Math.floor(w * dpr); cv.height = Math.floor(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.ceil(w / size);
+    drops = Array.from({ length: n }, (_, i) => drops[i] ?? Math.floor(Math.random() * -h / size));
+    ctx.fillStyle = '#020a04'; ctx.fillRect(0, 0, w, h);
+  };
+  const step = () => {
+    ctx.fillStyle = 'rgba(2,10,4,0.08)'; ctx.fillRect(0, 0, w, h);
+    ctx.font = size + 'px monospace';
+    for (let i = 0; i < drops.length; i++) {
+      ctx.fillStyle = Math.random() > 0.975 ? '#d6ffe0' : '#00ff41';
+      ctx.fillText(glyphs[Math.floor(Math.random() * glyphs.length)], i * size, drops[i] * size);
+      if (drops[i] * size > h && Math.random() > 0.975) drops[i] = 0;
+      drops[i]++;
+    }
+  };
+  fit(); window.addEventListener('resize', fit);
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { for (let k = 0; k < 80; k++) step(); }
+  else { const loop = (t) => { requestAnimationFrame(loop); if (t - last < 55) return; last = t; step(); }; requestAnimationFrame(loop); }
+
+  // Feed
+  let data = null, win = '30';
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const endOfDay = (d) => new Date(String(d) + 'T23:59:59+11:00').getTime();
+  const fmtDate = (d) => { const x = new Date(String(d) + 'T00:00:00Z'); return isNaN(x) ? String(d) : x.toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }); };
+  const short = (n) => n >= 1e9 ? (n / 1e9).toFixed(1).replace(/\.0$/, '') + 'B' : n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'K' : String(n);
+
+  const summary = () => {
+    const now = Date.now(), inc = data.incidents || [];
+    const recent = inc.filter((r) => endOfDay(r.disclosed) >= now - 7 * 86400000);
+    const major = recent.filter((r) => String(r.severity).toLowerCase() === 'critical').length;
+    const records = recent.reduce((s, r) => s + (Number(r.affected) || 0), 0);
+    $('k-count').textContent = recent.length;
+    $('k-major').textContent = major; $('k-major').classList.toggle('bad', major > 0);
+    $('k-records').textContent = records ? short(records) : '0';
+    const lc = new Date(data.last_checked);
+    $('k-checked').textContent = isNaN(lc) ? '—' : lc.toLocaleString('en-AU', { timeZone: 'Australia/Sydney', weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+    const latest = inc.slice().sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)))[0];
+    const t = $('take'); t.replaceChildren();
+    t.append('In the last 7 days, ', el('b', null, String(recent.length)), recent.length === 1 ? ' incident affecting Australians was disclosed, ' : ' incidents affecting Australians were disclosed, ', el('b', null, String(major)), ' of them major.');
+    if (latest) t.append(' Latest: ', el('b', null, String(latest.org)), '.');
+  };
+
+  const render = () => {
+    const list = $('list'); list.replaceChildren();
+    const now = Date.now();
+    const rows = (data.incidents || []).filter((r) => win === 'all' || endOfDay(r.disclosed) >= now - Number(win) * 86400000)
+      .sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)) || String(a.org).localeCompare(String(b.org)));
+    if (!rows.length) { list.append(el('div', 'empty', 'No incidents in this window.')); return; }
+    for (const r of rows) {
+      const sev = String(r.severity || '').toLowerCase();
+      const card = el('article', 'inc ' + sev);
+      const top = el('div', 'inc-top');
+      top.append(el('span', 'org', String(r.org || '')), el('span', 'pill ' + sev, String(r.severity || '')));
+      const added = new Date(r.added_at);
+      if (!isNaN(added) && now - added.getTime() < 24 * 3600000) top.append(el('span', 'new', 'NEW'));
+      top.append(el('span', 'meta', 'Disclosed ' + fmtDate(r.disclosed) + (r.sector ? ' · ' + r.sector : '') + (r.status ? ' · ' + r.status : '')));
+      const g = el('div', 'grid2');
+      const kv = (k, v) => { const d = el('div'); d.append(el('p', 'k', k), el('p', 'v', v)); g.append(d); };
+      kv('Affected', String(r.affected_note || 'Not disclosed'));
+      kv('Data exposed', String(r.data_exposed || ''));
+      kv('Risk and what to do', String(r.action || ''));
+      card.append(top, g);
+      const url = String(r.source_url || '');
+      if (/^https?:\/\//.test(url)) {
+        const p = el('p', 'src', 'Source: ');
+        const a = el('a', null, String(r.source_name || 'link')); a.href = url; a.target = '_blank'; a.rel = 'noopener nofollow';
+        p.append(a); card.append(p);
+      }
+      list.append(card);
+    }
+  };
+
+  document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => {
+    win = b.dataset.win;
+    document.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    if (data) render();
+  }));
+
+  const load = () => fetch('incidents.json?t=' + Date.now(), { cache: 'no-store' })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((j) => { data = j; summary(); render(); })
+    .catch(() => { if (!data) { $('list').replaceChildren(el('div', 'empty', 'The incident feed could not be loaded. Please refresh in a moment.')); $('take').textContent = 'Feed temporarily unavailable.'; } });
+  load();
+  setInterval(load, 10 * 60 * 1000);
+
+  // Countdown to next scheduled scan (00:30, 02:30, ... Sydney time)
+  const tz = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', hour: 'numeric', minute: 'numeric', second: 'numeric', hourCycle: 'h23' });
+  const tick = () => {
+    const parts = Object.fromEntries(tz.formatToParts(new Date()).map((x) => [x.type, x.value]));
+    const secs = (+parts.hour % 24) * 3600 + (+parts.minute) * 60 + (+parts.second);
+    let next = 1800; while (next <= secs) next += 7200;
+    const d = next - secs;
+    const pad = (n) => String(n).padStart(2, '0');
+    document.getElementById('countdown').textContent = pad(Math.floor(d / 3600)) + ':' + pad(Math.floor(d % 3600 / 60)) + ':' + pad(d % 60);
+    if (d === 7200 - 300) load();
+  };
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
