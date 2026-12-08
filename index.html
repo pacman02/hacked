@@ -131,9 +131,9 @@ footer a { color: var(--g2); }
   <p class="take" id="take">Loading the latest feed…</p>
 
   <section class="tiles" aria-label="Summary">
-    <div class="card"><p class="label">Incidents disclosed</p><p class="big" id="k-count">—</p><p class="note">Last 7 days</p></div>
-    <div class="card"><p class="label">Major incidents</p><p class="big" id="k-major">—</p><p class="note">Last 7 days, rated Critical</p></div>
-    <div class="card"><p class="label">Records exposed (approx.)</p><p class="big" id="k-records">—</p><p class="note">Last 7 days, where disclosed</p></div>
+    <div class="card"><p class="label">Incidents disclosed</p><p class="big" id="k-count">—</p><p class="note">Last 14 days</p></div>
+    <div class="card"><p class="label">Major incidents</p><p class="big" id="k-major">—</p><p class="note">Last 14 days, rated Critical</p></div>
+    <div class="card"><p class="label">Records exposed (approx.)</p><p class="big" id="k-records">—</p><p class="note">Last 14 days, where disclosed</p></div>
     <div class="card"><p class="label">Last checked</p><p class="big small" id="k-checked">—</p><p class="note" id="k-result">Sydney time</p></div>
   </section>
 
@@ -141,7 +141,7 @@ footer a { color: var(--g2); }
     <div class="head">
       <h2 id="inc-h">Incidents</h2>
       <div class="seg" role="group" aria-label="Time window">
-        <button type="button" data-win="7" aria-pressed="false">7 days</button>
+        <button type="button" data-win="14" aria-pressed="false">14 days</button>
         <button type="button" data-win="30" aria-pressed="true">30 days</button>
         <button type="button" data-win="all" aria-pressed="false">All</button>
       </div>
@@ -222,7 +222,7 @@ footer a { color: var(--g2); }
 
   const summary = () => {
     const now = Date.now(), inc = data.incidents || [];
-    const recent = inc.filter((r) => endOfDay(r.disclosed) >= now - 7 * 86400000);
+    const recent = inc.filter((r) => endOfDay(r.disclosed) >= now - 14 * 86400000);
     const major = recent.filter((r) => String(r.severity).toLowerCase() === 'critical').length;
     const records = recent.reduce((s, r) => s + (Number(r.affected) || 0), 0);
     $('k-count').textContent = recent.length;
@@ -233,7 +233,7 @@ footer a { color: var(--g2); }
     $('k-result').textContent = data.last_result ? String(data.last_result) : 'Sydney time';
     const latest = inc.slice().sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)))[0];
     const t = $('take'); t.replaceChildren();
-    t.append('In the last 7 days, ', el('b', null, String(recent.length)), recent.length === 1 ? ' incident was disclosed, ' : ' incidents were disclosed, ', el('b', null, String(major)), ' of them major.');
+    t.append('In the last 14 days, ', el('b', null, String(recent.length)), recent.length === 1 ? ' incident was disclosed, ' : ' incidents were disclosed, ', el('b', null, String(major)), ' of them major.');
     if (latest) t.append(' Most recent: ', el('b', null, String(latest.org)), '.');
   };
 
