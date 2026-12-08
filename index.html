@@ -12,67 +12,95 @@
 <meta name="theme-color" content="#020a04">
 <style>
 :root { --g: #00ff41; --g2: #00b32c; --dim: #0a7a2a; --red: #ff2a3d; --amb: #ffb000; --bg: #020a04; --ink: #9dffb4; --hi: #d6ffe0; }
-* { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--g); }
-body { font-family: "Share Tech Mono", "VT323", "OCR A Std", "Lucida Console", "Courier New", ui-monospace, monospace; text-shadow: 0 0 6px rgba(0,255,65,.5); line-height: 1.45; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--g); overflow-x: hidden; }
+body { font-family: "Share Tech Mono", "VT323", "OCR A Std", "Lucida Console", "Courier New", ui-monospace, monospace; text-shadow: 0 0 6px rgba(0,255,65,.5); line-height: 1.4; }
 #rain { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: .5; pointer-events: none; }
 .scan { position: fixed; inset: 0; z-index: 1; pointer-events: none;
   background: radial-gradient(ellipse at center, rgba(2,10,4,.1) 0%, rgba(2,10,4,.85) 80%), repeating-linear-gradient(0deg, rgba(0,0,0,.35) 0 1px, transparent 1px 3px); }
-main { position: relative; z-index: 2; max-width: 1500px; margin: 0 auto; padding: 18px clamp(12px, 3vw, 32px) 32px; display: flex; flex-direction: column; gap: 16px; }
+main { position: relative; z-index: 2; width: 100%; padding: 16px clamp(12px, 2vw, 24px) 24px; display: flex; flex-direction: column; gap: 14px; }
+main > * { min-width: 0; }
 a { color: var(--g); }
-.boot { margin: 0; font-size: 12px; color: var(--g2); letter-spacing: .08em; }
-h1 { margin: 4px 0 0; font-weight: 400; font-size: clamp(30px, 6vw, 56px); letter-spacing: .14em; line-height: 1; text-transform: uppercase; }
+
+header { position: relative; padding-right: 160px; }
+.boot { margin: 0; font-size: 11px; color: var(--g2); letter-spacing: .08em; }
+h1 { margin: 2px 0 0; font-weight: 400; font-size: clamp(24px, 3.4vw, 38px); letter-spacing: .12em; line-height: 1.05; text-transform: uppercase; }
 h1 .gl { display: inline-block; }
 h1 .cur { display: inline-block; width: .5em; height: .85em; margin-left: .12em; background: var(--g); vertical-align: -0.06em; box-shadow: 0 0 12px var(--g); }
-.sub { margin: 6px 0 0; color: var(--g2); font-size: clamp(14px, 2vw, 17px); }
-.sub::before, .take::before { content: "> "; color: var(--g); }
-.take { margin: 0; font-size: clamp(14px, 1.8vw, 16px); padding: 10px 14px; border-left: 3px solid var(--g); background: rgba(0,255,65,.06); color: var(--hi); }
+.sub { margin: 4px 0 0; color: var(--g2); font-size: 12px; }
+.sub::before, .take::before, .showing::before { content: "> "; color: var(--g); }
+.count { position: absolute; top: 0; right: 0; text-align: right; border: 1px solid var(--dim); background: rgba(0,20,6,.85); padding: 6px 10px; box-shadow: 0 0 14px rgba(0,255,65,.15); }
+.count-l { display: block; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--g2); }
+.count-v { display: block; font-size: 20px; color: var(--hi); font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+
+.take { margin: 0; font-size: 14px; padding: 8px 12px; border-left: 3px solid var(--g); background: rgba(0,255,65,.06); color: var(--hi); }
 .take b { font-weight: 400; color: #fff; }
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
-.card { position: relative; background: rgba(0,20,6,.78); border: 1px solid var(--dim); padding: 16px; padding: 10px 12px; box-shadow: 0 0 18px rgba(0,255,65,.12);
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.card { position: relative; background: rgba(0,20,6,.78); border: 1px solid var(--dim); padding: 10px 12px; box-shadow: 0 0 18px rgba(0,255,65,.12);
   clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px)); }
-.label { margin: 0 0 8px; color: var(--g2); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+.card::after { content: ""; position: absolute; top: 0; right: 0; width: 20px; height: 20px; border-top: 1px solid var(--g); border-right: 1px solid var(--g); transform: translate(-1px, 1px); }
+.label { margin: 0 0 4px; color: var(--g2); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
 .label::before { content: "[ "; } .label::after { content: " ]"; }
-.big { margin: 0; font-size: clamp(24px, 3vw, 34px); color: #c6ffd3; text-shadow: 0 0 10px rgba(0,255,65,.8); font-variant-numeric: tabular-nums; }
+.big { margin: 0; font-size: clamp(22px, 2.6vw, 30px); color: #c6ffd3; text-shadow: 0 0 10px rgba(0,255,65,.8); font-variant-numeric: tabular-nums; }
 .big.bad { color: var(--red); text-shadow: 0 0 12px rgba(255,42,61,.9); }
-.big.small { font-size: clamp(20px, 3vw, 26px); }
-.note { margin: 6px 0 0; color: var(--dim); font-size: 11px; text-shadow: none; }
-h2 { margin: 0; font-weight: 400; font-size: 17px; letter-spacing: .2em; text-transform: uppercase; }
+.big.small { font-size: clamp(16px, 1.8vw, 20px); }
+.note { margin: 2px 0 0; color: var(--dim); font-size: 10px; text-shadow: none; }
+
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+h2 { margin: 0; font-weight: 400; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; }
 h2::before { content: "// "; color: var(--g2); }
-.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
 .seg { display: inline-flex; border: 1px solid var(--dim); }
-.seg button { font: inherit; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: transparent; color: var(--g2); border: 0; padding: 7px 13px; cursor: pointer; text-shadow: inherit; }
+.seg button { font: inherit; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: transparent; color: var(--g2); border: 0; padding: 6px 12px; cursor: pointer; text-shadow: inherit; }
 .seg button + button { border-left: 1px solid var(--dim); }
 .seg button[aria-pressed="true"] { background: var(--g); color: var(--bg); text-shadow: none; }
-.list { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); }
-.showing { margin: -4px 0 10px; font-size: 12px; color: var(--g2); }
-.showing::before { content: "> "; color: var(--g); }
-.inc { background: rgba(0,14,4,.85); border: 1px solid var(--dim); border-left: 4px solid var(--g2); padding: 12px 14px; box-shadow: 0 0 16px rgba(0,255,65,.08); }
-.inc.critical { border-left-color: var(--red); }
-.inc.high { border-left-color: var(--amb); }
-.inc-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
-.org { font-size: 18px; color: var(--hi); }
-.meta { color: var(--g2); font-size: 12px; }
-.pill { display: inline-block; padding: 1px 8px; border: 1px solid currentColor; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+.showing { margin: 6px 0; font-size: 12px; color: var(--g2); }
+
+.tablewrap { border: 1px solid var(--dim); background: rgba(0,14,4,.82); box-shadow: 0 0 20px rgba(0,255,65,.1); }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12.5px; line-height: 1.35; }
+th { text-align: left; font-weight: 400; color: var(--bg); background: var(--g2); text-shadow: none; letter-spacing: .12em; text-transform: uppercase; font-size: 10px; padding: 7px 8px; }
+td { padding: 8px; border-bottom: 1px dashed rgba(0,255,65,.22); vertical-align: top; color: var(--ink); overflow-wrap: anywhere; }
+tbody tr:hover td { background: rgba(0,255,65,.07); }
+tbody tr:last-child td { border-bottom: 0; }
+th:nth-child(1) { width: 8%; } th:nth-child(2) { width: 15%; } th:nth-child(3) { width: 9%; } th:nth-child(4) { width: 13%; }
+th:nth-child(5) { width: 23%; } th:nth-child(6) { width: 24%; } th:nth-child(7) { width: 8%; }
+td.date { color: var(--g2); }
+.org { color: var(--hi); }
+.sector { display: block; color: var(--dim); font-size: 11px; text-shadow: none; }
+.pill { display: inline-block; padding: 1px 5px; border: 1px solid currentColor; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
 .pill.critical { color: var(--red); background: rgba(255,42,61,.12); text-shadow: 0 0 8px rgba(255,42,61,.9); }
-.pill.high { color: var(--amb); }
+.pill.high { color: var(--amb); text-shadow: 0 0 8px rgba(255,176,0,.7); }
 .pill.medium { color: var(--g); }
 .pill.low { color: var(--dim); text-shadow: none; }
-.new { background: var(--red); color: var(--bg); text-shadow: none; font-size: 10px; padding: 0 6px; letter-spacing: .1em; }
-.grid2 { display: grid; grid-template-columns: 1fr; gap: 6px; margin-top: 8px; }
-.k { margin: 0 0 3px; color: var(--g2); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
-.v { margin: 0; color: var(--ink); font-size: 13px; }
-.src { margin: 8px 0 0; font-size: 12px; color: var(--g2); }
-.empty { padding: 20px; border: 1px dashed var(--dim); color: var(--g2); }
-.tips ol { margin: 0; padding-left: 1.4em; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 6px 28px; color: var(--ink); font-size: 14px; }
+.new { background: var(--red); color: var(--bg); text-shadow: none; font-size: 10px; padding: 0 5px; margin-left: 6px; letter-spacing: .1em; }
+td a { text-decoration: underline dotted; }
+.empty { padding: 16px; color: var(--g2); }
+
+.tips { border: 1px solid var(--dim); background: rgba(0,14,4,.82); padding: 10px 14px; }
+.tips h2 { margin-bottom: 8px; }
+.tips ol { margin: 0; padding-left: 1.4em; color: var(--ink); font-size: 13px; display: grid; gap: 4px; }
 .tips b { color: var(--hi); font-weight: 400; }
-.cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; border: 1px solid var(--g); background: rgba(0,255,65,.08); padding: 18px 20px; }
-.cta p { margin: 0; color: var(--hi); }
-.btn { display: inline-block; padding: 10px 18px; background: var(--g); color: var(--bg); text-decoration: none; text-shadow: none; letter-spacing: .1em; text-transform: uppercase; font-size: 14px; }
+.cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid var(--g); background: rgba(0,255,65,.08); padding: 12px 16px; }
+.cta p { margin: 0; color: var(--hi); font-size: 14px; }
+.btn { display: inline-block; padding: 8px 16px; background: var(--g); color: var(--bg); text-decoration: none; text-shadow: none; letter-spacing: .1em; text-transform: uppercase; font-size: 13px; }
 .btn:hover { background: #fff; }
-footer { color: var(--dim); font-size: 12px; text-shadow: none; border-top: 1px dashed var(--dim); padding-top: 14px; }
-footer p { margin: 0 0 8px; }
+footer { color: var(--dim); font-size: 11px; text-shadow: none; border-top: 1px dashed var(--dim); padding-top: 10px; }
+footer p { margin: 0 0 6px; }
 footer a { color: var(--g2); }
+
+/* Phones and narrow screens: each incident becomes a stacked block */
+@media (max-width: 820px) {
+  header { padding-right: 0; }
+  .count { position: static; display: inline-block; margin-bottom: 8px; text-align: left; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { display: none; }
+  tbody tr { border-bottom: 1px solid var(--dim); padding: 8px 4px; }
+  tbody tr:last-child { border-bottom: 0; }
+  td { border: 0; padding: 3px 8px; }
+  td[data-label]::before { content: attr(data-label); display: block; color: var(--g2); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+  td.date::before, td.orgcell::before { display: none; }
+  td.orgcell .org { font-size: 16px; }
+}
 @media (prefers-reduced-motion: no-preference) {
   h1 .cur { animation: blink 1s steps(1) infinite; }
   h1 .gl { animation: glitch 6s infinite; }
@@ -86,12 +114,7 @@ footer a { color: var(--g2); }
   95% { transform: translate(-2px,1px); text-shadow: 3px 0 var(--red), -3px 0 #00e5ff; }
   97% { transform: none; }
 }
-.count { position: absolute; top: 0; right: 0; text-align: right; border: 1px solid var(--dim); background: rgba(0,20,6,.85); padding: 8px 12px; box-shadow: 0 0 14px rgba(0,255,65,.15); }
-.count-l { display: block; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--g2); }
-.count-v { display: block; font-size: 24px; color: var(--hi); font-variant-numeric: tabular-nums; letter-spacing: .06em; }
-header { position: relative; padding-right: 170px; }
-@media (max-width: 640px) { header { padding-right: 0; } .count { position: static; display: inline-block; margin-bottom: 12px; text-align: left; } }
-@media print { #rain, .scan, .seg { display: none; } body { background: #fff; } * { color: #000 !important; text-shadow: none !important; background: none !important; } }
+@media print { #rain, .scan, .seg, .count { display: none; } body { background: #fff; } * { color: #000 !important; text-shadow: none !important; background: none !important; } }
 </style>
 </head>
 <body>
@@ -99,10 +122,10 @@ header { position: relative; padding-right: 170px; }
 <div class="scan" aria-hidden="true"></div>
 <main>
   <header>
-    <div class="count" aria-live="off"><span class="count-l">Next scan in</span><span class="count-v" id="countdown">--:--:--</span></div>
-    <p class="boot">STERLING IT // THREAT INTELLIGENCE FEED :: LINK SECURE :: SCAN INTERVAL 120 MIN</p>
-    <h1><span class="gl">Hacked</span><span class="cur" aria-hidden="true"></span></h1>
-    <p class="sub">Australian Breach Watch: data breaches and cyber incidents affecting Australians, what was taken, and what to do about it. Updated every 2 hours.</p>
+    <div class="count"><span class="count-l">Next scan in</span><span class="count-v" id="countdown">--:--:--</span></div>
+    <p class="boot">STERLING IT // THREAT INTELLIGENCE CONSOLE v1.0 :: LINK SECURE :: SCAN INTERVAL 120 MIN</p>
+    <h1><span class="gl">Australian Breach Watch</span><span class="cur" aria-hidden="true"></span></h1>
+    <p class="sub">Data breaches and cyber incidents in Australia, or affecting Australians. Checked every 2 hours by Sterling IT.</p>
   </header>
 
   <p class="take" id="take">Loading the latest feed…</p>
@@ -111,11 +134,31 @@ header { position: relative; padding-right: 170px; }
     <div class="card"><p class="label">Incidents disclosed</p><p class="big" id="k-count">—</p><p class="note">Last 7 days</p></div>
     <div class="card"><p class="label">Major incidents</p><p class="big" id="k-major">—</p><p class="note">Last 7 days, rated Critical</p></div>
     <div class="card"><p class="label">Records exposed (approx.)</p><p class="big" id="k-records">—</p><p class="note">Last 7 days, where disclosed</p></div>
-    <div class="card"><p class="label">Last checked</p><p class="big small" id="k-checked">—</p><p class="note">Sydney time</p></div>
+    <div class="card"><p class="label">Last checked</p><p class="big small" id="k-checked">—</p><p class="note" id="k-result">Sydney time</p></div>
+  </section>
+
+  <section aria-labelledby="inc-h">
+    <div class="head">
+      <h2 id="inc-h">Incidents</h2>
+      <div class="seg" role="group" aria-label="Time window">
+        <button type="button" data-win="7" aria-pressed="false">7 days</button>
+        <button type="button" data-win="30" aria-pressed="true">30 days</button>
+        <button type="button" data-win="all" aria-pressed="false">All</button>
+      </div>
+    </div>
+    <p class="showing" id="showing">Loading…</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th>Disclosed</th><th>Organisation</th><th>Severity</th><th>Affected</th><th>Data exposed</th><th>Risk and what to do</th><th>Source</th>
+        </tr></thead>
+        <tbody id="rows"><tr><td colspan="7" class="empty">Loading incidents…</td></tr></tbody>
+      </table>
+    </div>
   </section>
 
   <section class="tips" aria-labelledby="tips-h">
-    <div class="head"><h2 id="tips-h">Protect yourself now</h2></div>
+    <h2 id="tips-h">Protect yourself now</h2>
     <ol>
       <li><b>Don't click links in unexpected texts or emails</b>, even if they look like Woolworths, Australia Post or your bank. Open the official app or type the address yourself.</li>
       <li><b>Treat calls asking for a code, password, payment or remote access as a scam</b> until proven otherwise. Hang up and call back on a number you look up yourself.</li>
@@ -124,19 +167,6 @@ header { position: relative; padding-right: 170px; }
       <li><b>Ask your mobile carrier for a port-out PIN</b> to stop criminals hijacking your number.</li>
       <li><b>If your identity has been misused</b>, contact IDCARE (free) on 1800 595 160 and report scams at <a href="https://www.scamwatch.gov.au/" rel="noopener">scamwatch.gov.au</a>.</li>
     </ol>
-  </section>
-
-  <section aria-labelledby="inc-h">
-    <div class="head">
-      <h2 id="inc-h">Incident feed</h2>
-      <div class="seg" role="group" aria-label="Time window">
-        <button type="button" data-win="7" aria-pressed="false">7 days</button>
-        <button type="button" data-win="30" aria-pressed="true">30 days</button>
-        <button type="button" data-win="all" aria-pressed="false">All</button>
-      </div>
-    </div>
-    <p class="showing" id="showing">Loading…</p>
-    <div class="list" id="list"><div class="empty">Loading incidents…</div></div>
   </section>
 
   <section class="cta">
@@ -199,44 +229,42 @@ header { position: relative; padding-right: 170px; }
     $('k-major').textContent = major; $('k-major').classList.toggle('bad', major > 0);
     $('k-records').textContent = records ? short(records) : '0';
     const lc = new Date(data.last_checked);
-    $('k-checked').textContent = isNaN(lc) ? '—' : lc.toLocaleString('en-AU', { timeZone: 'Australia/Sydney', weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+    $('k-checked').textContent = isNaN(lc) ? '—' : lc.toLocaleString('en-AU', { timeZone: 'Australia/Sydney', weekday: 'short', hour: 'numeric', minute: '2-digit' });
+    $('k-result').textContent = data.last_result ? String(data.last_result) : 'Sydney time';
     const latest = inc.slice().sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)))[0];
     const t = $('take'); t.replaceChildren();
-    t.append('In the last 7 days, ', el('b', null, String(recent.length)), recent.length === 1 ? ' incident affecting Australians was disclosed, ' : ' incidents affecting Australians were disclosed, ', el('b', null, String(major)), ' of them major.');
-    if (latest) t.append(' Latest: ', el('b', null, String(latest.org)), '.');
+    t.append('In the last 7 days, ', el('b', null, String(recent.length)), recent.length === 1 ? ' incident was disclosed, ' : ' incidents were disclosed, ', el('b', null, String(major)), ' of them major.');
+    if (latest) t.append(' Most recent: ', el('b', null, String(latest.org)), '.');
   };
 
   const render = () => {
-    const list = $('list'); list.replaceChildren();
-    const now = Date.now();
-    const rows = (data.incidents || []).filter((r) => win === 'all' || endOfDay(r.disclosed) >= now - Number(win) * 86400000)
+    const tb = $('rows'); tb.replaceChildren();
+    const now = Date.now(), all = data.incidents || [];
+    const rows = all.filter((r) => win === 'all' || endOfDay(r.disclosed) >= now - Number(win) * 86400000)
       .sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)) || String(a.org).localeCompare(String(b.org)));
-    const all = data.incidents || [];
     let st = 'Showing ' + rows.length + ' of ' + all.length + ' · ' + (win === 'all' ? 'all logged incidents' : 'disclosed in the last ' + win + ' days');
     if (win !== 'all' && all.length && rows.length === all.length) st += ' (the oldest logged incident is ' + fmtDate(all.map((r) => String(r.disclosed)).sort()[0]) + ', so this matches All until older incidents build up)';
     $('showing').textContent = st;
-    if (!rows.length) { list.append(el('div', 'empty', 'No incidents in this window.')); return; }
+    if (!rows.length) { const tr = el('tr'); const td = el('td', 'empty', 'No incidents in this window.'); td.colSpan = 7; tr.append(td); tb.append(tr); return; }
     for (const r of rows) {
-      const sev = String(r.severity || '').toLowerCase();
-      const card = el('article', 'inc ' + sev);
-      const top = el('div', 'inc-top');
-      top.append(el('span', 'org', String(r.org || '')), el('span', 'pill ' + sev, String(r.severity || '')));
+      const tr = el('tr');
+      const cell = (label, cls) => { const td = el('td', cls); if (label) td.dataset.label = label; tr.append(td); return td; };
+      cell('Disclosed', 'date').textContent = fmtDate(r.disclosed);
+      const oc = cell('Organisation', 'orgcell');
+      oc.append(el('span', 'org', String(r.org || '')));
       const added = new Date(r.added_at);
-      if (!isNaN(added) && now - added.getTime() < 24 * 3600000) top.append(el('span', 'new', 'NEW'));
-      top.append(el('span', 'meta', 'Disclosed ' + fmtDate(r.disclosed) + (r.sector ? ' · ' + r.sector : '') + (r.status ? ' · ' + r.status : '')));
-      const g = el('div', 'grid2');
-      const kv = (k, v) => { const d = el('div'); d.append(el('p', 'k', k), el('p', 'v', v)); g.append(d); };
-      kv('Affected', String(r.affected_note || 'Not disclosed'));
-      kv('Data exposed', String(r.data_exposed || ''));
-      kv('Risk and what to do', String(r.action || ''));
-      card.append(top, g);
+      if (!isNaN(added) && now - added.getTime() < 24 * 3600000) oc.append(el('span', 'new', 'NEW'));
+      if (r.sector) oc.append(el('span', 'sector', String(r.sector)));
+      const sev = String(r.severity || '');
+      cell('Severity').append(el('span', 'pill ' + sev.toLowerCase(), sev));
+      cell('Affected').textContent = String(r.affected_note || 'Not disclosed');
+      cell('Data exposed').textContent = String(r.data_exposed || '');
+      cell('Risk and what to do').textContent = String(r.action || '');
+      const src = cell('Source');
       const url = String(r.source_url || '');
-      if (/^https?:\/\//.test(url)) {
-        const p = el('p', 'src', 'Source: ');
-        const a = el('a', null, String(r.source_name || 'link')); a.href = url; a.target = '_blank'; a.rel = 'noopener nofollow';
-        p.append(a); card.append(p);
-      }
-      list.append(card);
+      if (/^https?:\/\//.test(url)) { const a = el('a', null, String(r.source_name || 'Source')); a.href = url; a.target = '_blank'; a.rel = 'noopener nofollow'; src.append(a); }
+      else src.textContent = String(r.source_name || '');
+      tb.append(tr);
     }
   };
 
@@ -249,19 +277,19 @@ header { position: relative; padding-right: 170px; }
   const load = () => fetch('incidents.json?t=' + Date.now(), { cache: 'no-store' })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((j) => { data = j; summary(); render(); })
-    .catch(() => { if (!data) { $('list').replaceChildren(el('div', 'empty', 'The incident feed could not be loaded. Please refresh in a moment.')); $('take').textContent = 'Feed temporarily unavailable.'; } });
+    .catch(() => { if (!data) { $('rows').replaceChildren(); const tr = el('tr'); const td = el('td', 'empty', 'The incident feed could not be loaded. Please refresh in a moment.'); td.colSpan = 7; tr.append(td); $('rows').append(tr); $('take').textContent = 'Feed temporarily unavailable.'; } });
   load();
   setInterval(load, 10 * 60 * 1000);
 
   // Countdown to next scheduled scan (00:30, 02:30, ... Sydney time)
   const tz = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', hour: 'numeric', minute: 'numeric', second: 'numeric', hourCycle: 'h23' });
+  const pad = (n) => String(n).padStart(2, '0');
   const tick = () => {
-    const parts = Object.fromEntries(tz.formatToParts(new Date()).map((x) => [x.type, x.value]));
-    const secs = (+parts.hour % 24) * 3600 + (+parts.minute) * 60 + (+parts.second);
+    const p = Object.fromEntries(tz.formatToParts(new Date()).map((x) => [x.type, x.value]));
+    const secs = (+p.hour % 24) * 3600 + (+p.minute) * 60 + (+p.second);
     let next = 1800; while (next <= secs) next += 7200;
     const d = next - secs;
-    const pad = (n) => String(n).padStart(2, '0');
-    document.getElementById('countdown').textContent = pad(Math.floor(d / 3600)) + ':' + pad(Math.floor(d % 3600 / 60)) + ':' + pad(d % 60);
+    $('countdown').textContent = pad(Math.floor(d / 3600)) + ':' + pad(Math.floor(d % 3600 / 60)) + ':' + pad(d % 60);
     if (d === 7200 - 300) load();
   };
   tick(); setInterval(tick, 1000);
