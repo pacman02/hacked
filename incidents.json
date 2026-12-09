@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-09T13:55:00+11:00",
- "last_result": "1 new (Flight Centre)",
+ "last_checked": "2026-12-09T15:30:00+11:00",
+ "last_result": "4 new (4Cyte + healthcare claims), 1 updated",
  "incidents": [
+  {
+   "id": "2026-12-09-4cyte-pathology",
+   "disclosed": "2026-12-09",
+   "org": "4Cyte Pathology",
+   "sector": "Healthcare (pathology)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Company: limited number of staff. Hacker claims ~350 staff plus thousands of lab/test records",
+   "data_exposed": "4Cyte confirms unauthorised access to a single device, now contained, with employee records for a limited number of staff possibly affected; it says there is no evidence patient test results were accessed. The '2027 Dataleaks' group claims staff records (DOB, address, emergency contacts, vaccination fields) and laboratory request/test records with patient names and DOBs. Claims not yet verified.",
+   "action": "Patients and staff: expect scam calls, texts or emails referencing pathology tests or results; 4Cyte won't ask for payment or passwords by link. Healthcare businesses: part of a wave of claims against 8 Australian health providers on 7 Dec; check remote access, MFA and staff phishing training.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed",
+   "status": "Developing",
+   "added_at": "2026-12-09T15:30:00+11:00",
+   "updated_at": "2026-12-09T15:30:00+11:00"
+  },
   {
    "id": "2026-12-08-australia-post",
    "disclosed": "2026-12-08",
@@ -17,6 +33,22 @@
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
    "updated_at": "2026-12-08T22:35:00+11:00"
+  },
+  {
+   "id": "2026-12-07-2027-dataleaks-health-claims",
+   "disclosed": "2026-12-07",
+   "org": "ForHealth Group, Everlight Radiology, Latrobe Community Health Service, Mind Australia",
+   "sector": "Healthcare (multiple)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Listed on 7 Dec by the '2027 Dataleaks' group alongside 4Cyte, Cabrini, Albury Wodonga Health and Regis, with claimed employee, patient, imaging and client records. None of these four has made a public statement yet.",
+   "action": "Unverified for now. Patients and staff of these providers: be cautious of unexpected contact about appointments, scans or results. Health clients: treat this wave as a prompt to check MFA, remote access and backups.",
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+   "status": "Unverified claim",
+   "added_at": "2026-12-09T15:30:00+11:00",
+   "updated_at": "2026-12-09T15:30:00+11:00"
   },
   {
    "id": "2026-12-04-doordash",
@@ -90,13 +122,45 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed (limited employee, resident and visitor data)",
-   "data_exposed": "Some limited employee, resident and visitor data. Incident occurred 1 Dec 2026.",
+   "data_exposed": "Regis confirmed limited employee, resident and visitor data affected (incident 1 Dec); no clinical, financial or identity data reported. On 7 Dec the '2027 Dataleaks' group claimed larger workforce, resident and incident records. Claims not verified.",
    "action": "Low direct risk for most clients. Relevant to aged-care and health clients: review incident response plans.",
    "source_name": "Kalkine (ASX announcement)",
    "source_url": "https://kalkine.com.au/news/announcements/regis-healthcare-confirms-cyber-security-incident-on-1-december-2026",
    "status": "Investigating",
    "added_at": "2026-12-04T18:00:00+11:00",
-   "updated_at": "2026-12-08T22:35:00+11:00"
+   "updated_at": "2026-12-09T15:30:00+11:00"
+  },
+  {
+   "id": "2026-12-03-cabrini-health",
+   "disclosed": "2026-12-03",
+   "org": "Cabrini Health",
+   "sector": "Healthcare (hospitals)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed. Hacker claims ~178,000 patient encounter rows (FY2018–19)",
+   "data_exposed": "Cabrini confirmed a malicious cyber incident involving one administrative staff account; it says data appears mainly administrative/business and clinical systems weren't affected. The '2027 Dataleaks' group claims patient encounter records, emergency contacts and billing files. Claims not verified.",
+   "action": "Patients: be alert to scam contact quoting Cabrini visits or billing. Health businesses: a single compromised staff account was the entry point; enforce MFA and monitor for unusual mailbox/account activity.",
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+   "status": "Investigating",
+   "added_at": "2026-12-09T15:30:00+11:00",
+   "updated_at": "2026-12-09T15:30:00+11:00"
+  },
+  {
+   "id": "2026-12-03-albury-wodonga-health",
+   "disclosed": "2026-12-03",
+   "org": "Albury Wodonga Health",
+   "sector": "Healthcare (public health service)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed. Hacker claims pathology records for ~16,500 patients",
+   "data_exposed": "Confirmed 'unauthorised access to internal information' (aware since 1 Dec); investigating what was involved, no impact on patient care. The '2027 Dataleaks' group claims ~162,000 pathology rows and birth records. Claims not verified.",
+   "action": "Patients in the Albury–Wodonga area: watch for scam contact referencing hospital or pathology visits. Health services: review access to internal file shares and reporting systems.",
+   "source_name": "BreachNews",
+   "source_url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+   "status": "Developing",
+   "added_at": "2026-12-09T15:30:00+11:00",
+   "updated_at": "2026-12-09T15:30:00+11:00"
   },
   {
    "id": "2026-11-26-flight-centre",
