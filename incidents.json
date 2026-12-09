@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-09T11:15:00+11:00",
- "last_result": "No new incidents",
+ "last_checked": "2026-12-09T13:55:00+11:00",
+ "last_result": "1 new (Flight Centre)",
  "incidents": [
   {
    "id": "2026-12-08-australia-post",
@@ -97,6 +97,22 @@
    "status": "Investigating",
    "added_at": "2026-12-04T18:00:00+11:00",
    "updated_at": "2026-12-08T22:35:00+11:00"
+  },
+  {
+   "id": "2026-11-26-flight-centre",
+   "disclosed": "2026-11-26",
+   "org": "Flight Centre Travel Group (incl. Travel Associates, Cruiseabout)",
+   "sector": "Travel",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "'Significant number' of records; ~500,000 names reported, final count not confirmed",
+   "data_exposed": "Customer accommodation booking records held by a third-party booking provider, including some passport details and, in limited cases, health information. Flights not affected; no card, payment or bank data accessed.",
+   "action": "Expect scam emails, calls or texts quoting real hotel names and travel dates. Don't click links or pay anything unexpected; confirm with your travel agent directly. Passports stay valid, but watch for identity fraud. Businesses: review which suppliers hold your customer data.",
+   "source_name": "The Nightly",
+   "source_url": "https://thenightly.com.au/business/flight-centre-data-breach-travel-firm-warns-significant-number-of-records-may-have-been-accessed-c-23215340",
+   "status": "Investigating",
+   "added_at": "2026-12-09T13:55:00+11:00",
+   "updated_at": "2026-12-09T13:55:00+11:00"
   },
   {
    "id": "2026-11-25-1password",
