@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-09T23:55:00+11:00",
- "last_result": "No new incidents",
+ "last_checked": "2026-12-10T00:10:00+11:00",
+ "last_result": "5 new (NAB DDoS, Bell Financial, Kinatico, Gratifii, NSW Health)",
  "incidents": [
   {
    "id": "2026-12-09-4cyte-pathology",
@@ -17,6 +17,22 @@
    "status": "Developing",
    "added_at": "2026-12-09T15:30:00+11:00",
    "updated_at": "2026-12-09T15:30:00+11:00"
+  },
+  {
+   "id": "2026-12-09-nab-ddos",
+   "disclosed": "2026-12-09",
+   "org": "National Australia Bank (NAB)",
+   "sector": "Banking",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "NAB internet banking and app customers nationally (outage from ~4pm 9 Dec)",
+   "data_exposed": "None. A distributed denial-of-service (DDoS) attack knocked out NAB internet banking and the app on 9 Dec; NAB says it was not a hack to steal data and there's no evidence accounts or data were compromised. Two other big four banks reportedly fended off similar attacks the same day. Services progressively restored that evening.",
+   "action": "No data risk, but expect scammers to exploit it: fake 'NAB security' texts, emails or calls about the outage, refunds or 'verifying your account'. NAB won't ask for passwords or codes. Businesses: have a backup way to make urgent payments, and review DDoS protection on your own customer-facing services.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T00:10:00+11:00",
+   "updated_at": "2026-12-10T00:10:00+11:00"
   },
   {
    "id": "2026-12-08-australia-post",
@@ -179,6 +195,22 @@
    "updated_at": "2026-12-09T15:30:00+11:00"
   },
   {
+   "id": "2026-12-02-kinatico",
+   "disclosed": "2026-12-02",
+   "org": "Kinatico (Cited platform)",
+   "sector": "Screening / compliance software",
+   "severity": "Medium",
+   "affected": 13,
+   "affected_note": "Personal details of 13 individuals, among others",
+   "data_exposed": "Unauthorised access to Cited, a legacy Kinatico solution, tied to limited external AI agent-driven activity; exposed personal details of 13 individuals, among others.",
+   "action": "Another AI-agent-driven attack: retire or lock down legacy and unused systems, which are easy targets for automated probing. Affected individuals are being contacted.",
+   "source_name": "Reuters via The Star",
+   "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
+   "status": "Investigating",
+   "added_at": "2026-12-10T00:10:00+11:00",
+   "updated_at": "2026-12-10T00:10:00+11:00"
+  },
+  {
    "id": "2026-11-26-flight-centre",
    "disclosed": "2026-11-26",
    "org": "Flight Centre Travel Group (incl. Travel Associates, Cruiseabout)",
@@ -211,6 +243,22 @@
    "updated_at": "2026-12-08T22:35:00+11:00"
   },
   {
+   "id": "2026-11-20-bell-financial",
+   "disclosed": "2026-11-20",
+   "org": "Bell Financial Group (ASX: BFG)",
+   "sector": "Financial services (stockbroking)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Some clients (number not disclosed)",
+   "data_exposed": "Unauthorised access to a limited number of IT systems; some client data believed accessed. Incident contained; client assets safe and operations normal. ACSC, AFP and OAIC notified; affected clients being contacted.",
+   "action": "Clients: expect investment-themed phishing or calls quoting your account; verify any request through Bell's known numbers. Never move funds based on an email or call alone.",
+   "source_name": "StockWireX (ASX announcement)",
+   "source_url": "https://stockwirex.com/?p=57301",
+   "status": "Investigating",
+   "added_at": "2026-12-10T00:10:00+11:00",
+   "updated_at": "2026-12-10T00:10:00+11:00"
+  },
+  {
    "id": "2026-11-16-coles",
    "disclosed": "2026-11-16",
    "org": "Coles Group",
@@ -225,6 +273,38 @@
    "status": "Investigating",
    "added_at": "2026-11-16T18:00:00+11:00",
    "updated_at": "2026-12-08T22:35:00+11:00"
+  },
+  {
+   "id": "2026-11-16-gratifii",
+   "disclosed": "2026-11-16",
+   "org": "Gratifii (Gratifii Connect)",
+   "sector": "Loyalty / rewards technology",
+   "severity": "Low",
+   "affected": 0,
+   "affected_note": "No customer or client data accessed (company)",
+   "data_exposed": "An industry-wide cyber incident affected Gratifii Connect; the company says no customer or client data was accessed or compromised.",
+   "action": "No action needed. Note the timing alongside Coles and Woolworths: loyalty and rewards platforms are a current target.",
+   "source_name": "Reuters via The Star",
+   "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T00:10:00+11:00",
+   "updated_at": "2026-12-10T00:10:00+11:00"
+  },
+  {
+   "id": "2026-11-04-nsw-health-oral-health",
+   "disclosed": "2026-11-04",
+   "org": "NSW Health (Oral Health Fee For Service Scheme)",
+   "sector": "Government health / dental providers",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "A small number of third-party (private dental) providers; no patient data",
+   "data_exposed": "Declared a 'major incident' and investigated by NSW Police: about 4GB stolen from the scheme's website, affecting some practitioner information such as licensing and vaccination documents. Officials say no patient data was involved. A hacker claims ~100,000 documents (70GB), which police reject.",
+   "action": "Dental practices on the scheme: watch for targeted phishing using practitioner details and check any NSW Health notification. Businesses: misconfigured subdomains and forgotten web servers are a common entry point; audit your external footprint.",
+   "source_name": "The Medical Republic",
+   "source_url": "https://medicalrepublic.com.au/police-investigating-nsw-health-cyber-breach/130686",
+   "status": "Investigating",
+   "added_at": "2026-12-10T00:10:00+11:00",
+   "updated_at": "2026-12-10T00:10:00+11:00"
   }
  ]
 }
