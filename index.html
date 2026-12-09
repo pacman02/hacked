@@ -9,15 +9,15 @@
 <meta property="og:description" content="Data breaches affecting Australians, what was taken, and what to do. Updated daily by Sterling IT.">
 <meta property="og:url" content="https://hacked.sterlingit.com.au/">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#020a04">
+<meta name="theme-color" content="#020812">
 <style>
-:root { --g: #00ff41; --g2: #00b32c; --dim: #0a7a2a; --red: #ff2a3d; --amb: #ffb000; --bg: #020a04; --ink: #9dffb4; --hi: #d6ffe0; }
+:root { --g: #46B1E1; --g2: #3B9ACB; --dim: #1C6E93; --red: #ff2a3d; --amb: #ffb000; --bg: #020812; --ink: #A9DCF2; --hi: #DDF3FC; }
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--g); overflow-x: hidden; }
-body { font-family: "Share Tech Mono", "VT323", "OCR A Std", "Lucida Console", "Courier New", ui-monospace, monospace; text-shadow: 0 0 6px rgba(0,255,65,.5); line-height: 1.4; }
+body { font-family: "Share Tech Mono", "VT323", "OCR A Std", "Lucida Console", "Courier New", ui-monospace, monospace; text-shadow: 0 0 6px rgba(70,177,225,.5); line-height: 1.4; }
 #rain { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: .5; pointer-events: none; }
 .scan { position: fixed; inset: 0; z-index: 1; pointer-events: none;
-  background: radial-gradient(ellipse at center, rgba(2,10,4,.1) 0%, rgba(2,10,4,.85) 80%), repeating-linear-gradient(0deg, rgba(0,0,0,.35) 0 1px, transparent 1px 3px); }
+  background: radial-gradient(ellipse at center, rgba(2,8,18,.1) 0%, rgba(2,8,18,.85) 80%), repeating-linear-gradient(0deg, rgba(0,0,0,.35) 0 1px, transparent 1px 3px); }
 main { position: relative; z-index: 2; width: 100%; padding: 16px clamp(12px, 2vw, 24px) 24px; display: flex; flex-direction: column; gap: 14px; }
 main > * { min-width: 0; }
 a { color: var(--g); }
@@ -29,20 +29,20 @@ h1 .gl { display: inline-block; }
 h1 .cur { display: inline-block; width: .5em; height: .85em; margin-left: .12em; background: var(--g); vertical-align: -0.06em; box-shadow: 0 0 12px var(--g); }
 .sub { margin: 4px 0 0; color: var(--g2); font-size: 12px; }
 .sub::before, .take::before, .showing::before { content: "> "; color: var(--g); }
-.count { position: absolute; top: 0; right: 0; text-align: right; border: 1px solid var(--dim); background: rgba(0,20,6,.85); padding: 6px 10px; box-shadow: 0 0 14px rgba(0,255,65,.15); }
+.count { position: absolute; top: 0; right: 0; text-align: right; border: 1px solid var(--dim); background: rgba(0,20,6,.85); padding: 6px 10px; box-shadow: 0 0 14px rgba(70,177,225,.15); }
 .count-l { display: block; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--g2); }
 .count-v { display: block; font-size: 20px; color: var(--hi); font-variant-numeric: tabular-nums; letter-spacing: .06em; }
 
-.take { margin: 0; font-size: 14px; padding: 8px 12px; border-left: 3px solid var(--g); background: rgba(0,255,65,.06); color: var(--hi); }
+.take { margin: 0; font-size: 14px; padding: 8px 12px; border-left: 3px solid var(--g); background: rgba(70,177,225,.06); color: var(--hi); }
 .take b { font-weight: 400; color: #fff; }
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
-.card { position: relative; background: rgba(0,20,6,.78); border: 1px solid var(--dim); padding: 10px 12px; box-shadow: 0 0 18px rgba(0,255,65,.12);
+.card { position: relative; background: rgba(0,20,6,.78); border: 1px solid var(--dim); padding: 10px 12px; box-shadow: 0 0 18px rgba(70,177,225,.12);
   clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px)); }
 .card::after { content: ""; position: absolute; top: 0; right: 0; width: 20px; height: 20px; border-top: 1px solid var(--g); border-right: 1px solid var(--g); transform: translate(-1px, 1px); }
 .label { margin: 0 0 4px; color: var(--g2); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
 .label::before { content: "[ "; } .label::after { content: " ]"; }
-.big { margin: 0; font-size: clamp(22px, 2.6vw, 30px); color: #c6ffd3; text-shadow: 0 0 10px rgba(0,255,65,.8); font-variant-numeric: tabular-nums; }
+.big { margin: 0; font-size: clamp(22px, 2.6vw, 30px); color: #CBEBF8; text-shadow: 0 0 10px rgba(70,177,225,.8); font-variant-numeric: tabular-nums; }
 .big.bad { color: var(--red); text-shadow: 0 0 12px rgba(255,42,61,.9); }
 .big.small { font-size: clamp(16px, 1.8vw, 20px); }
 .note { margin: 2px 0 0; color: var(--dim); font-size: 10px; text-shadow: none; }
@@ -56,11 +56,11 @@ h2::before { content: "// "; color: var(--g2); }
 .seg button[aria-pressed="true"] { background: var(--g); color: var(--bg); text-shadow: none; }
 .showing { margin: 6px 0; font-size: 12px; color: var(--g2); }
 
-.tablewrap { border: 1px solid var(--dim); background: rgba(0,14,4,.82); box-shadow: 0 0 20px rgba(0,255,65,.1); }
+.tablewrap { border: 1px solid var(--dim); background: rgba(0,14,4,.82); box-shadow: 0 0 20px rgba(70,177,225,.1); }
 table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12.5px; line-height: 1.35; }
 th { text-align: left; font-weight: 400; color: var(--bg); background: var(--g2); text-shadow: none; letter-spacing: .12em; text-transform: uppercase; font-size: 10px; padding: 7px 8px; }
-td { padding: 8px; border-bottom: 1px dashed rgba(0,255,65,.22); vertical-align: top; color: var(--ink); overflow-wrap: anywhere; }
-tbody tr:hover td { background: rgba(0,255,65,.07); }
+td { padding: 8px; border-bottom: 1px dashed rgba(70,177,225,.22); vertical-align: top; color: var(--ink); overflow-wrap: anywhere; }
+tbody tr:hover td { background: rgba(70,177,225,.07); }
 tbody tr:last-child td { border-bottom: 0; }
 th:nth-child(1) { width: 8%; } th:nth-child(2) { width: 15%; } th:nth-child(3) { width: 9%; } th:nth-child(4) { width: 13%; }
 th:nth-child(5) { width: 23%; } th:nth-child(6) { width: 24%; } th:nth-child(7) { width: 8%; }
@@ -80,7 +80,7 @@ td a { text-decoration: underline dotted; }
 .tips h2 { margin-bottom: 8px; }
 .tips ol { margin: 0; padding-left: 1.4em; color: var(--ink); font-size: 13px; display: grid; gap: 4px; }
 .tips b { color: var(--hi); font-weight: 400; }
-.cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid var(--g); background: rgba(0,255,65,.08); padding: 12px 16px; }
+.cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid var(--g); background: rgba(70,177,225,.08); padding: 12px 16px; }
 .cta p { margin: 0; color: var(--hi); font-size: 14px; }
 .btn { display: inline-block; padding: 8px 16px; background: var(--g); color: var(--bg); text-decoration: none; text-shadow: none; letter-spacing: .1em; text-transform: uppercase; font-size: 13px; }
 .btn:hover { background: #fff; }
@@ -109,7 +109,7 @@ footer a { color: var(--g2); }
 @keyframes blink { 50% { opacity: 0; } }
 @keyframes pulse { 50% { opacity: .55; } }
 @keyframes glitch {
-  0%, 92%, 100% { transform: none; text-shadow: 0 0 6px rgba(0,255,65,.5); }
+  0%, 92%, 100% { transform: none; text-shadow: 0 0 6px rgba(70,177,225,.5); }
   93% { transform: translate(2px,-1px) skewX(-8deg); text-shadow: -3px 0 var(--red), 3px 0 #00e5ff; }
   95% { transform: translate(-2px,1px); text-shadow: 3px 0 var(--red), -3px 0 #00e5ff; }
   97% { transform: none; }
@@ -195,13 +195,13 @@ footer a { color: var(--g2); }
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const n = Math.ceil(w / size);
     drops = Array.from({ length: n }, (_, i) => drops[i] ?? Math.floor(Math.random() * -h / size));
-    ctx.fillStyle = '#020a04'; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#020812'; ctx.fillRect(0, 0, w, h);
   };
   const step = () => {
-    ctx.fillStyle = 'rgba(2,10,4,0.08)'; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = 'rgba(2,8,18,0.08)'; ctx.fillRect(0, 0, w, h);
     ctx.font = size + 'px monospace';
     for (let i = 0; i < drops.length; i++) {
-      ctx.fillStyle = Math.random() > 0.975 ? '#d6ffe0' : '#00ff41';
+      ctx.fillStyle = Math.random() > 0.975 ? '#DDF3FC' : '#46B1E1';
       ctx.fillText(glyphs[Math.floor(Math.random() * glyphs.length)], i * size, drops[i] * size);
       if (drops[i] * size > h && Math.random() > 0.975) drops[i] = 0;
       drops[i]++;
