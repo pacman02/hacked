@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-09T15:30:00+11:00",
- "last_result": "4 new (4Cyte + healthcare claims), 1 updated",
+ "last_checked": "2026-12-09T15:35:00+11:00",
+ "last_result": "5 new (4Cyte, health claims, Woolworths 2nd incident), 2 updated",
  "incidents": [
   {
    "id": "2026-12-09-4cyte-pathology",
@@ -33,6 +33,22 @@
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
    "updated_at": "2026-12-08T22:35:00+11:00"
+  },
+  {
+   "id": "2026-12-08-woolworths-second-incident",
+   "disclosed": "2026-12-08",
+   "org": "Woolworths Group (second incident)",
+   "sector": "Retail (Woolworths, Big W, Milkrun, Everyday Rewards; AU & NZ)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not yet known; online shopping for millions of customers disrupted",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. It shut online shopping and Everyday Rewards for Woolworths supermarkets in Australia and NZ, Big W and Milkrun; stores remain open. Whether further data was taken is not yet known.",
+   "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14550-woolworths-website-taken-down-following-a-further-cyber-security-incident",
+   "status": "Investigating",
+   "added_at": "2026-12-09T15:35:00+11:00",
+   "updated_at": "2026-12-09T15:35:00+11:00"
   },
   {
    "id": "2026-12-07-2027-dataleaks-health-claims",
@@ -74,13 +90,13 @@
    "severity": "Critical",
    "affected": 14000000,
    "affected_note": "Up to 14M customer records (final count being assessed)",
-   "data_exposed": "Names, dates of birth, home addresses, emails, phone numbers, Everyday Rewards card numbers. No payment cards, bank details or passwords. On 8 Dec a second incident was found on additional systems; ecommerce, Everyday Rewards, Big W and Milkrun sites were taken offline. Stolen loyalty data is reportedly being advertised for sale.",
+   "data_exposed": "Names, dates of birth, home addresses, emails, phone numbers, Everyday Rewards card numbers. No payment cards, bank details or passwords. Stolen loyalty data is reportedly being advertised for sale. A separate second incident followed on 8 Dec (listed separately).",
    "action": "Targeted phishing, SMS and scam calls impersonating Woolworths or Everyday Rewards. DOB + phone + address raises SIM-swap and impersonation risk: add a port-out PIN with mobile carriers, verify callers. With sites offline, be wary of 'service restored' or refund messages with links.",
    "source_name": "Woolworths Group",
    "source_url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/a-message-from-our-ceo.html",
    "status": "Developing",
    "added_at": "2026-12-04T18:00:00+11:00",
-   "updated_at": "2026-12-08T23:13:58+11:00"
+   "updated_at": "2026-12-09T15:35:00+11:00"
   },
   {
    "id": "2026-12-04-monash-ivf",
