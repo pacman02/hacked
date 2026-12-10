@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T21:25:00+11:00",
- "last_result": "2 new (Qld Dept of Justice, Qantas/Amadeus); Monash IVF ransom deadline",
+ "last_checked": "2026-12-10T22:35:00+11:00",
+ "last_result": "2 new (ForHealth Group, Black Dog Institute); Monash IVF claim details",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -67,6 +67,22 @@
    "updated_at": "2026-12-10T14:35:00+11:00"
   },
   {
+   "id": "2026-12-10-forhealth-group",
+   "disclosed": "2026-12-10",
+   "org": "ForHealth Group",
+   "sector": "Healthcare (GP and medical centres)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed; hacker group claims 111,664 patient ID pairs across 10 centres",
+   "data_exposed": "ForHealth, a national medical centre operator, confirmed an incident detected on 8 Dec in which some personal information was accessed. Clinics remain open. The '2027 Dataleaks' group claims patient-service records, dementia-screening results, veteran-care files and immunisation statements, with a ransom deadline of early Friday 11 Dec; ForHealth has not confirmed those details.",
+   "action": "ForHealth patients: expect scam calls, texts or emails about appointments, results or Medicare, and never give card or login details to unexpected contacts. Medical practice clients: check MFA, remote access and staff training against IT-support impersonation calls.",
+   "source_name": "techAU",
+   "source_url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T22:35:00+11:00",
+   "updated_at": "2026-12-10T22:35:00+11:00"
+  },
+  {
    "id": "2026-12-10-endeavour-group",
    "disclosed": "2026-12-10",
    "org": "Endeavour Group (ASX: EDV; Dan Murphy's, BWS, ALH Hotels)",
@@ -129,6 +145,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-10T14:50:00+11:00",
    "updated_at": "2026-12-10T16:15:00+11:00"
+  },
+  {
+   "id": "2026-12-10-black-dog-institute",
+   "disclosed": "2026-12-10",
+   "org": "Black Dog Institute",
+   "sector": "Health / charity",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "The mental health research charity confirmed a cyber incident on 10 Dec and advised donors to cancel their bank cards as a precaution, which suggests donor payment details may be involved. Scope not yet disclosed.",
+   "action": "Black Dog Institute donors: cancel and replace any card used to donate, check statements for unfamiliar charges, and be wary of follow-up 'donation' or 'refund' calls and emails.",
+   "source_name": "techAU",
+   "source_url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T22:35:00+11:00",
+   "updated_at": "2026-12-10T22:35:00+11:00"
   },
   {
    "id": "2026-12-10-abnormal-beauty",
@@ -261,18 +293,18 @@
   {
    "id": "2026-12-07-2027-dataleaks-health-claims",
    "disclosed": "2026-12-07",
-   "org": "ForHealth Group, Everlight Radiology, Latrobe Community Health Service, Mind Australia",
+   "org": "Everlight Radiology, Latrobe Community Health Service, Mind Australia",
    "sector": "Healthcare (multiple)",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Listed on 7 Dec by the '2027 Dataleaks' group alongside 4Cyte, Cabrini, Albury Wodonga Health and Regis, with claimed employee, patient, imaging and client records. None of these four has made a public statement yet.",
+   "data_exposed": "Listed on 7 Dec by the '2027 Dataleaks' group alongside 4Cyte, Cabrini, Albury Wodonga Health, Regis and ForHealth, with claimed employee, patient, imaging and client records. Latrobe and Mind Australia have since issued statements about incidents but have not confirmed the group's claims.",
    "action": "Unverified for now. Patients and staff of these providers: be cautious of unexpected contact about appointments, scans or results. Health clients: treat this wave as a prompt to check MFA, remote access and backups.",
    "source_name": "BreachNews",
    "source_url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
    "status": "Unverified claim",
    "added_at": "2026-12-09T15:30:00+11:00",
-   "updated_at": "2026-12-09T15:30:00+11:00"
+   "updated_at": "2026-12-10T22:35:00+11:00"
   },
   {
    "id": "2026-12-05-village-roadshow-theme-parks",
@@ -329,14 +361,14 @@
    "sector": "Healthcare",
    "severity": "High",
    "affected": null,
-   "affected_note": "Not disclosed",
-   "data_exposed": "Health and treatment details copied for some patients, possibly with names, contact details, dates of birth, Medicare numbers, bank account and other financial details. A hacker group has now given Monash IVF until 9am AEDT Sunday 13 Dec to pay or see patient data released.",
+   "affected_note": "Not confirmed; hacker group claims 18,395 client IDs plus 2,076 donor records",
+   "data_exposed": "Monash IVF confirmed health and treatment details were copied for some patients, possibly with names, contact details, dates of birth, Medicare numbers, bank account and other financial details. The '2027 Dataleaks' group now claims 18,395 client IDs with contact details, partner names and pregnancy results, plus 2,076 donor records, and has set a ransom deadline of 9am AEDT Sunday 13 Dec. Monash IVF has not verified those figures; CEO Dr Victoria Atkinson has emailed patients.",
    "action": "Attackers used a website vulnerability plus social engineering. Affected patients will be contacted; watch for scam emails and calls, and monitor bank accounts. For businesses: patch public websites and train staff to verify requests.",
-   "source_name": "The Medical Republic",
-   "source_url": "https://medicalrepublic.com.au/monash-ivf-confirms-patient-data-copied/131626",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078",
    "status": "Developing",
    "added_at": "2026-12-04T18:00:00+11:00",
-   "updated_at": "2026-12-10T21:25:00+11:00"
+   "updated_at": "2026-12-10T22:35:00+11:00"
   },
   {
    "id": "2026-12-04-doordash",
