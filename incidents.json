@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T14:50:00+11:00",
- "last_result": "2 new (Endeavour Group, Boost Juice)",
+ "last_checked": "2026-12-10T16:15:00+11:00",
+ "last_result": "1 new (Crown Resorts); updated Boost Juice",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -51,20 +51,36 @@
    "updated_at": "2026-12-10T14:50:00+11:00"
   },
   {
+   "id": "2026-12-10-crown-resorts",
+   "disclosed": "2026-12-10",
+   "org": "Crown Resorts (Crown Rewards)",
+   "sector": "Casinos / hotels / hospitality",
+   "severity": "Medium",
+   "affected": 10000,
+   "affected_note": "About 10,000 guests (company estimate)",
+   "data_exposed": "Last week's incident involved unauthorised access to customer information held by a third-party provider: details collected when customers registered for Crown Rewards or had a Crown Rewards card reprinted at a Crown property. Affected guests were notified last week and authorities alerted.",
+   "action": "Crown Rewards members: expect scam messages about points, card reissue or 'exclusive offers'; contact Crown only via its official app or website. Never send ID or card details in reply to a message.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T16:15:00+11:00",
+   "updated_at": "2026-12-10T16:15:00+11:00"
+  },
+  {
    "id": "2026-12-10-boost-juice",
    "disclosed": "2026-12-10",
-   "org": "Boost Juice",
+   "org": "Boost Juice (Retail Zoo)",
    "sector": "Food & beverage retail (loyalty app)",
    "severity": "Medium",
-   "affected": null,
-   "affected_note": "Not disclosed",
-   "data_exposed": "Boost Juice told customers an unauthorised person gained access to customer data stored by a third-party provider; it says the information involved was limited to basic contact and profile details, with no financial information.",
+   "affected": 15000,
+   "affected_note": "About 15,000 loyalty program customers",
+   "data_exposed": "Retail Zoo, the franchisor behind Boost Juice, said a third-party service provider supporting the brand's loyalty program was caught in a cyber incident. An unauthorised person accessed customer data; Boost says it was limited to basic contact and profile details. About 15,000 customers affected.",
    "action": "Boost app/Vibe members: watch for fake rewards, free-drink or account-verification messages; open the app directly rather than links.",
    "source_name": "The New Daily",
    "source_url": "https://www.thenewdaily.com.au/news/2026/12/10/cyberhacking-emergency-meeting",
    "status": "Confirmed",
    "added_at": "2026-12-10T14:50:00+11:00",
-   "updated_at": "2026-12-10T14:50:00+11:00"
+   "updated_at": "2026-12-10T16:15:00+11:00"
   },
   {
    "id": "2026-12-10-abnormal-beauty",
