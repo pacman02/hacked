@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T16:15:00+11:00",
- "last_result": "1 new (Crown Resorts); updated Boost Juice",
+ "last_checked": "2026-12-10T17:00:00+11:00",
+ "last_result": "1 new CRITICAL: NemesIIS .NET/IIS flaw (CVE-2026-142748) actively exploited",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -17,6 +17,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-nemesiis-dotnet-cve-2026-142748",
+   "disclosed": "2026-12-10",
+   "org": "Microsoft .NET Framework / IIS – 'NemesIIS' (CVE-2026-142748)",
+   "sector": "Vulnerability – all organisations running IIS",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "Any Windows server running ASP.NET on .NET Framework via IIS; actively exploited against Australian organisations",
+   "data_exposed": "ASD's ACSC issued a Critical alert: a code-injection flaw (CVSS 9.8) lets an unauthenticated attacker run code remotely with one crafted web request. Active exploitation of Australian organisations confirmed. Affected: IIS/ASP.NET on .NET Framework, including Exchange Server (Outlook on the Web), SharePoint, RD Web Access, WSUS, Citrix web portals and custom ASP.NET apps. Not affected: .NET 5+, .NET Core, ASP.NET Core. Microsoft patched it on 8 Dec (December Patch Tuesday).",
+   "action": "Businesses/MSPs: patch every Windows server with IIS NOW (December 2026 .NET Framework updates), then restart. Prioritise internet-facing Exchange OWA, SharePoint, RD Web, WSUS and Citrix. Update third-party ASP.NET apps. Patching won't clean an already-compromised server: review IIS and process logs for suspicious requests and new processes spawned by w3wp.exe since 8 Dec.",
+   "source_name": "techpartner.news (ASD ACSC alert)",
+   "source_url": "https://www.techpartner.news/news/asds-acsc-warns-of-active-exploitation-of-net-framework-vulnerability-631028",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T17:00:00+11:00",
+   "updated_at": "2026-12-10T17:00:00+11:00"
   },
   {
    "id": "2026-12-10-mcphersons",
