@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T19:10:00+11:00",
- "last_result": "No new incidents",
+ "last_checked": "2026-12-10T20:10:00+11:00",
+ "last_result": "Updated Woolworths (10.3M records advertised for sale)",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -282,13 +282,13 @@
    "severity": "Critical",
    "affected": 14000000,
    "affected_note": "Up to 14M customer records (final count being assessed)",
-   "data_exposed": "Names, dates of birth, home addresses, emails, phone numbers, Everyday Rewards card numbers. No payment cards, bank details or passwords. Stolen loyalty data is reportedly being advertised for sale. A separate second incident followed on 8 Dec (listed separately).",
+   "data_exposed": "Names, dates of birth, home addresses, emails, phone numbers, Everyday Rewards card numbers. No payment cards, bank details or passwords. A seller is advertising 10.3 million customer records for US$100,000–200,000; Woolworths confirmed a sample has appeared online and is checking whether it is genuine. A separate second incident followed on 8 Dec (listed separately).",
    "action": "Targeted phishing, SMS and scam calls impersonating Woolworths or Everyday Rewards. DOB + phone + address raises SIM-swap and impersonation risk: add a port-out PIN with mobile carriers, verify callers. With sites offline, be wary of 'service restored' or refund messages with links.",
    "source_name": "Woolworths Group",
    "source_url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/a-message-from-our-ceo.html",
    "status": "Developing",
    "added_at": "2026-12-04T18:00:00+11:00",
-   "updated_at": "2026-12-09T15:35:00+11:00"
+   "updated_at": "2026-12-10T20:10:00+11:00"
   },
   {
    "id": "2026-12-04-regis-healthcare",
