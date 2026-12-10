@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-11T08:45:00+11:00",
- "last_result": "No new incidents; ForHealth deadline passed, no leak reported yet",
+ "last_checked": "2026-12-11T09:35:00+11:00",
+ "last_result": "1 new (James Cook University)",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -65,6 +65,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-james-cook-university",
+   "disclosed": "2026-12-10",
+   "org": "James Cook University",
+   "sector": "Education (university)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed; current and former Singapore campus students",
+   "data_exposed": "JCU detected unauthorised activity across several university systems in Australia and Singapore on 24 Nov, with automated database queries consistent with an AI agent. Personal data in its Singapore systems was accessed: names, contact details, residential addresses and ID information such as passport numbers. JCU says students in Australia were not affected and it has found no evidence the data was downloaded.",
+   "action": "JCU Singapore students and alumni: watch for scams using your ID details. Education clients: review database access logging and rate-limit unusual automated queries.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "status": "Confirmed",
+   "added_at": "2026-12-11T09:35:00+11:00",
+   "updated_at": "2026-12-11T09:35:00+11:00"
   },
   {
    "id": "2026-12-10-forhealth-group",
