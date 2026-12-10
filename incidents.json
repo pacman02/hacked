@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T22:35:00+11:00",
- "last_result": "2 new (ForHealth Group, Black Dog Institute); Monash IVF claim details",
+ "last_checked": "2026-12-11T00:05:00+11:00",
+ "last_result": "No new incidents; Qld Justice likely human error",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -26,13 +26,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed; department has 4,000+ staff across 100+ locations",
-   "data_exposed": "Cyber attack on Thursday afternoon (10 Dec); the Queensland Government says a malicious actor may have obtained information and data was taken, but has given no figures on how much or what type. The department oversees courts and tribunals, Crown Law, Births Deaths & Marriages, Office of Fair Trading, Blue Card Services and Victim Assist. Some Queensland government websites and services may be interrupted, and Queensland public school websites were also taken offline. Officials say there is no evidence yet linking it to the NemesIIS Microsoft flaw.",
+   "data_exposed": "Cyber attack on Thursday afternoon (10 Dec); the Queensland Government says a malicious actor may have obtained information and data was taken, but has given no figures on how much or what type. Early indications are that human error was the likely cause. The department oversees courts and tribunals, Crown Law, Births Deaths & Marriages, Office of Fair Trading, Blue Card Services and Victim Assist. Some Queensland government websites and services may be interrupted, and Queensland public school websites were also taken offline. Officials say there is no evidence yet linking it to the NemesIIS Microsoft flaw.",
    "action": "Queenslanders who've dealt with BDM, Fair Trading, Blue Card or Victim Assist: be alert to scam contact quoting those dealings and never confirm identity details by phone or link. Government and legal-sector clients: apply December Microsoft patches and review remote access now.",
    "source_name": "ABC News",
    "source_url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
    "status": "Investigating",
    "added_at": "2026-12-10T21:25:00+11:00",
-   "updated_at": "2026-12-10T21:25:00+11:00"
+   "updated_at": "2026-12-11T00:05:00+11:00"
   },
   {
    "id": "2026-12-10-nemesiis-dotnet-cve-2026-142748",
