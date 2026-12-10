@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T14:35:00+11:00",
- "last_result": "8 new (4WD Supacentre, McPherson's, TFE Hotels, Abnormal Beauty, Megaport, Village Roadshow, Lorna Jane, Cabcharge); 2 updated",
+ "last_checked": "2026-12-10T14:50:00+11:00",
+ "last_result": "2 new (Endeavour Group, Boost Juice)",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -33,6 +33,38 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-endeavour-group",
+   "disclosed": "2026-12-10",
+   "org": "Endeavour Group (ASX: EDV; Dan Murphy's, BWS, ALH Hotels)",
+   "sector": "Retail (liquor) / hospitality",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Some systems disrupted; customer data impact not stated",
+   "data_exposed": "Endeavour told the ASX on 10 Dec that some of its systems are impacted by the Woolworths Group cyber incident at a third-party service provider. BWS, Dan Murphy's and its hotels keep trading. Separate from the earlier Dan Murphy's data breach.",
+   "action": "Expect possible online order or delivery hiccups and scam messages themed on Dan Murphy's or BWS. Businesses: shared IT services with a breached partner are a real risk; check what access and integrations your suppliers have.",
+   "source_name": "StockWireX (ASX announcement)",
+   "source_url": "https://stockwirex.com/asx-stock-news/consumer-staples/edv-endeavour-group-cyber-incident-december-2026/",
+   "status": "Investigating",
+   "added_at": "2026-12-10T14:50:00+11:00",
+   "updated_at": "2026-12-10T14:50:00+11:00"
+  },
+  {
+   "id": "2026-12-10-boost-juice",
+   "disclosed": "2026-12-10",
+   "org": "Boost Juice",
+   "sector": "Food & beverage retail (loyalty app)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Boost Juice told customers an unauthorised person gained access to customer data stored by a third-party provider; it says the information involved was limited to basic contact and profile details, with no financial information.",
+   "action": "Boost app/Vibe members: watch for fake rewards, free-drink or account-verification messages; open the app directly rather than links.",
+   "source_name": "The New Daily",
+   "source_url": "https://www.thenewdaily.com.au/news/2026/12/10/cyberhacking-emergency-meeting",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T14:50:00+11:00",
+   "updated_at": "2026-12-10T14:50:00+11:00"
   },
   {
    "id": "2026-12-10-abnormal-beauty",
