@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T18:00:00+11:00",
- "last_result": "No new incidents; NemesIIS updated (public PoC, Server 2012/R2 unpatched)",
+ "last_checked": "2026-12-10T18:50:00+11:00",
+ "last_result": "1 new (Bunnings, ~70,000 records)",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -83,6 +83,22 @@
    "updated_at": "2026-12-10T16:15:00+11:00"
   },
   {
+   "id": "2026-12-10-bunnings",
+   "disclosed": "2026-12-10",
+   "org": "Bunnings (Wesfarmers, ASX: WES)",
+   "sector": "Retail (hardware)",
+   "severity": "Medium",
+   "affected": 70000,
+   "affected_note": "About 70,000 customer and supplier records",
+   "data_exposed": "Bunnings identified unauthorised access by a third party to a Bunnings database and contained it. About 70,000 customer and supplier records were accessed: names, email addresses and, in some cases, phone numbers. Wesfarmers says credit card information, dates of birth and transaction history were not involved.",
+   "action": "Bunnings customers and trade suppliers: expect phishing quoting your name, e.g. fake order, PowerPass, refund or 'invoice update' emails. Suppliers: verify any change of bank details by phone. Don't click links; use the Bunnings app or website directly.",
+   "source_name": "Kalkine (ASX announcement)",
+   "source_url": "https://kalkine.com.au/news/announcements/wesfarmers-discloses-bunnings-cyber-incident-affecting-about-70000-customer-and-supplier-records",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T18:50:00+11:00",
+   "updated_at": "2026-12-10T18:50:00+11:00"
+  },
+  {
    "id": "2026-12-10-boost-juice",
    "disclosed": "2026-12-10",
    "org": "Boost Juice (Retail Zoo)",
@@ -117,7 +133,7 @@
   {
    "id": "2026-12-10-4wd-supacentre",
    "disclosed": "2026-12-10",
-   "org": "4WD Supacentre",
+   "org": "4WD Supacentre (Adventure Kings)",
    "sector": "Retail (online, 4WD and camping)",
    "severity": "High",
    "affected_note": "Online shoppers who checked out 30 Nov–9 Dec (number not disclosed)",
@@ -128,7 +144,7 @@
    "status": "Confirmed",
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
-   "updated_at": "2026-12-10T14:35:00+11:00"
+   "updated_at": "2026-12-10T18:50:00+11:00"
   },
   {
    "id": "2026-12-09-nab-ddos",
