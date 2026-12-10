@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-11T00:05:00+11:00",
- "last_result": "No new incidents; Qld Justice likely human error",
+ "last_checked": "2026-12-11T00:50:00+11:00",
+ "last_result": "1 new (PetSure, missed earlier)",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -321,6 +321,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-05-petsure",
+   "disclosed": "2026-12-05",
+   "org": "PetSure (pet insurance administrator)",
+   "sector": "Insurance",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed; a small share of stored vet documents",
+   "data_exposed": "PetSure detected unauthorised access on 2 Dec to the cloud storage behind the portal customers use to send veterinary paperwork. It says access was limited to a small share of the documents; most of the personal information involved was customer names, postal addresses, email addresses and phone numbers, with some additional information in a small number of cases. PetSure administers pet insurance sold under many partner brands, so customers may not recognise the name.",
+   "action": "Pet insurance customers (many brands are administered by PetSure): be wary of emails, texts or calls about claims or vet paperwork. Log in through your insurer's own app or website rather than following links.",
+   "source_name": "MalwareTips (summary of PetSure incident update)",
+   "source_url": "https://malwaretips.com/blogs/?p=491023",
+   "status": "Confirmed",
+   "added_at": "2026-12-11T00:50:00+11:00",
+   "updated_at": "2026-12-11T00:50:00+11:00"
   },
   {
    "id": "2026-12-04-woolworths",
