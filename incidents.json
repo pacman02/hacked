@@ -1,7 +1,71 @@
 {
- "last_checked": "2026-12-10T08:45:00+11:00",
- "last_result": "1 new (Estia Health); updated Cabrini, Australia Post, Woolworths second incident",
+ "last_checked": "2026-12-10T14:35:00+11:00",
+ "last_result": "8 new (4WD Supacentre, McPherson's, TFE Hotels, Abnormal Beauty, Megaport, Village Roadshow, Lorna Jane, Cabcharge); 2 updated",
  "incidents": [
+  {
+   "id": "2026-12-10-tfe-hotels",
+   "disclosed": "2026-12-10",
+   "org": "TFE Hotels (Adina, Vibe, Travelodge, Rendezvous)",
+   "sector": "Hotels / accommodation",
+   "severity": "Medium",
+   "affected_note": "A subset of guests (number not disclosed)",
+   "data_exposed": "On 7 Dec an external party accessed a subset of guest reservation details held on a third-party technology platform: possibly names, contact details, stay dates and booking references. No card, bank or ID documents; TFE's internal systems not affected. Separately, Crystalbrook Collection warned of fraudulent messages targeting guests across many accommodation providers.",
+   "action": "Expect fake 'confirm your booking' or 'card declined' messages via email, SMS or WhatsApp that quote real stay dates. Never pay or enter card details from a link; call the hotel on a number from its official website.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+   "status": "Confirmed",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-mcphersons",
+   "disclosed": "2026-12-10",
+   "org": "McPherson's (ASX: MCP; Dr LeWinn's, Manicare, Lady Jayne)",
+   "sector": "Health and beauty products supplier",
+   "severity": "Medium",
+   "affected_note": "Not disclosed; orders from retailers and customers disrupted",
+   "data_exposed": "Unauthorised access to McPherson's IT systems, detected 9 Dec, stopped it fulfilling orders placed from that date. The company says the incident is contained and restoration has begun. Whether data was taken is not yet known.",
+   "action": "Customers and retail partners: expect delays and be wary of 'order problem' or 'updated bank details' emails claiming to be McPherson's; confirm by phone. Businesses: this is the supply-chain knock-on effect of the current wave; review your own incident response plan and supplier contacts.",
+   "source_name": "StockWireX (ASX announcement)",
+   "source_url": "https://stockwirex.com/asx-stock-news/consumer-staples/mcp-mcphersons-cyber-security-incident-december-2026/",
+   "status": "Investigating",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-abnormal-beauty",
+   "disclosed": "2026-12-10",
+   "org": "The Abnormal Beauty Company (The Ordinary) via Bazaarvoice",
+   "sector": "Beauty / e-commerce",
+   "severity": "Medium",
+   "affected_note": "Not disclosed; global customers incl. Australians",
+   "data_exposed": "A breach on 24 Nov at third-party review provider Bazaarvoice exposed names, nicknames, emails, order details, city/state and IP addresses. No passwords, government IDs or payment information. The company says its own systems were not affected.",
+   "action": "Expect phishing quoting your real orders or reviews. Don't click 'order issue' or 'review reward' links. Businesses: list which third-party plugins (reviews, marketing, analytics) hold your customer data.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+   "status": "Confirmed",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-4wd-supacentre",
+   "disclosed": "2026-12-10",
+   "org": "4WD Supacentre",
+   "sector": "Retail (online, 4WD and camping)",
+   "severity": "High",
+   "affected_note": "Online shoppers who checked out 30 Nov–9 Dec (number not disclosed)",
+   "data_exposed": "Payment card details may have been captured at the online checkout between 30 Nov and 9 Dec, along with customer names, addresses, emails and phone numbers. The company found the hack on 7 Dec, shut down its old e-commerce system and relaunched the site on a new platform.",
+   "action": "If you bought from 4WD Supacentre online between 30 Nov and 9 Dec: call your bank to cancel and reissue the card, and check statements for unfamiliar charges. Businesses running online stores: checkout-skimming code is common, so check your e-commerce platform is patched and monitored.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+   "status": "Confirmed",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
+  },
   {
    "id": "2026-12-09-nab-ddos",
    "disclosed": "2026-12-09",
@@ -17,6 +81,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-10T00:10:00+11:00",
    "updated_at": "2026-12-10T00:10:00+11:00"
+  },
+  {
+   "id": "2026-12-09-megaport",
+   "disclosed": "2026-12-09",
+   "org": "Megaport (ASX: MP1) – Latitude.sh platform",
+   "sector": "Cloud / network infrastructure",
+   "severity": "Medium",
+   "affected_note": "20 customer servers accessed, 5 compromised (of ~13,000 checked so far)",
+   "data_exposed": "Unauthorised activity in its Latitude.sh bare-metal cloud platform: 20 physical servers accessed, 5 compromised, and a back-office database with limited customer information appears to have been accessed. Some customers reported drained crypto wallets. Megaport's core network was not affected; ACSC notified.",
+   "action": "Latitude.sh customers: rotate all keys and credentials on your servers and check for unfamiliar access. MSPs: a reminder that hosting providers are part of your attack surface; keep secrets out of servers and use MFA on provider portals.",
+   "source_name": "Reuters via WHTC",
+   "source_url": "https://whtc.com/2026/12/08/australias-megaport-says-20-servers-accessed-in-cybersecurity-incident/",
+   "status": "Investigating",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
   },
   {
    "id": "2026-12-09-estia-health",
@@ -58,13 +138,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known; online shopping for millions of customers disrupted",
-   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping and Everyday Rewards for Woolworths supermarkets (AU & NZ), Big W and Milkrun were shut and remained offline on 10 Dec, with online orders refunded and no restoration timeframe. Reports say internal phone, email and stock systems were also affected. The NSW Police Cyber Force is investigating, and the Cyber Security Minister held an emergency meeting with Woolworths, Coles, Aldi and Metcash. Whether further data was taken is not yet known.",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping and Everyday Rewards for Woolworths supermarkets (AU & NZ), Big W and Milkrun remain offline with no restoration timeframe; online orders refunded. On 10 Dec deliveries from distribution centres restarted to the highest-trading stores, with staff using email for stock lists and some distribution centres on manual handling; Big W suppliers are also affected. The NSW Police Cyber Force is investigating, and the Cyber Security Minister held an emergency meeting with Woolworths, Coles, Aldi and Metcash. Whether further data was taken is not yet known.",
    "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
    "source_name": "Cyber Daily",
    "source_url": "https://www.cyberdaily.au/security/14550-woolworths-website-taken-down-following-a-further-cyber-security-incident",
    "status": "Investigating",
    "added_at": "2026-12-09T15:35:00+11:00",
-   "updated_at": "2026-12-10T08:45:00+11:00"
+   "updated_at": "2026-12-10T14:35:00+11:00"
   },
   {
    "id": "2026-12-08-australia-post",
@@ -74,13 +154,13 @@
    "severity": "Critical",
    "affected": 5335000,
    "affected_note": "About 5M customers + 335,000 current and former staff",
-   "data_exposed": "Customers: names, addresses, email addresses (sender and recipient details). Staff: employment details incl. salary and super fund. Australia Post says no bank, card, TFN, licence or passport data. Some people have since reported suspicious card transactions to the ABC; a link to the breach is not confirmed. The federal government is investigating whether Australia Post met its reporting obligations (it detected the breach on 4 Dec).",
+   "data_exposed": "Customers: names, addresses, email addresses (sender and recipient details). Staff: employment details incl. salary and super fund. Australia Post says no bank, card, TFN, licence or passport data. ABC News Verify found people reporting suspicious card charges after the attack; a link is not confirmed. The PM and Attorney-General learned of the breach through the media; the PM called that unacceptable, and the government is investigating whether Australia Post met reporting obligations (detected 4 Dec, disclosed 8 Dec). Minister Wells says Australia Post has told the government the threat is shut down.",
    "action": "Expect fake parcel/delivery texts and emails, especially before Christmas. Australia Post is emailing affected people, so scam copies will look real. Check card statements and report anything unusual to your bank. Staff with super details exposed: watch for fake super fund contact.",
    "source_name": "ABC News",
    "source_url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
-   "updated_at": "2026-12-10T08:45:00+11:00"
+   "updated_at": "2026-12-10T14:35:00+11:00"
   },
   {
    "id": "2026-12-07-2027-dataleaks-health-claims",
@@ -97,6 +177,22 @@
    "status": "Unverified claim",
    "added_at": "2026-12-09T15:30:00+11:00",
    "updated_at": "2026-12-09T15:30:00+11:00"
+  },
+  {
+   "id": "2026-12-05-village-roadshow-theme-parks",
+   "disclosed": "2026-12-05",
+   "org": "Village Roadshow Theme Parks (via accesso)",
+   "sector": "Entertainment / ticketing",
+   "severity": "Medium",
+   "affected_note": "Not disclosed; pass holders and ticket buyers",
+   "data_exposed": "Customer personal information accessed in a cyber incident at global ticketing provider accesso. accesso says no payment or banking information was involved. Some pass and ticket barcodes are being reissued. SEA LIFE Sydney Aquarium is also understood to be affected.",
+   "action": "Pass holders: use only the replacement pass sent through official channels and ignore 'pass renewal' or 'refund' links. Expect scams themed on Movie World, Sea World and Wet'n'Wild over the holidays.",
+   "source_name": "Australasian Leisure Management",
+   "source_url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident",
+   "status": "Confirmed",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
   },
   {
    "id": "2026-12-04-woolworths",
@@ -227,6 +323,22 @@
    "updated_at": "2026-12-10T00:10:00+11:00"
   },
   {
+   "id": "2026-12-01-lorna-jane",
+   "disclosed": "2026-12-01",
+   "org": "Lorna Jane",
+   "sector": "Retail (activewear)",
+   "severity": "Medium",
+   "affected_note": "Not disclosed",
+   "data_exposed": "An unauthorised party accessed customer information held by a third-party provider. Lorna Jane emailed customers warning of convincing scam texts.",
+   "action": "Customers: be wary of texts or emails about orders, deliveries or rewards; contact Lorna Jane only via its official website.",
+   "source_name": "YourLifeChoices",
+   "source_url": "https://www.yourlifechoices.com.au/retail/shopped-with-this-activewear-brand-watch-for-convincing-scam-texts/",
+   "status": "Confirmed",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
    "id": "2026-11-26-flight-centre",
    "disclosed": "2026-11-26",
    "org": "Flight Centre Travel Group (incl. Travel Associates, Cruiseabout)",
@@ -241,6 +353,22 @@
    "status": "Investigating",
    "added_at": "2026-12-09T13:55:00+11:00",
    "updated_at": "2026-12-09T13:55:00+11:00"
+  },
+  {
+   "id": "2026-11-26-cabcharge",
+   "disclosed": "2026-11-26",
+   "org": "Cabcharge",
+   "sector": "Transport payments (taxi)",
+   "severity": "Medium",
+   "affected_note": "Some account applicants and cardholders (number not disclosed)",
+   "data_exposed": "A threat actor accessed a supplier-managed content management system, which may have exposed personal information of some Cabcharge account applicants and cardholders.",
+   "action": "Cabcharge account holders: watch for fake account or card-renewal messages and review card statements. Businesses using Cabcharge accounts: check who has access and update contact details.",
+   "source_name": "Peter A Clarke",
+   "source_url": "https://www.peteraclarke.com.au/2026/11/26/signficant-data-breaches-in-australia-during-november/",
+   "status": "Investigating",
+   "affected": null,
+   "added_at": "2026-12-10T14:35:00+11:00",
+   "updated_at": "2026-12-10T14:35:00+11:00"
   },
   {
    "id": "2026-11-25-1password",
