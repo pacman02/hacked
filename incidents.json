@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T21:15:00+11:00",
- "last_result": "No new incidents; updated Estia Health and Bunnings",
+ "last_checked": "2026-12-10T21:25:00+11:00",
+ "last_result": "2 new (Qld Dept of Justice, Qantas/Amadeus); Monash IVF ransom deadline",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -17,6 +17,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-qld-dept-justice",
+   "disclosed": "2026-12-10",
+   "org": "Queensland Government – Department of Justice",
+   "sector": "State government",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed; department has 4,000+ staff across 100+ locations",
+   "data_exposed": "Cyber attack on Thursday afternoon (10 Dec); the Queensland Government says a malicious actor may have obtained information and data was taken, but has given no figures on how much or what type. The department oversees courts and tribunals, Crown Law, Births Deaths & Marriages, Office of Fair Trading, Blue Card Services and Victim Assist. Some Queensland government websites and services may be interrupted, and Queensland public school websites were also taken offline. Officials say there is no evidence yet linking it to the NemesIIS Microsoft flaw.",
+   "action": "Queenslanders who've dealt with BDM, Fair Trading, Blue Card or Victim Assist: be alert to scam contact quoting those dealings and never confirm identity details by phone or link. Government and legal-sector clients: apply December Microsoft patches and review remote access now.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+   "status": "Investigating",
+   "added_at": "2026-12-10T21:25:00+11:00",
+   "updated_at": "2026-12-10T21:25:00+11:00"
   },
   {
    "id": "2026-12-10-nemesiis-dotnet-cve-2026-142748",
@@ -314,13 +330,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Health and treatment details copied for some patients, possibly with names, contact details, dates of birth, Medicare numbers, bank account and other financial details. No evidence yet of publication.",
+   "data_exposed": "Health and treatment details copied for some patients, possibly with names, contact details, dates of birth, Medicare numbers, bank account and other financial details. A hacker group has now given Monash IVF until 9am AEDT Sunday 13 Dec to pay or see patient data released.",
    "action": "Attackers used a website vulnerability plus social engineering. Affected patients will be contacted; watch for scam emails and calls, and monitor bank accounts. For businesses: patch public websites and train staff to verify requests.",
    "source_name": "The Medical Republic",
    "source_url": "https://medicalrepublic.com.au/monash-ivf-confirms-patient-data-copied/131626",
    "status": "Developing",
    "added_at": "2026-12-04T18:00:00+11:00",
-   "updated_at": "2026-12-08T23:30:00+11:00"
+   "updated_at": "2026-12-10T21:25:00+11:00"
   },
   {
    "id": "2026-12-04-doordash",
@@ -529,6 +545,22 @@
    "status": "Investigating",
    "added_at": "2026-12-10T00:10:00+11:00",
    "updated_at": "2026-12-10T00:10:00+11:00"
+  },
+  {
+   "id": "2026-11-03-qantas-amadeus",
+   "disclosed": "2026-11-03",
+   "org": "Qantas (via Amadeus booking system)",
+   "sector": "Airlines / travel technology",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not yet known for Qantas (Cathay ~53,000 bookings, JAL ~92,000 passengers via same incident)",
+   "data_exposed": "Global travel-tech provider Amadeus suffered a cyberattack affecting numerous airlines; booking information may have been accessible since 2023. Qantas says its own systems and databases were not affected and it has notified the ACSC and National Office of Cyber Security. Amadeus says the vulnerability is fixed.",
+   "action": "Qantas customers: expect booking-themed phishing (fake changes, refunds, 'confirm payment' requests). Check bookings only in the Qantas app or website.",
+   "source_name": "ACS Information Age",
+   "source_url": "https://ia.acs.org.au/article/2026/qantas-customers-caught-up-in-global-airline-data-breach.html",
+   "status": "Investigating",
+   "added_at": "2026-12-10T21:25:00+11:00",
+   "updated_at": "2026-12-10T21:25:00+11:00"
   }
  ]
 }
