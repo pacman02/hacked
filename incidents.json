@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-11T09:35:00+11:00",
- "last_result": "1 new (James Cook University)",
+ "last_checked": "2026-12-11T10:35:00+11:00",
+ "last_result": "1 new (SEA LIFE Melbourne, missed earlier)",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -369,6 +369,22 @@
    "status": "Developing",
    "added_at": "2026-12-04T18:00:00+11:00",
    "updated_at": "2026-12-10T20:10:00+11:00"
+  },
+  {
+   "id": "2026-12-04-sea-life-melbourne",
+   "disclosed": "2026-12-04",
+   "org": "SEA LIFE Melbourne Aquarium (Merlin Entertainments)",
+   "sector": "Tourism and attractions",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed; annual pass holders",
+   "data_exposed": "Unauthorised access to an external booking provider was used to retrieve annual pass records. Names, dates of birth, addresses, phone numbers, emails and annual pass barcodes may be exposed, including details of family members linked to passes. Investigation continuing; no confirmed scam use yet. Appears linked to the wave of attraction booking-platform breaches (see Village Roadshow Theme Parks).",
+   "action": "SEA LIFE Melbourne pass holders: be wary of emails or texts about pass renewals, refunds or 'verification', and don't click links; manage your pass through the official site. Tourism and attraction clients: review third-party booking providers' security and data retention.",
+   "source_name": "YourLifeChoices",
+   "source_url": "https://www.yourlifechoices.com.au/technology/melbourne-aquarium-pass-holders-warned-after-personal-data-breach/",
+   "status": "Confirmed",
+   "added_at": "2026-12-11T10:35:00+11:00",
+   "updated_at": "2026-12-11T10:35:00+11:00"
   },
   {
    "id": "2026-12-04-regis-healthcare",
