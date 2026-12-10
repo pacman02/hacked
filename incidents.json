@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-10T20:10:00+11:00",
- "last_result": "Updated Woolworths (10.3M records advertised for sale)",
+ "last_checked": "2026-12-10T21:15:00+11:00",
+ "last_result": "No new incidents; updated Estia Health and Bunnings",
  "incidents": [
   {
    "id": "2026-12-10-tfe-hotels",
@@ -90,13 +90,13 @@
    "severity": "Medium",
    "affected": 70000,
    "affected_note": "About 70,000 customer and supplier records",
-   "data_exposed": "Bunnings identified unauthorised access by a third party to a Bunnings database and contained it. About 70,000 customer and supplier records were accessed: names, email addresses and, in some cases, phone numbers. Wesfarmers says credit card information, dates of birth and transaction history were not involved.",
+   "data_exposed": "Bunnings detected an attack on 9 Dec: an unidentified party used a system vulnerability to access a Bunnings database, now contained. About 70,000 customer and supplier records in Australia and New Zealand were accessed: names, email addresses and, in some cases, phone numbers. Wesfarmers says credit card information, dates of birth, transaction history and passwords were not involved; privacy regulators in both countries notified.",
    "action": "Bunnings customers and trade suppliers: expect phishing quoting your name, e.g. fake order, PowerPass, refund or 'invoice update' emails. Suppliers: verify any change of bank details by phone. Don't click links; use the Bunnings app or website directly.",
    "source_name": "Kalkine (ASX announcement)",
    "source_url": "https://kalkine.com.au/news/announcements/wesfarmers-discloses-bunnings-cyber-incident-affecting-about-70000-customer-and-supplier-records",
    "status": "Confirmed",
    "added_at": "2026-12-10T18:50:00+11:00",
-   "updated_at": "2026-12-10T18:50:00+11:00"
+   "updated_at": "2026-12-10T21:15:00+11:00"
   },
   {
    "id": "2026-12-10-boost-juice",
@@ -186,13 +186,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed. Hacker claims ~15,000 sensitive files",
-   "data_exposed": "Estia Health, one of Australia's largest aged care providers, confirmed on 9 Dec that an outside party gained unauthorised access to its systems. The '2027 Dataleaks' group listed it on 6 Dec, claiming about 15,000 sensitive files. What data was taken has not been confirmed.",
+   "data_exposed": "Estia Health, one of Australia's largest aged care providers, confirmed unauthorised access to its systems (9 Dec) and has since reported a data breach involving highly sensitive patient records and financial information. The '2027 Dataleaks' group listed it on 6 Dec, claiming ~15,000 sensitive files, and says it has stolen data from at least 10 other Australian health and aged care providers in recent weeks.",
    "action": "Residents, families and staff: be wary of unexpected calls, emails or texts about care, fees or accounts, and verify by calling Estia on a known number. Aged care and health businesses: this group is hitting the sector hard; check MFA, remote access and backups now.",
    "source_name": "The Nightly",
    "source_url": "https://thenightly.com.au/politics/australia/australias-data-breach-crisis-signals-a-fundamental-shift-in-the-battle-against-cyber-crime-c-23273581",
    "status": "Confirmed",
    "added_at": "2026-12-10T08:45:00+11:00",
-   "updated_at": "2026-12-10T08:45:00+11:00"
+   "updated_at": "2026-12-10T21:15:00+11:00"
   },
   {
    "id": "2026-12-09-4cyte-pathology",
