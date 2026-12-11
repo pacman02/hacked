@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-11T18:08:00+11:00",
- "last_result": "No new incidents; Australia Post staff count updated",
+ "last_checked": "2026-12-11T22:46:00+11:00",
+ "last_result": "1 new (David Jones)",
  "incidents": [
   {
    "id": "2026-12-11-regional-australia-bank",
@@ -17,6 +17,22 @@
    "status": "Investigating",
    "added_at": "2026-12-11T15:05:00+11:00",
    "updated_at": "2026-12-11T15:05:00+11:00"
+  },
+  {
+   "id": "2026-12-11-david-jones",
+   "disclosed": "2026-12-11",
+   "org": "David Jones",
+   "sector": "Retail (department store; loyalty program)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed; loyalty program members",
+   "data_exposed": "David Jones confirmed customer data was breached in a cyber attack on its systems on 10 Dec that caught up its loyalty program. Exposed details include names and emails. Financial data is not included.",
+   "action": "David Jones customers and loyalty members: expect convincing fake emails about points, vouchers, Christmas offers or account problems. Don't click links; log in through the official app or website.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "status": "Confirmed",
+   "added_at": "2026-12-11T22:46:00+11:00",
+   "updated_at": "2026-12-11T22:46:00+11:00"
   },
   {
    "id": "2026-12-11-attorney-generals-department",
