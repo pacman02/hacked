@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-11T15:05:00+11:00",
- "last_result": "1 new (Regional Australia Bank); 2 earlier added (Hampr, NSW Treasury); AG Dept and Woolworths updated",
+ "last_checked": "2026-12-11T15:25:00+11:00",
+ "last_result": "2 new (Exchange Server zero-day, Nestlé)",
  "incidents": [
   {
    "id": "2026-12-11-regional-australia-bank",
@@ -65,6 +65,22 @@
    "status": "Investigating",
    "added_at": "2026-12-10T21:25:00+11:00",
    "updated_at": "2026-12-11T00:05:00+11:00"
+  },
+  {
+   "id": "2026-12-10-nestle",
+   "disclosed": "2026-12-10",
+   "org": "Nestlé (global; Nespresso, KitKat, Nescafé)",
+   "sector": "Food and beverage (global)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed; Australian impact not confirmed",
+   "data_exposed": "Nestlé confirmed unauthorised third-party access to some company data, including employee information and certain consumer and partner data. A hacking group reportedly claims about 360,000 files (51 GB) and demanded US$80 million (about A$123 million) in cryptocurrency; Nestlé has not confirmed the claim or the demand. Whether Australian consumers or staff are affected is not yet known.",
+   "action": "Nestlé and Nespresso customers, partners and staff: be wary of emails about orders, accounts, invoices or payment changes, and verify via official channels.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "status": "Confirmed",
+   "added_at": "2026-12-11T15:25:00+11:00",
+   "updated_at": "2026-12-11T15:25:00+11:00"
   },
   {
    "id": "2026-12-10-nemesiis-dotnet-cve-2026-142748",
@@ -273,6 +289,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-09-exchange-zero-day-cve-2026-145693",
+   "disclosed": "2026-12-09",
+   "org": "Microsoft Exchange Server (on-premises) – CVE-2026-145693",
+   "sector": "Software vulnerability (email)",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "Any organisation running on-premises Exchange Server with Outlook on the web exposed",
+   "data_exposed": "Actively exploited zero-day: a cross-site scripting flaw lets unauthenticated attackers run malicious scripts in users' Outlook on the web sessions; if a recipient views a specially crafted email, the attacker could read or send messages as that user. Not fixed in the 8 Dec Patch Tuesday release; on-premises Exchange Server Subscription Edition has no permanent fix yet. Exchange Online (Microsoft 365) is unaffected.",
+   "action": "Clients with on-premises Exchange: apply Microsoft's emergency mitigation now and verify it with the Exchange Health Checker; the mitigation does not cover OWA opened in Internet Explorer or Edge IE mode. Restrict OWA exposure, watch for unusual mailbox rules or sent items, and patch as soon as a fix ships. Exchange Online clients need no action.",
+   "source_name": "CyberInsider",
+   "source_url": "https://cyberinsider.com/windows-11-december-2026-patch-tuesday-update/",
+   "status": "Developing",
+   "added_at": "2026-12-11T15:25:00+11:00",
+   "updated_at": "2026-12-11T15:25:00+11:00"
   },
   {
    "id": "2026-12-09-estia-health",
