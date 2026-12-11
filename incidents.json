@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-11T12:30:00+11:00",
- "last_result": "2026 backfill: 63 earlier incidents added",
+ "last_checked": "2026-12-11T11:48:00+11:00",
+ "last_result": "2 new today (Attorney-General's Dept, OFX); 2026 backfill: 63 earlier incidents added",
  "incidents": [
   {
    "id": "2026-12-11-attorney-generals-department",
@@ -544,7 +544,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-12-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-26-flight-centre",
@@ -592,7 +592,7 @@
    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
    "status": "Confirmed",
    "added_at": "2026-11-25T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-25-1password",
@@ -704,7 +704,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-01-tca-accountants",
@@ -720,7 +720,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-01-optimizely-card-skimmer",
@@ -736,7 +736,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-01-first-state-auctions",
@@ -752,7 +752,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-01-epichealth-medical-clinics",
@@ -768,7 +768,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-01-calvary-christian-college",
@@ -784,7 +784,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-11-01-bookeasy",
@@ -800,7 +800,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-02-ofx",
@@ -832,7 +832,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-rms-cloud",
@@ -848,7 +848,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-nt-health-royal-darwin",
@@ -864,7 +864,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-napoleon-perdis",
@@ -880,7 +880,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-mandurah-ses",
@@ -896,7 +896,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-icon-oncology",
@@ -912,7 +912,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Unverified claim",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-federal-courts-offshoring",
@@ -928,7 +928,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-canva",
@@ -944,7 +944,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-10-01-bathurst-rsl",
@@ -960,7 +960,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-11-nol8-mighty-kingdom",
@@ -976,7 +976,7 @@
    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
    "status": "Confirmed",
    "added_at": "2026-09-11T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-stake-drivewealth",
@@ -992,7 +992,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-services-australia-medicare-portal",
@@ -1008,7 +1008,7 @@
    "source_url": "https://playciso.com/blog/australian-data-breaches-2026-whats-confirmed",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-rx-management",
@@ -1024,7 +1024,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-qld-dept-customer-services",
@@ -1040,7 +1040,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-qantas-capella-sydney",
@@ -1056,7 +1056,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-mathspace",
@@ -1072,7 +1072,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-james-fallon-high",
@@ -1088,7 +1088,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-09-01-ebr-systems",
@@ -1104,7 +1104,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-09-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-08-19-quest-apartment-hotels",
@@ -1120,7 +1120,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-08-19T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-08-13-nick-scali",
@@ -1136,7 +1136,7 @@
    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
    "status": "Confirmed",
    "added_at": "2026-08-13T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-08-01-updoc",
@@ -1152,7 +1152,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-08-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-08-01-tixel",
@@ -1168,7 +1168,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-08-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-08-01-oz-hair-and-beauty",
@@ -1184,7 +1184,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-08-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-08-01-hachette-alliance-distribution",
@@ -1200,7 +1200,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-08-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-08-01-bendigo-bank-alliance",
@@ -1216,7 +1216,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-08-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-22-origin-energy",
@@ -1232,7 +1232,7 @@
    "source_url": "https://playciso.com/blog/australian-data-breaches-2026-whats-confirmed",
    "status": "Confirmed",
    "added_at": "2026-07-22T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-01-townsville-christian-college",
@@ -1248,7 +1248,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-07-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-01-teletrac-navman",
@@ -1264,7 +1264,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Unverified claim",
    "added_at": "2026-07-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-01-partnered-health",
@@ -1280,7 +1280,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-07-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-01-lifeline-australia",
@@ -1296,7 +1296,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-07-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-01-go2-health",
@@ -1312,7 +1312,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-07-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-01-ey-australia",
@@ -1328,7 +1328,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-07-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-07-01-court-services-victoria",
@@ -1344,7 +1344,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-07-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-reynella-east-college",
@@ -1360,7 +1360,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-ochre-medical",
@@ -1376,7 +1376,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Unverified claim",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-nsw-rfs",
@@ -1392,7 +1392,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-nsw-dept-education-records",
@@ -1408,7 +1408,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-needlework-tours",
@@ -1424,7 +1424,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-miff",
@@ -1440,7 +1440,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Unverified claim",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-mackay-sugar",
@@ -1456,7 +1456,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-06-01-harcourts",
@@ -1472,7 +1472,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Unverified claim",
    "added_at": "2026-06-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-05-26-bsp-financial",
@@ -1488,7 +1488,7 @@
    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
    "status": "Confirmed",
    "added_at": "2026-05-26T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-05-05-als",
@@ -1504,7 +1504,7 @@
    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
    "status": "Confirmed",
    "added_at": "2026-05-05T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-05-01-canvas-instructure",
@@ -1520,7 +1520,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-05-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-04-30-australian-clinical-labs",
@@ -1536,7 +1536,7 @@
    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
    "status": "Confirmed",
    "added_at": "2026-04-30T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-04-01-generation-development",
@@ -1552,7 +1552,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-04-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-04-01-gelatissimo",
@@ -1568,7 +1568,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-04-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-04-01-booking-com",
@@ -1584,7 +1584,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-04-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-03-01-lexisnexis",
@@ -1600,7 +1600,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-03-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-02-01-youx",
@@ -1616,7 +1616,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-02-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-02-01-hazeldenes",
@@ -1632,7 +1632,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-02-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-01-15-vic-dept-education",
@@ -1648,7 +1648,7 @@
    "source_url": "https://playciso.com/blog/australian-data-breaches-2026-whats-confirmed",
    "status": "Confirmed",
    "added_at": "2026-01-15T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-01-04-prosura",
@@ -1664,7 +1664,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-01-04T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
    "id": "2026-01-01-regis-resources",
@@ -1680,7 +1680,7 @@
    "source_url": "https://www.webberinsurance.com.au/data-breaches-list",
    "status": "Confirmed",
    "added_at": "2026-01-01T09:00:00+11:00",
-   "updated_at": "2026-12-11T12:30:00+11:00"
+   "updated_at": "2026-12-11T11:48:00+11:00"
   }
  ]
 }
