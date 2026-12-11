@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-11T23:30:00+11:00",
- "last_result": "Full-year cross-check: 23 new (incl. Mind Australia, Everlight Radiology, Repco), 23 entries given exact dates",
+ "last_checked": "2026-12-12T07:33:00+11:00",
+ "last_result": "3 new (Latrobe Community Health, Wolters Kluwer, Uni of Sydney), 4 older claims added, Mind Australia updated",
  "incidents": [
+  {
+   "id": "2026-12-11-university-of-sydney-maths",
+   "disclosed": "2026-12-11",
+   "org": "University of Sydney (School of Mathematics and Statistics)",
+   "sector": "University",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Cyber incident confirmed at the School of Mathematics and Statistics; two servers taken offline to contain it. No data impact disclosed.",
+   "action": "No action needed for the public. Business clients: a reminder to test backups and incident response plans.",
+   "source_name": "ABC News live blog, 11 Dec",
+   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "status": "Investigating",
+   "added_at": "2026-12-12T07:33:00+11:00",
+   "updated_at": "2026-12-12T07:33:00+11:00"
+  },
   {
    "id": "2026-12-11-regional-australia-bank",
    "disclosed": "2026-12-11",
@@ -122,13 +138,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Extortion group 2027 Dataleaks (the group behind Estia Health and ForHealth claims) listed the mental health provider on its leak site. Mind Australia has issued a statement but has not confirmed what data, if any, was taken.",
+   "data_exposed": "Mind Australia confirmed it is investigating after extortion group 2027 Dataleaks (the group behind Estia, ForHealth and Latrobe Community Health claims) listed it. The group claims clinical files, a client workbook with 9,522 contact IDs, 1,685 NDIS IDs, billing records and records for 1,605 staff. Not yet confirmed by Mind Australia.",
    "action": "Watch for scam emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts. Health-data extortion: if contacted directly by the hackers, don't reply or pay; report to ReportCyber (cyber.gov.au) and the provider.",
-   "source_name": "Cyber Security Hunter ANZ tracker (citing ABC News)",
-   "source_url": "https://cybersecurityhunter.com/breach-tracker/",
-   "status": "Unverified claim",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims",
+   "status": "Investigating",
    "added_at": "2026-12-11T23:30:00+11:00",
-   "updated_at": "2026-12-11T23:30:00+11:00"
+   "updated_at": "2026-12-12T07:33:00+11:00"
   },
   {
    "id": "2026-12-10-mcphersons",
@@ -403,6 +419,22 @@
    "updated_at": "2026-12-11T15:05:00+11:00"
   },
   {
+   "id": "2026-12-08-latrobe-community-health",
+   "disclosed": "2026-12-08",
+   "org": "Latrobe Community Health Service",
+   "sector": "Community health / aged care / disability",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Extortion group 2027 Dataleaks (same group as Estia, Mind Australia, ForHealth) listed the Gippsland-based provider; it has acknowledged a security incident and says care continues. What data was taken is not confirmed.",
+   "action": "Clients and staff: watch for scam calls, texts and emails using your health or NDIS details; if contacted by the hackers don't reply or pay, report to ReportCyber (cyber.gov.au).",
+   "source_name": "IronSights live tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
+   "status": "Investigating",
+   "added_at": "2026-12-12T07:33:00+11:00",
+   "updated_at": "2026-12-12T07:33:00+11:00"
+  },
+  {
    "id": "2026-12-08-australia-post",
    "disclosed": "2026-12-08",
    "org": "Australia Post",
@@ -657,6 +689,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-01T09:00:00+11:00",
    "updated_at": "2026-12-11T11:48:00+11:00"
+  },
+  {
+   "id": "2026-11-30-wolters-kluwer",
+   "disclosed": "2026-11-30",
+   "org": "Wolters Kluwer (CCH tax and accounting software)",
+   "sector": "Software / professional services",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Direwolf extortion group claims to have taken about 17.9 TB including source code, contracts, legal documents and customer profiles. Wolters Kluwer is investigating a 'potential' incident. Australian customers include Australia Post, Moore Australia and the Australian College of Nursing.",
+   "action": "Accounting and legal clients using CCH iFirm or other Wolters Kluwer products: expect vendor-themed phishing and fake invoices; confirm any payment or bank-detail changes by phone; make sure MFA is on.",
+   "source_name": "Lawyers Weekly",
+   "source_url": "https://www.lawyersweekly.com.au/biglaw/45592-wolters-kluwer-investigates-potential-cyber-incident",
+   "status": "Investigating",
+   "added_at": "2026-12-12T07:33:00+11:00",
+   "updated_at": "2026-12-12T07:33:00+11:00"
   },
   {
    "id": "2026-11-26-flight-centre",
@@ -1523,6 +1571,22 @@
    "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
+   "id": "2026-07-27-west-african-resources",
+   "disclosed": "2026-07-27",
+   "org": "West African Resources",
+   "sector": "Mining",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Deadlock ransomware group claims to have stolen and published company data from the Perth-based gold miner.",
+   "action": "No action needed for the public. Business clients: a reminder to test backups and incident response plans.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/13961-exclusive-australian-mining-firm-west-african-resources-suffers-alleged-data-breach",
+   "status": "Unverified claim",
+   "added_at": "2026-07-27T09:00:00+11:00",
+   "updated_at": "2026-12-12T07:33:00+11:00"
+  },
+  {
    "id": "2026-07-01-go2-health",
    "disclosed": "2026-07-23",
    "org": "GO2 Health",
@@ -1667,6 +1731,22 @@
    "updated_at": "2026-12-11T23:30:00+11:00"
   },
   {
+   "id": "2026-06-23-bet365",
+   "disclosed": "2026-06-23",
+   "org": "bet365",
+   "sector": "Online betting (global)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "A seller claims a database of 100+ million bet365 user records, including Australian banking details. Not confirmed by bet365.",
+   "action": "bet365 customers: change your password, turn on 2-step verification, and watch statements for unknown debits.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/13789-exclusive-aussie-banking-details-swept-in-alleged-bet365-breach",
+   "status": "Unverified claim",
+   "added_at": "2026-06-23T09:00:00+11:00",
+   "updated_at": "2026-12-12T07:33:00+11:00"
+  },
+  {
    "id": "2026-06-22-elina-medical-weight-loss",
    "disclosed": "2026-06-22",
    "org": "Elina Medical Weight Loss Clinic",
@@ -1731,6 +1811,22 @@
    "updated_at": "2026-12-11T23:30:00+11:00"
   },
   {
+   "id": "2026-06-10-debras",
+   "disclosed": "2026-06-10",
+   "org": "DeBra's (lingerie retailer)",
+   "sector": "Retail",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "196,800 customers (claimed)",
+   "data_exposed": "Hacker '2019' claims 196,800 customer records and 1.2 million order records, posting a sample.",
+   "action": "Watch for scam emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/13724-exclusive-2019-claims-breach-of-australian-lingerie-retailer",
+   "status": "Unverified claim",
+   "added_at": "2026-06-10T09:00:00+11:00",
+   "updated_at": "2026-12-12T07:33:00+11:00"
+  },
+  {
    "id": "2026-06-01-mackay-sugar",
    "disclosed": "2026-06-10",
    "org": "Mackay Sugar",
@@ -1745,6 +1841,22 @@
    "status": "Confirmed",
    "added_at": "2026-06-01T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-06-03-acmi",
+   "disclosed": "2026-06-03",
+   "org": "Australian Centre for the Moving Image (ACMI)",
+   "sector": "Arts / culture",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "25,000+ customers (claimed)",
+   "data_exposed": "Hacker '2019' published what they claim is data on more than 25,000 ACMI customers: names, emails, gender, dates of birth, sign-in and invoicing details.",
+   "action": "Watch for scam emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/13692-exclusive-hacker-claims-breach-of-the-australian-centre-for-the-moving-image-pii-allegedly-compromised",
+   "status": "Unverified claim",
+   "added_at": "2026-06-03T09:00:00+11:00",
+   "updated_at": "2026-12-12T07:33:00+11:00"
   },
   {
    "id": "2026-06-02-hampr",
