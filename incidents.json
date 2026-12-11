@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-11T10:35:00+11:00",
- "last_result": "1 new (SEA LIFE Melbourne, missed earlier)",
+ "last_checked": "2026-12-11T11:50:00+11:00",
+ "last_result": "2 new (Attorney-General's Dept, OFX); Mind Australia confirms investigation",
  "incidents": [
+  {
+   "id": "2026-12-11-attorney-generals-department",
+   "disclosed": "2026-12-11",
+   "org": "Attorney-General's Department (federal)",
+   "sector": "Federal government",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "A small number of the ~2,500 accredited family dispute resolution practitioners on the public register",
+   "data_exposed": "Hackers accessed practitioners' full names and pseudonyms, dates of birth, addresses and phone numbers. The department says financial records, client information and proof-of-identity documents were not accessed. People working in the family court system and on domestic violence cases have been warned to review their safety arrangements. Investigation ongoing.",
+   "action": "Family law and dispute resolution practitioners: review personal safety arrangements, treat unexpected contact with caution, and consider silent electoral enrolment. Legal-sector clients: check exposure of staff home addresses and phone numbers in public or partner registers.",
+   "source_name": "ABC News (citing Sydney Morning Herald)",
+   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "status": "Confirmed",
+   "added_at": "2026-12-11T11:50:00+11:00",
+   "updated_at": "2026-12-11T11:50:00+11:00"
+  },
   {
    "id": "2026-12-10-tfe-hotels",
    "disclosed": "2026-12-10",
@@ -314,13 +330,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Listed on 7 Dec by the '2027 Dataleaks' group alongside 4Cyte, Cabrini, Albury Wodonga Health, Regis and ForHealth, with claimed employee, patient, imaging and client records. Latrobe and Mind Australia have since issued statements about incidents but have not confirmed the group's claims.",
+   "data_exposed": "Listed on 7 Dec by the '2027 Dataleaks' group alongside 4Cyte, Cabrini, Albury Wodonga Health, Regis and ForHealth, with claimed employee, patient, imaging and client records. Mind Australia has confirmed it is responding to a cyber incident and urgently investigating the claims, which include client billing records with NDIS IDs, clinical files for at least 11 clients (many of them minors) and a payroll report for 593 staff. Latrobe has also issued a statement. None has confirmed the group's figures.",
    "action": "Unverified for now. Patients and staff of these providers: be cautious of unexpected contact about appointments, scans or results. Health clients: treat this wave as a prompt to check MFA, remote access and backups.",
-   "source_name": "BreachNews",
-   "source_url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims",
    "status": "Unverified claim",
    "added_at": "2026-12-09T15:30:00+11:00",
-   "updated_at": "2026-12-10T22:35:00+11:00"
+   "updated_at": "2026-12-11T11:50:00+11:00"
   },
   {
    "id": "2026-12-05-village-roadshow-theme-parks",
@@ -641,6 +657,22 @@
    "status": "Investigating",
    "added_at": "2026-12-10T21:25:00+11:00",
    "updated_at": "2026-12-10T21:25:00+11:00"
+  },
+  {
+   "id": "2026-10-02-ofx",
+   "disclosed": "2026-10-02",
+   "org": "OFX Group",
+   "sector": "Financial services (payments)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed; some clients and other individuals",
+   "data_exposed": "OFX confirmed unauthorised access to some client and other individuals' data (disclosed 2 Oct, updated 15 Oct). Databases supporting client platforms, client accounts and funds were not accessed, and OFX says none of the accessed data can be used to make a payment. The ABC re-reported the incident on 11 Dec after reader tips.",
+   "action": "OFX clients: watch for scam emails or calls about transfers, exchange rates or 'account verification'; confirm any change of beneficiary bank details by calling OFX on a known number.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "status": "Confirmed",
+   "added_at": "2026-12-11T11:50:00+11:00",
+   "updated_at": "2026-12-11T11:50:00+11:00"
   }
  ]
 }
