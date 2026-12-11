@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-11T16:29:00+11:00",
- "last_result": "No new incidents since 3:25pm",
+ "last_checked": "2026-12-11T18:08:00+11:00",
+ "last_result": "No new incidents; Australia Post staff count updated",
  "incidents": [
   {
    "id": "2026-12-11-regional-australia-bank",
@@ -360,15 +360,15 @@
    "org": "Australia Post",
    "sector": "Postal / logistics",
    "severity": "Critical",
-   "affected": 5335000,
-   "affected_note": "About 5M customers + 335,000 current and former staff",
+   "affected": 5388000,
+   "affected_note": "About 5M customers + about 388,000 current and former staff (CEO's latest figure; earlier reported as 335,000)",
    "data_exposed": "Customers: names, addresses, email addresses (sender and recipient details). Staff: employment details incl. salary and super fund. Australia Post says no bank, card, TFN, licence or passport data. ABC News Verify found people reporting suspicious card charges after the attack; a link is not confirmed. The PM and Attorney-General learned of the breach through the media; the PM called that unacceptable, and the government is investigating whether Australia Post met reporting obligations (detected 4 Dec, disclosed 8 Dec). Minister Wells says Australia Post has told the government the threat is shut down.",
    "action": "Expect fake parcel/delivery texts and emails, especially before Christmas. Australia Post is emailing affected people, so scam copies will look real. Check card statements and report anything unusual to your bank. Staff with super details exposed: watch for fake super fund contact.",
    "source_name": "ABC News",
    "source_url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
-   "updated_at": "2026-12-10T14:35:00+11:00"
+   "updated_at": "2026-12-11T18:08:00+11:00"
   },
   {
    "id": "2026-12-07-2027-dataleaks-health-claims",
