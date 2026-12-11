@@ -54,6 +54,11 @@ h2::before { content: "// "; color: var(--g2); }
 .seg button { font: inherit; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: transparent; color: var(--g2); border: 0; padding: 6px 12px; cursor: pointer; text-shadow: inherit; }
 .seg button + button { border-left: 1px solid var(--dim); }
 .seg button[aria-pressed="true"] { background: var(--g); color: var(--bg); text-shadow: none; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; }
+.filters label { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--g2); }
+.filters select { font: inherit; font-size: 12px; letter-spacing: .06em; text-transform: none; color: var(--g); background: rgba(0,20,6,.9); border: 1px solid var(--dim); padding: 5px 8px; cursor: pointer; text-shadow: inherit; }
+.filters select:focus-visible { outline: 1px solid var(--g); outline-offset: 2px; }
+.filters option, .filters optgroup { background: #020a04; color: #00ff41; }
 .showing { margin: 6px 0; font-size: 12px; color: var(--g2); }
 
 .tablewrap { border: 1px solid var(--dim); background: rgba(0,14,4,.82); box-shadow: 0 0 20px rgba(0,255,65,.1); }
@@ -114,7 +119,7 @@ footer a { color: var(--g2); }
   95% { transform: translate(-2px,1px); text-shadow: 3px 0 var(--red), -3px 0 #00e5ff; }
   97% { transform: none; }
 }
-@media print { #rain, .scan, .seg, .count { display: none; } body { background: #fff; } * { color: #000 !important; text-shadow: none !important; background: none !important; } }
+@media print { #rain, .scan, .seg, .filters, .count { display: none; } body { background: #fff; } * { color: #000 !important; text-shadow: none !important; background: none !important; } }
 </style>
 </head>
 <body>
@@ -151,10 +156,24 @@ footer a { color: var(--g2); }
   <section aria-labelledby="inc-h">
     <div class="head">
       <h2 id="inc-h">Incidents</h2>
-      <div class="seg" role="group" aria-label="Time window">
-        <button type="button" data-win="14" aria-pressed="false">14 days</button>
-        <button type="button" data-win="30" aria-pressed="true">30 days</button>
-        <button type="button" data-win="all" aria-pressed="false">All</button>
+      <div class="filters">
+        <label>Severity
+          <select id="f-sev">
+            <option value="all">All severities</option>
+            <option value="Critical">Critical</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+          </select>
+        </label>
+        <label>Date
+          <select id="f-date">
+            <option value="d14">Last 14 days</option>
+            <option value="d30" selected>Last 30 days</option>
+            <option value="d90">Last 90 days</option>
+            <option value="all">All dates</option>
+          </select>
+        </label>
       </div>
     </div>
     <p class="showing" id="showing">Loading…</p>
@@ -212,7 +231,7 @@ footer a { color: var(--g2); }
   else { const loop = (t) => { requestAnimationFrame(loop); if (t - last < 55) return; last = t; step(); }; requestAnimationFrame(loop); }
 
   // Feed
-  let data = null, win = '30';
+  let data = null, fDate = 'd30', fSev = 'all';
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const endOfDay = (d) => new Date(String(d) + 'T23:59:59+11:00').getTime();
@@ -239,12 +258,16 @@ footer a { color: var(--g2); }
   const render = () => {
     const tb = $('rows'); tb.replaceChildren();
     const now = Date.now(), all = data.incidents || [];
-    const rows = all.filter((r) => win === 'all' || endOfDay(r.disclosed) >= now - Number(win) * 86400000)
+    const inDate = (r) => {
+      if (fDate === 'all') return true;
+      if (fDate.charAt(0) === 'm') return String(r.disclosed).slice(0, 7) === fDate.slice(1);
+      return endOfDay(r.disclosed) >= now - Number(fDate.slice(1)) * 86400000;
+    };
+    const rows = all.filter((r) => inDate(r) && (fSev === 'all' || String(r.severity) === fSev))
       .sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)) || String(a.org).localeCompare(String(b.org)));
-    let st = 'Showing ' + rows.length + ' of ' + all.length + ' · ' + (win === 'all' ? 'all logged incidents' : 'disclosed in the last ' + win + ' days');
-    if (win !== 'all' && all.length && rows.length === all.length) st += ' (the oldest logged incident is ' + fmtDate(all.map((r) => String(r.disclosed)).sort()[0]) + ', so this matches All until older incidents build up)';
-    $('showing').textContent = st;
-    if (!rows.length) { const tr = el('tr'); const td = el('td', 'empty', 'No incidents in this window.'); td.colSpan = 7; tr.append(td); tb.append(tr); return; }
+    const dSel = $('f-date'), dLabel = dSel.options[dSel.selectedIndex] ? dSel.options[dSel.selectedIndex].text : '';
+    $('showing').textContent = 'Showing ' + rows.length + ' of ' + all.length + ' · ' + (fSev === 'all' ? 'all severities' : fSev) + ' · ' + dLabel;
+    if (!rows.length) { const tr = el('tr'); const td = el('td', 'empty', 'No incidents match these filters.'); td.colSpan = 7; tr.append(td); tb.append(tr); return; }
     for (const r of rows) {
       const tr = el('tr');
       const cell = (label, cls) => { const td = el('td', cls); if (label) td.dataset.label = label; tr.append(td); return td; };
@@ -267,15 +290,25 @@ footer a { color: var(--g2); }
     }
   };
 
-  document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => {
-    win = b.dataset.win;
-    document.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    if (data) render();
-  }));
+  const fillMonths = () => {
+    const sel = $('f-date');
+    const old = sel.querySelector('optgroup'); if (old) old.remove();
+    const months = [...new Set((data.incidents || []).map((r) => String(r.disclosed).slice(0, 7)).filter((m) => /^\d{4}-\d{2}$/.test(m)))].sort().reverse();
+    if (!months.length) return;
+    const g = document.createElement('optgroup'); g.label = 'By month';
+    for (const m of months) {
+      const o = document.createElement('option'); o.value = 'm' + m;
+      o.textContent = new Date(m + '-01T00:00:00Z').toLocaleDateString('en-AU', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+      g.append(o);
+    }
+    sel.append(g); sel.value = fDate; if (sel.value !== fDate) { fDate = 'd30'; sel.value = fDate; }
+  };
+  $('f-date').addEventListener('change', (e) => { fDate = e.target.value; if (data) render(); });
+  $('f-sev').addEventListener('change', (e) => { fSev = e.target.value; if (data) render(); });
 
   const load = () => fetch('incidents.json?t=' + Date.now(), { cache: 'no-store' })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((j) => { data = j; summary(); render(); })
+    .then((j) => { data = j; fillMonths(); summary(); render(); })
     .catch(() => { if (!data) { $('rows').replaceChildren(); const tr = el('tr'); const td = el('td', 'empty', 'The incident feed could not be loaded. Please refresh in a moment.'); td.colSpan = 7; tr.append(td); $('rows').append(tr); $('take').textContent = 'Feed temporarily unavailable.'; } });
   load();
   setInterval(load, 10 * 60 * 1000);
