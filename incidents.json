@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-11T11:48:00+11:00",
- "last_result": "2 new today (Attorney-General's Dept, OFX); 2026 backfill: 63 earlier incidents added",
+ "last_checked": "2026-12-11T15:05:00+11:00",
+ "last_result": "1 new (Regional Australia Bank); 2 earlier added (Hampr, NSW Treasury); AG Dept and Woolworths updated",
  "incidents": [
+  {
+   "id": "2026-12-11-regional-australia-bank",
+   "disclosed": "2026-12-11",
+   "org": "Regional Australia Bank",
+   "sector": "Banking (customer-owned)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Investigating a cyber security incident identified on Wednesday 9 Dec. Some customer contact, account and transaction details may be involved. Core banking, internet banking and mobile banking were reportedly not compromised, and there is no evidence card numbers, PINs or passwords were taken.",
+   "action": "Regional Australia Bank customers: expect scam calls, texts and emails quoting your account details. The bank will never ask for your PIN, password or a code; hang up and call the number on the back of your card. Check transactions and turn on alerts.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "status": "Investigating",
+   "added_at": "2026-12-11T15:05:00+11:00",
+   "updated_at": "2026-12-11T15:05:00+11:00"
+  },
   {
    "id": "2026-12-11-attorney-generals-department",
    "disclosed": "2026-12-11",
@@ -9,14 +25,14 @@
    "sector": "Federal government",
    "severity": "High",
    "affected": null,
-   "affected_note": "A small number of the ~2,500 accredited family dispute resolution practitioners on the public register",
-   "data_exposed": "Hackers accessed practitioners' full names and pseudonyms, dates of birth, addresses and phone numbers. The department says financial records, client information and proof-of-identity documents were not accessed. People working in the family court system and on domestic violence cases have been warned to review their safety arrangements. Investigation ongoing.",
+   "affected_note": "Practitioners on the Family Dispute Resolution register (about 2,500 listed)",
+   "data_exposed": "Unauthorised access to the Family Dispute Resolution register. Exposed details reportedly include practitioners' names and pseudonyms, gender, emails, phone numbers, addresses and dates of birth. The department says financial records, client information and proof-of-identity documents were not accessed and the incident is contained. People working in the family court system and on domestic violence cases have been warned to review their safety arrangements.",
    "action": "Family law and dispute resolution practitioners: review personal safety arrangements, treat unexpected contact with caution, and consider silent electoral enrolment. Legal-sector clients: check exposure of staff home addresses and phone numbers in public or partner registers.",
    "source_name": "ABC News (citing Sydney Morning Herald)",
    "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
    "status": "Confirmed",
    "added_at": "2026-12-11T11:50:00+11:00",
-   "updated_at": "2026-12-11T11:50:00+11:00"
+   "updated_at": "2026-12-11T15:05:00+11:00"
   },
   {
    "id": "2026-12-10-tfe-hotels",
@@ -298,13 +314,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known; online shopping for millions of customers disrupted",
-   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping and Everyday Rewards for Woolworths supermarkets (AU & NZ), Big W and Milkrun remain offline with no restoration timeframe; online orders refunded. On 10 Dec deliveries from distribution centres restarted to the highest-trading stores, with staff using email for stock lists and some distribution centres on manual handling; Big W suppliers are also affected. The NSW Police Cyber Force is investigating, and the Cyber Security Minister held an emergency meeting with Woolworths, Coles, Aldi and Metcash. Whether further data was taken is not yet known.",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping and Everyday Rewards for Woolworths supermarkets (AU & NZ), Big W and Milkrun remain offline with no restoration timeframe; online orders refunded. Deliveries from distribution centres have restarted, but on 11 Dec the outage had stopped orders to fresh fruit and vegetable producers, worrying farmers ahead of Christmas. The PM said there is no supply shortage and urged people to shop normally. NSW Police Cyber Force is investigating. Whether further data was taken is not yet known.",
    "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
    "source_name": "Cyber Daily",
    "source_url": "https://www.cyberdaily.au/security/14550-woolworths-website-taken-down-following-a-further-cyber-security-incident",
    "status": "Investigating",
    "added_at": "2026-12-09T15:35:00+11:00",
-   "updated_at": "2026-12-10T14:35:00+11:00"
+   "updated_at": "2026-12-11T15:05:00+11:00"
   },
   {
    "id": "2026-12-08-australia-post",
@@ -1347,6 +1363,22 @@
    "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
+   "id": "2026-06-02-hampr",
+   "disclosed": "2026-06-02",
+   "org": "Hampr (workplace catering)",
+   "sector": "Food services",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "360,000+ records (claimed)",
+   "data_exposed": "A hacker posted what they claim are more than 360,000 customer records from the Australian catering firm on a hacking forum on 31 May, free of charge. Same actor that claimed the MIFF breach. Not confirmed by the company.",
+   "action": "Watch for scam emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/13679-exclusive-aussie-workplace-catering-firm-hampr-suffers-alleged-360k-record-data-breach",
+   "status": "Unverified claim",
+   "added_at": "2026-06-02T09:00:00+11:00",
+   "updated_at": "2026-12-11T15:05:00+11:00"
+  },
+  {
    "id": "2026-06-01-reynella-east-college",
    "disclosed": "2026-06-01",
    "org": "Reynella East College (SA)",
@@ -1537,6 +1569,22 @@
    "status": "Confirmed",
    "added_at": "2026-04-30T09:00:00+11:00",
    "updated_at": "2026-12-11T11:48:00+11:00"
+  },
+  {
+   "id": "2026-04-21-nsw-government-treasury",
+   "disclosed": "2026-04-21",
+   "org": "NSW Government (Treasury staff member)",
+   "sector": "State government",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Internal monitoring detected a suspected transfer of a substantial cache of documents with confidential commercial and financial information, covering multiple NSW government departments, to an external server by a Treasury staff member. An arrest was made and NSW Police Strike Force Civic is investigating.",
+   "action": "Business clients: insider risk is real; review data-loss prevention alerts and who can bulk-export documents.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/13494-nsw-government-discloses-data-breach-at-the-hands-of-treasury-staffer",
+   "status": "Confirmed",
+   "added_at": "2026-04-21T09:00:00+11:00",
+   "updated_at": "2026-12-11T15:05:00+11:00"
   },
   {
    "id": "2026-04-01-generation-development",
