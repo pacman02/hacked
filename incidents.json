@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-13T04:58:00+11:00",
- "last_result": "4 new (Tasmanian Govt, QRIDA, North Sydney Council, Qld Parliament site), Monash IVF injunction added",
+ "last_checked": "2026-12-13T08:30:00+11:00",
+ "last_result": "1 new (St Vincent's Hospital Melbourne), Uni of Sydney updated",
  "incidents": [
   {
    "id": "2026-12-12-tasmanian-government",
@@ -58,13 +58,13 @@
    "severity": "Low",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Cyber incident confirmed at the School of Mathematics and Statistics; two servers taken offline to contain it. No data impact disclosed.",
+   "data_exposed": "Unauthorised server access was detected and contained at the School of Mathematics and Statistics; two servers were taken offline and some higher-risk networks disconnected. The university says no personal data was accessed.",
    "action": "No action needed for the public. Business clients: a reminder to test backups and incident response plans.",
-   "source_name": "ABC News live blog, 11 Dec",
-   "source_url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+   "source_name": "IronSights live tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
    "status": "Investigating",
    "added_at": "2026-12-12T07:33:00+11:00",
-   "updated_at": "2026-12-12T07:33:00+11:00"
+   "updated_at": "2026-12-13T08:30:00+11:00"
   },
   {
    "id": "2026-12-11-regional-australia-bank",
@@ -401,6 +401,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T18:50:00+11:00"
+  },
+  {
+   "id": "2026-12-09-st-vincents-hospital-melbourne",
+   "disclosed": "2026-12-09",
+   "org": "St Vincent's Hospital Melbourne",
+   "sector": "Healthcare (hospital)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not yet known",
+   "data_exposed": "Unauthorised access to internal information, limited to the Melbourne site. The hospital is still working out what data was accessed and who is affected. (Separate from St Vincent's Health Australia's December 2023 breach.)",
+   "action": "St Vincent's Melbourne patients and staff: watch for scam calls, texts and emails that mention the hospital or your care, and don't give out Medicare, bank or login details to unexpected contacts.",
+   "source_name": "IronSights live tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
+   "status": "Investigating",
+   "added_at": "2026-12-13T08:30:00+11:00",
+   "updated_at": "2026-12-13T08:30:00+11:00"
   },
   {
    "id": "2026-12-09-nab-ddos",
