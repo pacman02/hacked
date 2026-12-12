@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-12T08:30:00+11:00",
- "last_result": "No new incidents since 7:33am check",
+ "last_checked": "2026-12-12T18:42:00+11:00",
+ "last_result": "1 new (Virgin Australia staff data), Woolworths updated",
  "incidents": [
+  {
+   "id": "2026-12-11-virgin-australia",
+   "disclosed": "2026-12-11",
+   "org": "Virgin Australia",
+   "sector": "Airline",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Current and former staff and contractors (number not disclosed)",
+   "data_exposed": "An unauthorised party accessed details of current and former Virgin Australia employees and contractors, including names, work emails, job titles, staff ID numbers and work locations, held on a third-party system. Virgin says its own systems remain secure and customer data was not affected.",
+   "action": "Virgin staff and contractors: expect targeted phishing that uses your name and job title, e.g. fake HR, payroll or IT messages. Customers: no action needed, but be wary of fake 'Velocity' or booking emails during the current wave.",
+   "source_name": "SBS News",
+   "source_url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94",
+   "status": "Confirmed",
+   "added_at": "2026-12-12T18:42:00+11:00",
+   "updated_at": "2026-12-12T18:42:00+11:00"
+  },
   {
    "id": "2026-12-11-university-of-sydney-maths",
    "disclosed": "2026-12-11",
@@ -410,13 +426,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known; online shopping for millions of customers disrupted",
-   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping and Everyday Rewards for Woolworths supermarkets (AU & NZ), Big W and Milkrun remain offline with no restoration timeframe; online orders refunded. Deliveries from distribution centres have restarted, but on 11 Dec the outage had stopped orders to fresh fruit and vegetable producers, worrying farmers ahead of Christmas. The PM said there is no supply shortage and urged people to shop normally. NSW Police Cyber Force is investigating. Whether further data was taken is not yet known.",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping and Everyday Rewards for Woolworths supermarkets (AU & NZ), Big W and Milkrun remain offline with no restoration date as of Sat 12 Dec; online orders refunded and customers pointed to DoorDash for delivery. On 12 Dec Woolworths restored in-store redemption of Everyday Rewards dollars, Bank for Christmas dollars and member discounts. NSW Police Cyber Force is investigating. Whether further data was taken is not yet known.",
    "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
-   "source_name": "Cyber Daily",
-   "source_url": "https://www.cyberdaily.au/security/14550-woolworths-website-taken-down-following-a-further-cyber-security-incident",
+   "source_name": "Ticker News",
+   "source_url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/",
    "status": "Investigating",
    "added_at": "2026-12-09T15:35:00+11:00",
-   "updated_at": "2026-12-11T15:05:00+11:00"
+   "updated_at": "2026-12-12T18:42:00+11:00"
   },
   {
    "id": "2026-12-08-latrobe-community-health",
