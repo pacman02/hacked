@@ -1,7 +1,39 @@
 {
- "last_checked": "2026-12-12T18:42:00+11:00",
- "last_result": "1 new (Virgin Australia staff data), Woolworths updated",
+ "last_checked": "2026-12-13T04:58:00+11:00",
+ "last_result": "4 new (Tasmanian Govt, QRIDA, North Sydney Council, Qld Parliament site), Monash IVF injunction added",
  "incidents": [
+  {
+   "id": "2026-12-12-tasmanian-government",
+   "disclosed": "2026-12-12",
+   "org": "Tasmanian Government (internal IT system)",
+   "sector": "State government",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "An internal ICT system supporting routine technology functions was hacked overnight on Friday 11 Dec and isolated. The government says no personal data was compromised and services were not disrupted; the agency involved was not named.",
+   "action": "No action needed for the public. Business clients: a reminder to test backups and incident response plans.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+   "status": "Investigating",
+   "added_at": "2026-12-13T04:58:00+11:00",
+   "updated_at": "2026-12-13T04:58:00+11:00"
+  },
+  {
+   "id": "2026-12-12-qrida",
+   "disclosed": "2026-12-12",
+   "org": "Queensland Rural and Industry Development Authority (QRIDA)",
+   "sector": "State government",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "A cyber attack on QRIDA's grant application portal accessed 12 individual applicant profiles without authorisation.",
+   "action": "Affected applicants will be contacted; watch for grant- or payment-themed scam messages. Rural and farm business clients applying for QRIDA grants: confirm any request for bank details by phone.",
+   "source_name": "Assured Australian Breach Tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-13T04:58:00+11:00",
+   "updated_at": "2026-12-13T04:58:00+11:00"
+  },
   {
    "id": "2026-12-11-virgin-australia",
    "disclosed": "2026-12-11",
@@ -49,6 +81,38 @@
    "status": "Investigating",
    "added_at": "2026-12-11T15:05:00+11:00",
    "updated_at": "2026-12-11T15:05:00+11:00"
+  },
+  {
+   "id": "2026-12-11-queensland-parliamentary-service",
+   "disclosed": "2026-12-11",
+   "org": "Queensland Parliamentary Service",
+   "sector": "State parliament",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Attacks on the Queensland Parliament's external website were unsuccessful, but the site was taken offline as a precaution.",
+   "action": "No action needed for the public. Business clients: a reminder to test backups and incident response plans.",
+   "source_name": "Assured Australian Breach Tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-13T04:58:00+11:00",
+   "updated_at": "2026-12-13T04:58:00+11:00"
+  },
+  {
+   "id": "2026-12-11-north-sydney-council",
+   "disclosed": "2026-12-11",
+   "org": "North Sydney Council",
+   "sector": "Local government",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "A cyber incident on the council's online eServices system, detected 9 Dec, took online payments and DA tracking offline. No personal information was reported lost.",
+   "action": "North Sydney residents: pay council bills only through official channels and ignore payment links sent by text or email while eServices is down.",
+   "source_name": "Assured Australian Breach Tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-13T04:58:00+11:00",
+   "updated_at": "2026-12-13T04:58:00+11:00"
   },
   {
    "id": "2026-12-11-david-jones",
@@ -586,13 +650,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not confirmed; hacker group claims 18,395 client IDs plus 2,076 donor records",
-   "data_exposed": "Monash IVF confirmed health and treatment details were copied for some patients, possibly with names, contact details, dates of birth, Medicare numbers, bank account and other financial details. The '2027 Dataleaks' group now claims 18,395 client IDs with contact details, partner names and pregnancy results, plus 2,076 donor records, and has set a ransom deadline of 9am AEDT Sunday 13 Dec. Monash IVF has not verified those figures; CEO Dr Victoria Atkinson has emailed patients.",
+   "data_exposed": "Monash IVF confirmed health and treatment details were copied for some patients, possibly with names, contact details, dates of birth, Medicare numbers, bank account and other financial details (53 patients' financial details confirmed). The '2027 Dataleaks' group claims 18,395 client IDs with contact details, partner names and pregnancy results, plus 2,076 donor records, and set a ransom deadline of 9am AEDT Sunday 13 Dec. On 11 Dec Monash IVF obtained an interim injunction from the NSW Supreme Court barring anyone from publishing, accessing or sharing the stolen data. Monash IVF has not verified the hackers' figures or said whether a ransom was demanded.",
    "action": "Attackers used a website vulnerability plus social engineering. Affected patients will be contacted; watch for scam emails and calls, and monitor bank accounts. For businesses: patch public websites and train staff to verify requests.",
-   "source_name": "ABC News",
-   "source_url": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078",
+   "source_name": "Bush Letter (Monash IVF injunction)",
+   "source_url": "https://www.bushletter.com/monash-ivf-injunction-hackers/",
    "status": "Developing",
    "added_at": "2026-12-04T18:00:00+11:00",
-   "updated_at": "2026-12-10T22:35:00+11:00"
+   "updated_at": "2026-12-13T04:58:00+11:00"
   },
   {
    "id": "2026-12-04-doordash",
