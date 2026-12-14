@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-14T11:49:00+11:00",
- "last_result": "2 new (Origin 1Bill, AFG BrokerEngine), Woolworths updated",
+ "last_checked": "2026-12-15T08:30:00+11:00",
+ "last_result": "No new incidents; Bunnings (further access), Australia Post (data for sale), AFG and North Sydney Council updated",
  "incidents": [
   {
    "id": "2026-12-14-origin-1bill",
@@ -57,14 +57,14 @@
    "sector": "Finance (mortgage broking)",
    "severity": "Medium",
    "affected": null,
-   "affected_note": "Brokers (number not disclosed); borrower impact not yet known",
-   "data_exposed": "AFG confirmed broker data was accessed and took two websites offline on 12 Dec. On 14 Dec it told the ASX it had found suspicious activity affecting BrokerEngine, the platform mortgage brokers use to manage loan applications, and took it offline. Whether borrower data was affected is not yet known.",
+   "affected_note": "Data of 13 brokers (company figure); no borrower data confirmed",
+   "data_exposed": "AFG confirmed data of 13 brokers was accessed via two ancillary websites, which it took offline on 12 Dec. On 14 Dec it told the ASX it had found suspicious activity affecting BrokerEngine, the platform mortgage brokers use to manage loan applications, and took it offline (expected down through the week). It says there is no evidence so far that personal data was accessed in the BrokerEngine incident.",
    "action": "Mortgage broker clients: expect broker-impersonation emails asking for documents or bank details; confirm by phone. Anyone with a loan in progress: never send ID or pay settlement funds based on an email alone.",
-   "source_name": "SmartCompany live update, 14 Dec",
-   "source_url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/",
+   "source_name": "IronSights live tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
    "status": "Investigating",
    "added_at": "2026-12-14T11:49:00+11:00",
-   "updated_at": "2026-12-14T11:49:00+11:00"
+   "updated_at": "2026-12-15T08:30:00+11:00"
   },
   {
    "id": "2026-12-11-virgin-australia",
@@ -138,13 +138,13 @@
    "severity": "Low",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "A cyber incident on the council's online eServices system, detected 9 Dec, took online payments and DA tracking offline. No personal information was reported lost.",
+   "data_exposed": "A cyber incident on the council's online eServices system, detected 9 Dec and linked to a widely exploited software vulnerability, took online payments and DA tracking offline. The council says no personal data was breached, and on 14 Dec said eServices were restored and all systems operating normally.",
    "action": "North Sydney residents: pay council bills only through official channels and ignore payment links sent by text or email while eServices is down.",
-   "source_name": "Assured Australian Breach Tracker",
-   "source_url": "https://assured.au/insights/australian-breach-tracker/",
-   "status": "Confirmed",
+   "source_name": "N Global News (council notice)",
+   "source_url": "https://nglobenews.com/en/article/sydney-north-sydney-council-cyberattack-eservices-restored-2026-12-14",
+   "status": "Resolved",
    "added_at": "2026-12-13T04:58:00+11:00",
-   "updated_at": "2026-12-13T04:58:00+11:00"
+   "updated_at": "2026-12-15T08:30:00+11:00"
   },
   {
    "id": "2026-12-11-david-jones",
@@ -362,13 +362,13 @@
    "severity": "Medium",
    "affected": 70000,
    "affected_note": "About 70,000 customer and supplier records",
-   "data_exposed": "Bunnings detected an attack on 9 Dec: an unidentified party used a system vulnerability to access a Bunnings database, now contained. About 70,000 customer and supplier records in Australia and New Zealand were accessed: names, email addresses and, in some cases, phone numbers. Wesfarmers says credit card information, dates of birth, transaction history and passwords were not involved; privacy regulators in both countries notified.",
+   "data_exposed": "Bunnings detected an attack on 9 Dec: an unidentified party used a system vulnerability to access a Bunnings database, now contained. About 70,000 customer and supplier records in Australia and New Zealand were accessed: names, email addresses and, in some cases, phone numbers. Wesfarmers says credit card information, dates of birth, transaction history and passwords were not involved. UPDATE 14 Dec: Wesfarmers told the ASX the ongoing investigation found further unauthorised access to customer information through Bunnings' online order platforms in Australia and New Zealand; the extra scope is not yet quantified.",
    "action": "Bunnings customers and trade suppliers: expect phishing quoting your name, e.g. fake order, PowerPass, refund or 'invoice update' emails. Suppliers: verify any change of bank details by phone. Don't click links; use the Bunnings app or website directly.",
-   "source_name": "Kalkine (ASX announcement)",
-   "source_url": "https://kalkine.com.au/news/announcements/wesfarmers-discloses-bunnings-cyber-incident-affecting-about-70000-customer-and-supplier-records",
-   "status": "Confirmed",
+   "source_name": "Yahoo Finance (Wesfarmers ASX update, 14 Dec)",
+   "source_url": "https://au.finance.yahoo.com/news/australian-shares-close-flat-woolworths-054029816.html",
+   "status": "Developing",
    "added_at": "2026-12-10T18:50:00+11:00",
-   "updated_at": "2026-12-10T21:15:00+11:00"
+   "updated_at": "2026-12-15T08:30:00+11:00"
   },
   {
    "id": "2026-12-10-boost-juice",
@@ -570,13 +570,13 @@
    "severity": "Critical",
    "affected": 5388000,
    "affected_note": "About 5M customers + about 388,000 current and former staff (CEO's latest figure; earlier reported as 335,000)",
-   "data_exposed": "Customers: names, addresses, email addresses (sender and recipient details). Staff: employment details incl. salary and super fund. Australia Post says no bank, card, TFN, licence or passport data. ABC News Verify found people reporting suspicious card charges after the attack; a link is not confirmed. The PM and Attorney-General learned of the breach through the media; the PM called that unacceptable, and the government is investigating whether Australia Post met reporting obligations (detected 4 Dec, disclosed 8 Dec). Minister Wells says Australia Post has told the government the threat is shut down.",
+   "data_exposed": "Customers: names, addresses, email addresses (sender and recipient details). Staff: employment details incl. salary and super fund. Australia Post says no bank, card, TFN, licence or passport data. UPDATE 14 Dec: the stolen customer and staff data is now reported to be offered for sale on the dark web. The government is investigating whether Australia Post met reporting obligations (detected 4 Dec, disclosed 8 Dec).",
    "action": "Expect fake parcel/delivery texts and emails, especially before Christmas. Australia Post is emailing affected people, so scam copies will look real. Check card statements and report anything unusual to your bank. Staff with super details exposed: watch for fake super fund contact.",
-   "source_name": "ABC News",
-   "source_url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+   "source_name": "Yahoo News Australia, 14 Dec",
+   "source_url": "https://au.news.yahoo.com/energy-giant-hit-second-data-235554024.html",
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
-   "updated_at": "2026-12-11T18:08:00+11:00"
+   "updated_at": "2026-12-15T08:30:00+11:00"
   },
   {
    "id": "2026-12-07-repco",
