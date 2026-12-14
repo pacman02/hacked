@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-14T08:30:00+11:00",
- "last_result": "Monash IVF data published (now Critical); no other new incidents",
+ "last_checked": "2026-12-14T11:49:00+11:00",
+ "last_result": "2 new (Origin 1Bill, AFG BrokerEngine), Woolworths updated",
  "incidents": [
+  {
+   "id": "2026-12-14-origin-1bill",
+   "disclosed": "2026-12-14",
+   "org": "Origin Energy (1Bill subsidiary)",
+   "sector": "Energy / bill payment",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not yet known",
+   "data_exposed": "Origin told the ASX on 14 Dec that its wholly owned household bill-management subsidiary 1Bill is investigating unauthorised access to its customer systems, found through Origin's own security testing. 1Bill was taken offline; the ACSC has been notified and the OAIC will be engaged. What data was accessed is not yet known. This is separate from Origin's July 2026 breach of about 900,000 customers.",
+   "action": "1Bill users: watch for fake bill, refund or 'payment failed' messages and don't use links in them; check bank statements for unexpected debits. Origin customers: no action needed beyond normal scam caution.",
+   "source_name": "StockWire X (Origin ASX announcement)",
+   "source_url": "https://stockwirex.com/asx-stock-news/utilities/org-origin-energy-1bill-cyber-incident-december-2026/",
+   "status": "Investigating",
+   "added_at": "2026-12-14T11:49:00+11:00",
+   "updated_at": "2026-12-14T11:49:00+11:00"
+  },
   {
    "id": "2026-12-12-tasmanian-government",
    "disclosed": "2026-12-12",
@@ -33,6 +49,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-13T04:58:00+11:00",
    "updated_at": "2026-12-13T04:58:00+11:00"
+  },
+  {
+   "id": "2026-12-12-afg-brokerengine",
+   "disclosed": "2026-12-12",
+   "org": "Australian Finance Group (AFG) / BrokerEngine",
+   "sector": "Finance (mortgage broking)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Brokers (number not disclosed); borrower impact not yet known",
+   "data_exposed": "AFG confirmed broker data was accessed and took two websites offline on 12 Dec. On 14 Dec it told the ASX it had found suspicious activity affecting BrokerEngine, the platform mortgage brokers use to manage loan applications, and took it offline. Whether borrower data was affected is not yet known.",
+   "action": "Mortgage broker clients: expect broker-impersonation emails asking for documents or bank details; confirm by phone. Anyone with a loan in progress: never send ID or pay settlement funds based on an email alone.",
+   "source_name": "SmartCompany live update, 14 Dec",
+   "source_url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/",
+   "status": "Investigating",
+   "added_at": "2026-12-14T11:49:00+11:00",
+   "updated_at": "2026-12-14T11:49:00+11:00"
   },
   {
    "id": "2026-12-11-virgin-australia",
@@ -506,13 +538,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known; online shopping for millions of customers disrupted",
-   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping and Everyday Rewards for Woolworths supermarkets (AU & NZ), Big W and Milkrun remain offline with no restoration date as of Sat 12 Dec; online orders refunded and customers pointed to DoorDash for delivery. On 12 Dec Woolworths restored in-store redemption of Everyday Rewards dollars, Bank for Christmas dollars and member discounts. NSW Police Cyber Force is investigating. Whether further data was taken is not yet known.",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping for Woolworths supermarkets (AU & NZ), Big W and Milkrun remains shut with no restart date; stores are open but some shelves are short as ordering has gone partly manual, hitting fresh produce and meat suppliers. In-store Everyday Rewards redemption returned on 12 Dec. On 14 Dec Woolworths told the ASX the disruption cut about $180m from group sales between 8 and 13 Dec. NSW Police Cyber Force is investigating. Whether further data was taken is not yet known.",
    "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
-   "source_name": "Ticker News",
-   "source_url": "https://tickernews.co/woolworths-begins-restoring-services-after-cyber-attack/",
+   "source_name": "Mumbrella (Woolworths ASX update, 14 Dec)",
+   "source_url": "https://mumbrella.com.au/woolworths-cyber-attacks-wipe-180m-from-sales-in-six-days-948149",
    "status": "Investigating",
    "added_at": "2026-12-09T15:35:00+11:00",
-   "updated_at": "2026-12-12T18:42:00+11:00"
+   "updated_at": "2026-12-14T11:49:00+11:00"
   },
   {
    "id": "2026-12-08-latrobe-community-health",
