@@ -123,6 +123,10 @@ footer a { color: var(--g2); }
   97% { transform: none; }
 }
 @media print { #rain, .scan, .seg, .filters, .count { display: none; } body { background: #fff; } * { color: #000 !important; text-shadow: none !important; background: none !important; } }
+#refreshing{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:rgba(0,8,2,.96);color:#00ff66;font-family:inherit;text-align:center;padding:24px}
+#refreshing.on{display:flex}
+#refreshing h2{margin:0;font-size:clamp(22px,4vw,40px);letter-spacing:.08em;text-shadow:0 0 12px rgba(0,255,102,.6)}
+#refreshing p{margin:0;opacity:.8}
 </style>
 </head>
 <body>
@@ -312,14 +316,21 @@ footer a { color: var(--g2); }
   $('f-date').addEventListener('change', (e) => { fDate = e.target.value; if (data) render(); });
   $('f-sev').addEventListener('change', (e) => { fSev = e.target.value; if (data) render(); });
 
+  let rfTimer = null;
+  const showRefreshing = () => {
+    const ov = $('refreshing'); if (ov.classList.contains('on')) return;
+    ov.classList.add('on'); let n = 20; $('rf-secs').textContent = n;
+    rfTimer = setInterval(() => { n -= 1; $('rf-secs').textContent = Math.max(n, 0); if (n <= 0) { clearInterval(rfTimer); rfTimer = null; ov.classList.remove('on'); load(); } }, 1000);
+  };
   const load = () => fetch('incidents.json?t=' + Date.now(), { cache: 'no-store' })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((j) => { data = j; fillMonths(); summary(); render(); })
-    .catch(() => { if (!data) { $('rows').replaceChildren(); const tr = el('tr'); const td = el('td', 'empty', 'The incident feed could not be loaded. Please refresh in a moment.'); td.colSpan = 7; tr.append(td); $('rows').append(tr); $('take').textContent = 'Feed temporarily unavailable.'; } });
+    .then((j) => { if (!j || !Array.isArray(j.incidents) || !j.last_checked) throw new Error('bad feed'); data = j; $('refreshing').classList.remove('on'); fillMonths(); summary(); render(); })
+    .catch(() => { if (!data) showRefreshing(); });
   load();
   setInterval(load, 10 * 60 * 1000);
 
 })();
 </script>
+<div id="refreshing" role="alert" aria-live="assertive"><h2>PAGE IS REFRESHING</h2><h2>TRY AGAIN IN <span id="rf-secs">20</span> SECONDS</h2><p>The page will reload automatically.</p></div>
 </body>
 </html>
