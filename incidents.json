@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-15T20:36:00+11:00",
- "last_result": "2 new (Legal Aid NSW, NSW Police website provider)",
+ "last_checked": "2026-12-16T08:30:00+11:00",
+ "last_result": "2 new (nib/World Nomads, Scanlan Theodore), Legal Aid NSW updated",
  "incidents": [
   {
    "id": "2026-12-15-tafe-nsw",
@@ -35,6 +35,22 @@
    "updated_at": "2026-12-15T20:36:00+11:00"
   },
   {
+   "id": "2026-12-15-nib-world-nomads",
+   "disclosed": "2026-12-15",
+   "org": "nib Travel / World Nomads travel insurance",
+   "sector": "Insurance (travel)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Some World Nomads customers (number not disclosed)",
+   "data_exposed": "nib said an unauthorised party accessed a web service used by its World Nomads travel insurance business, detected 8 Dec and since shut down. Exposed: some customers' names, dates of birth and email addresses. nib says bank and card details, medical information, travel details and claims were not involved, and its private health insurance and NDIS businesses were not affected.",
+   "action": "World Nomads customers: expect phishing about your policy, claims or refunds. Don't click links; log in to World Nomads directly. Be wary of emails quoting your date of birth.",
+   "source_name": "Abijita (citing AFR)",
+   "source_url": "https://www.abijita.com/nib-world-nomads-customer-data-access-incident/",
+   "status": "Confirmed",
+   "added_at": "2026-12-16T08:30:00+11:00",
+   "updated_at": "2026-12-16T08:30:00+11:00"
+  },
+  {
    "id": "2026-12-15-maytronics-australia",
    "disclosed": "2026-12-15",
    "org": "Maytronics Australia (Dolphin robotic pool cleaners)",
@@ -58,13 +74,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known",
-   "data_exposed": "Legal Aid NSW was hit by a cyber attack, confirmed on 15 Dec. The NSW Chief Cyber Security Officer has declared it a major incident. Legal Aid says it will contact anyone whose data was compromised as the facts are confirmed. Legal Aid clients include people in family violence, criminal and family law matters, so any exposed data could be highly sensitive.",
+   "data_exposed": "The NSW Government confirmed on 15 Dec it is responding to a cyber incident that may have involved unauthorised access to Legal Aid NSW information. The NSW Chief Cyber Security Officer declared it a major incident, and NSW Police (Strike Force Civic) are investigating with Cyber Security NSW. A government spokesperson told 7NEWS client information is feared to be in the hands of cybercriminals; what was taken and how many people are affected are not yet confirmed. Legal Aid clients include family violence, criminal and family law matters.",
    "action": "Legal Aid NSW clients: be very wary of calls, texts or emails mentioning your legal matter, and check any request with Legal Aid on its published number. Family violence clients: if worried your location or details could be exposed, talk to your Legal Aid contact or a support service about a safety plan.",
-   "source_name": "CyberSIXT (citing ABC News)",
-   "source_url": "https://cybersixt.com/originals/nsw-police-legal-aid-cyberattack",
+   "source_name": "news.com.au / NSW Government statement",
+   "source_url": "https://www.news24.com.au/news/australia/nsw-police-confirms-data-breach-on-forces-website-hours-after-tafes-cyberattack/news-story/ba8604a9bbd8e8cde1e4f0fe5a3f5b3b?nk=96b4e928667c31921e9f0bfbdcbd02d4-1797331504",
    "status": "Investigating",
    "added_at": "2026-12-15T20:36:00+11:00",
-   "updated_at": "2026-12-15T20:36:00+11:00"
+   "updated_at": "2026-12-16T08:30:00+11:00"
   },
   {
    "id": "2026-12-15-austin-health",
@@ -689,6 +705,22 @@
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
    "updated_at": "2026-12-15T11:35:00+11:00"
+  },
+  {
+   "id": "2026-12-07-scanlan-theodore",
+   "disclosed": "2026-12-07",
+   "org": "Scanlan Theodore (via Triple Whale)",
+   "sector": "Retail (fashion)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Australian online customers (number not disclosed)",
+   "data_exposed": "Fashion label Scanlan Theodore emailed Australian online customers that their records held by US e-commerce analytics provider Triple Whale may have been accessed. Triple Whale detected the intrusion on 31 Oct, contained it on 1 Nov, and says it was carried out by AI agents; about a third of its merchant clients were affected. Data held by such platforms typically includes names, emails, phone numbers, addresses and order history.",
+   "action": "Scanlan Theodore online customers: watch for fake order, refund or delivery emails. Shopify-store clients: check whether you use Triple Whale and whether you've received an impact notice.",
+   "source_name": "YourLifeChoices",
+   "source_url": "https://www.yourlifechoices.com.au/technology/fashion-retailer-warns-customer-data-may-have-been-exposed-in-cyber-attack/",
+   "status": "Confirmed",
+   "added_at": "2026-12-07T09:00:00+11:00",
+   "updated_at": "2026-12-16T08:30:00+11:00"
   },
   {
    "id": "2026-12-07-repco",
