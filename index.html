@@ -45,6 +45,9 @@ h1 .cur { display: inline-block; width: .5em; height: .85em; margin-left: .12em;
 .big { margin: 0; font-size: clamp(22px, 2.6vw, 30px); color: #c6ffd3; text-shadow: 0 0 10px rgba(0,255,65,.8); font-variant-numeric: tabular-nums; }
 .big.bad { color: var(--red); text-shadow: 0 0 12px rgba(255,42,61,.9); }
 .big.small { font-size: clamp(16px, 1.8vw, 20px); }
+.split { display: flex; gap: 12px; }
+.split > div { flex: 1; min-width: 0; }
+.split > div + div { border-left: 1px dashed var(--dim); padding-left: 12px; }
 .note { margin: 2px 0 0; color: var(--dim); font-size: 10px; text-shadow: none; }
 
 .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
@@ -135,7 +138,7 @@ footer a { color: var(--g2); }
   <p class="take" id="take">Loading the latest feed…</p>
 
   <section class="tiles" aria-label="Summary">
-    <div class="card"><p class="label">Incidents disclosed</p><p class="big" id="k-count">—</p><p class="note">Last 14 days</p></div>
+    <div class="card"><p class="label">Incidents disclosed</p><div class="split"><div><p class="big" id="k-count">—</p><p class="note">Last 14 days</p></div><div><p class="big" id="k-filter">—</p><p class="note" id="k-filter-note">Current filter</p></div></div></div>
     <div class="card"><p class="label">Major incidents</p><p class="big" id="k-major">—</p><p class="note">Last 14 days, rated Critical</p></div>
     <div class="card"><p class="label">Records exposed (approx.)</p><p class="big" id="k-records">—</p><p class="note">Last 14 days, where disclosed</p></div>
     <div class="card"><p class="label">Last checked</p><p class="big small" id="k-checked">—</p><p class="note" id="k-result">Sydney time</p></div>
@@ -268,6 +271,8 @@ footer a { color: var(--g2); }
       .sort((a, b) => String(b.disclosed).localeCompare(String(a.disclosed)) || String(a.org).localeCompare(String(b.org)));
     const dSel = $('f-date'), dLabel = dSel.options[dSel.selectedIndex] ? dSel.options[dSel.selectedIndex].text : '';
     $('showing').textContent = 'Showing ' + rows.length + ' of ' + all.length + ' · ' + (fSev === 'all' ? 'all severities' : fSev) + ' · ' + dLabel;
+    $('k-filter').textContent = rows.length;
+    $('k-filter-note').textContent = (fSev === 'all' ? '' : fSev + ' · ') + dLabel;
     if (!rows.length) { const tr = el('tr'); const td = el('td', 'empty', 'No incidents match these filters.'); td.colSpan = 7; tr.append(td); tb.append(tr); return; }
     for (const r of rows) {
       const tr = el('tr');
