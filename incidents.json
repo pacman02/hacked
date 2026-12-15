@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-15T08:30:00+11:00",
- "last_result": "No new incidents; Bunnings (further access), Australia Post (data for sale), AFG and North Sydney Council updated",
+ "last_checked": "2026-12-15T11:35:00+11:00",
+ "last_result": "1 new (ACNC Charity Portal), Australia Post and AFG updated",
  "incidents": [
+  {
+   "id": "2026-12-15-acnc-charity-portal",
+   "disclosed": "2026-12-15",
+   "org": "Australian Charities and Not-for-profits Commission (ACNC) Charity Portal",
+   "sector": "Federal government (charity regulator)",
+   "severity": "Medium",
+   "affected": 352,
+   "affected_note": "352 Charity Portal records",
+   "data_exposed": "The ACNC confirmed unauthorised access to the names and email addresses linked to 352 Charity Portal records (the portal charities' responsible people use to manage their registration).",
+   "action": "Charity and not-for-profit clients: expect fake 'ACNC' emails about annual statements, registration or portal access; log in only by typing acnc.gov.au yourself, and make sure MFA is turned on for your Charity Portal login.",
+   "source_name": "SmartCompany live update, 15 Dec",
+   "source_url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/",
+   "status": "Confirmed",
+   "added_at": "2026-12-15T11:35:00+11:00",
+   "updated_at": "2026-12-15T11:35:00+11:00"
+  },
   {
    "id": "2026-12-14-origin-1bill",
    "disclosed": "2026-12-14",
@@ -57,14 +73,14 @@
    "sector": "Finance (mortgage broking)",
    "severity": "Medium",
    "affected": null,
-   "affected_note": "Data of 13 brokers (company figure); no borrower data confirmed",
-   "data_exposed": "AFG confirmed data of 13 brokers was accessed via two ancillary websites, which it took offline on 12 Dec. On 14 Dec it told the ASX it had found suspicious activity affecting BrokerEngine, the platform mortgage brokers use to manage loan applications, and took it offline (expected down through the week). It says there is no evidence so far that personal data was accessed in the BrokerEngine incident.",
+   "affected_note": "Data of 13 brokers (company figure); AFG says no customer data accessed",
+   "data_exposed": "AFG said data from online forms on two ancillary broker websites was accessed, affecting 13 brokers, and that no customer data was accessed; it took those sites offline on 12 Dec. On 14 Dec it told the ASX it had found suspicious activity on its BrokerEngine loan platform, contained it and took it offline, and has found no evidence so far that broker or customer personal data was accessed.",
    "action": "Mortgage broker clients: expect broker-impersonation emails asking for documents or bank details; confirm by phone. Anyone with a loan in progress: never send ID or pay settlement funds based on an email alone.",
-   "source_name": "IronSights live tracker",
-   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
+   "source_name": "Assured Australian Breach Tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
    "status": "Investigating",
    "added_at": "2026-12-14T11:49:00+11:00",
-   "updated_at": "2026-12-15T08:30:00+11:00"
+   "updated_at": "2026-12-15T11:35:00+11:00"
   },
   {
    "id": "2026-12-11-virgin-australia",
@@ -570,13 +586,13 @@
    "severity": "Critical",
    "affected": 5388000,
    "affected_note": "About 5M customers + about 388,000 current and former staff (CEO's latest figure; earlier reported as 335,000)",
-   "data_exposed": "Customers: names, addresses, email addresses (sender and recipient details). Staff: employment details incl. salary and super fund. Australia Post says no bank, card, TFN, licence or passport data. UPDATE 14 Dec: the stolen customer and staff data is now reported to be offered for sale on the dark web. The government is investigating whether Australia Post met reporting obligations (detected 4 Dec, disclosed 8 Dec).",
+   "data_exposed": "Customers: names, addresses, email addresses (sender and recipient details). Staff: employment details incl. salary and super fund. Australia Post says no bank, card, TFN, licence or passport data. UPDATE 14-15 Dec: the ABC reports a database of about 5 million Australia Post customers' details is for sale on the dark web for about $23,200 (US$15,000). The government is investigating whether Australia Post met reporting obligations (detected 4 Dec, disclosed 8 Dec).",
    "action": "Expect fake parcel/delivery texts and emails, especially before Christmas. Australia Post is emailing affected people, so scam copies will look real. Check card statements and report anything unusual to your bank. Staff with super details exposed: watch for fake super fund contact.",
-   "source_name": "Yahoo News Australia, 14 Dec",
-   "source_url": "https://au.news.yahoo.com/energy-giant-hit-second-data-235554024.html",
+   "source_name": "SmartCompany live update, 15 Dec (citing ABC)",
+   "source_url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/",
    "status": "Developing",
    "added_at": "2026-12-08T22:35:00+11:00",
-   "updated_at": "2026-12-15T08:30:00+11:00"
+   "updated_at": "2026-12-15T11:35:00+11:00"
   },
   {
    "id": "2026-12-07-repco",
