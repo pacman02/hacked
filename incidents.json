@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-15T11:35:00+11:00",
- "last_result": "1 new (ACNC Charity Portal), Australia Post and AFG updated",
+ "last_checked": "2026-12-15T12:45:00+11:00",
+ "last_result": "1 new (Workforce Health Assessors), Mind Australia confirmed",
  "incidents": [
   {
    "id": "2026-12-15-acnc-charity-portal",
@@ -81,6 +81,22 @@
    "status": "Investigating",
    "added_at": "2026-12-14T11:49:00+11:00",
    "updated_at": "2026-12-15T11:35:00+11:00"
+  },
+  {
+   "id": "2026-12-11-workforce-health-assessors",
+   "disclosed": "2026-12-11",
+   "org": "Workforce Health Assessors (WHA)",
+   "sector": "Healthcare (workplace health checks)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed (Australian and NZ workers who had WHA assessments)",
+   "data_exposed": "WHA, which does pre-employment medicals and drug, alcohol and silica testing for employers, emailed clients on Fri 11 Dec that an unknown party exploited a vulnerability in Metabase, a third-party analytics platform, and copied data from a connected database. Potentially exposed: names, dates of birth, addresses, driver's licence and Medicare numbers, signatures, and for some people health assessment details, questionnaire answers and drug and alcohol test results. WHA says its CoreAssess application was not compromised; OAIC and NZ Privacy Commissioner notified.",
+   "action": "Staff who've had a WHA pre-employment or workplace medical: watch for scams using your health or test details, and consider replacing your driver's licence card number (via your state licensing body) if notified. Employer clients that use WHA: let staff know, and ask WHA whether your workers are affected. Metabase users: patch now.",
+   "source_name": "ABC News markets blog, 15 Dec",
+   "source_url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290",
+   "status": "Confirmed",
+   "added_at": "2026-12-15T12:45:00+11:00",
+   "updated_at": "2026-12-15T12:45:00+11:00"
   },
   {
    "id": "2026-12-11-virgin-australia",
@@ -266,13 +282,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Mind Australia confirmed it is investigating after extortion group 2027 Dataleaks (the group behind Estia, ForHealth and Latrobe Community Health claims) listed it. The group claims clinical files, a client workbook with 9,522 contact IDs, 1,685 NDIS IDs, billing records and records for 1,605 staff. Not yet confirmed by Mind Australia.",
+   "data_exposed": "On Mon 14 Dec Mind Australia confirmed unauthorised access to its systems, following claims posted online by extortion group 2027 Dataleaks. It is working with cyber specialists to establish what was accessed and will contact affected people. The group claims clinical files, a client workbook with 9,522 contact IDs, 1,685 NDIS IDs, billing records and records for 1,605 staff; those figures are not confirmed.",
    "action": "Watch for scam emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts. Health-data extortion: if contacted directly by the hackers, don't reply or pay; report to ReportCyber (cyber.gov.au) and the provider.",
-   "source_name": "Cyber Daily",
-   "source_url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims",
-   "status": "Investigating",
+   "source_name": "SmartCompany live update, 15 Dec",
+   "source_url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/",
+   "status": "Confirmed",
    "added_at": "2026-12-11T23:30:00+11:00",
-   "updated_at": "2026-12-12T07:33:00+11:00"
+   "updated_at": "2026-12-15T12:45:00+11:00"
   },
   {
    "id": "2026-12-10-mcphersons",
