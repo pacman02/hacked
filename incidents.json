@@ -1,22 +1,22 @@
 {
- "last_checked": "2026-12-16T18:23:00+11:00",
- "last_result": "3 new (Corrective Services NSW, Alliance Aviation, MEAA), 3 updated",
+ "last_checked": "2026-12-16T20:45:00+11:00",
+ "last_result": "3 updated (Origin Energy portal scope, Universal Store data types, Yotpo brands incl. Kathmandu)",
  "incidents": [
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
    "disclosed": "2026-12-16",
-   "org": "Yotpo e-commerce platform (Rip Curl, Purebaby, Antler and others)",
+   "org": "Yotpo e-commerce platform (Rip Curl, Kathmandu, Purebaby, Antler, Decjuba and others)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Rip Curl, Purebaby, Antler and other retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce marketing/reviews provider. Yotpo says a third party accessed an internal data system and downloaded data relating to orders; depending on the merchant it can include shopper names, emails, phone numbers, postal addresses and order/product details.",
+   "data_exposed": "Rip Curl, Kathmandu (both KMD Brands), Purebaby, Antler, Decjuba and other retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce marketing/reviews provider. KMD Brands told customers names, email addresses and postal addresses may have been exposed. Yotpo says a third party accessed an internal data system and downloaded order-related data; depending on the merchant it can include shopper names, emails, phone numbers, postal addresses and order/product details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
-   "source_name": "SmartCompany / Yotpo notice",
-   "source_url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+   "source_name": "Nacionale / SmartCompany",
+   "source_url": "https://www.nacionale.com/en/articles/what-is-yotpo-company-behind-data-breach-barnes-noble-rip-curl-kathmandu",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-16T14:48:00+11:00"
+   "updated_at": "2026-12-16T20:45:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -26,13 +26,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Customers and employees (number not disclosed)",
-   "data_exposed": "Universal Store told the ASX on 16 Dec that an unauthorised external party accessed a database holding personal information of customers and employees. It became aware on 11 Dec. It has not said how many people are affected, what the database held, or whether data was taken. The Brisbane-based retailer runs 134 stores.",
+   "data_exposed": "Universal Store told the ASX on 16 Dec that an unauthorised external party accessed a database holding personal information of customers and employees, detected on 11 Dec. Customer names, addresses, ordered items and delivery phone numbers were exposed; employee data was also involved. The company says the information alone can't be used to access accounts or make purchases. It has not said how many people are affected. The Brisbane-based retailer runs 134 stores and has notified the OAIC and ACSC.",
    "action": "Universal Store customers and staff: watch for fake order, refund or HR emails and texts. Don't click links; go to the website directly.",
-   "source_name": "SmartCompany",
-   "source_url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/",
+   "source_name": "Archyde (Universal Store ASX filing)",
+   "source_url": "https://www.archyde.com/universal-store-discloses-cyberattack-exposing-customer-employee-data/",
    "status": "Investigating",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-16T14:48:00+11:00"
+   "updated_at": "2026-12-16T20:45:00+11:00"
   },
   {
    "id": "2026-12-16-origin-energy-portal",
@@ -41,14 +41,14 @@
    "sector": "Energy & utilities",
    "severity": "High",
    "affected": null,
-   "affected_note": "Number of customers not yet known",
-   "data_exposed": "Origin told the ASX on 16 Dec that ongoing security testing found unauthorised access to customer information through its online customer portal. It believes names, addresses and phone numbers were accessed and is still working out how many customers and what else was involved. Origin says this is separate from the 1Bill incident announced on 14 Dec; it has found how the system was accessed and secured it.",
+   "affected_note": "Unknown share of Origin's 4.7 million customers",
+   "data_exposed": "Origin told the ASX on 16 Dec that ongoing security testing found unauthorised access to customer information through its online customer portal. It believes names, addresses and phone numbers were accessed and is still working out how many of its 4.7 million customers are affected and what else was involved. Origin says this is separate from the 1Bill incident announced on 14 Dec; it has found how the system was accessed and secured it.",
    "action": "Origin customers: expect scam calls, texts and emails about your energy bill, refunds or account. Log in via the Origin app or a typed address, never a link, and never give payment details to an inbound caller.",
-   "source_name": "Capital Brief / Origin ASX release",
-   "source_url": "https://www.capitalbrief.com/briefing/origin-flags-second-round-of-cyberattacks-c91ff330-e5ba-4ffa-b27a-be62635583a7/",
+   "source_name": "Daily Advertiser (AAP)",
+   "source_url": "https://www.dailyadvertiser.com.au/story/9410167/energy-giant-latest-victim-of-cyberattacks-onslaught/",
    "status": "Investigating",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-16T14:48:00+11:00"
+   "updated_at": "2026-12-16T20:45:00+11:00"
   },
   {
    "id": "2026-12-16-meaa",
