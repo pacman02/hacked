@@ -1,22 +1,22 @@
 {
- "last_checked": "2026-12-16T20:45:00+11:00",
- "last_result": "3 updated (Origin Energy portal scope, Universal Store data types, Yotpo brands incl. Kathmandu)",
+ "last_checked": "2026-12-17T08:30:00+11:00",
+ "last_result": "2 new (Kantoko, SwanCare), 3 updated (Yotpo brands, Alliance Aviation, Woolworths)",
  "incidents": [
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
    "disclosed": "2026-12-16",
-   "org": "Yotpo e-commerce platform (Rip Curl, Kathmandu, Purebaby, Antler, Decjuba and others)",
+   "org": "Yotpo e-commerce platform (Rip Curl, Kathmandu, LSKD, Sportscraft, Purebaby, Antler, Decjuba and others)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Rip Curl, Kathmandu (both KMD Brands), Purebaby, Antler, Decjuba and other retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce marketing/reviews provider. KMD Brands told customers names, email addresses and postal addresses may have been exposed. Yotpo says a third party accessed an internal data system and downloaded order-related data; depending on the merchant it can include shopper names, emails, phone numbers, postal addresses and order/product details. Payment cards are not reported as affected.",
+   "data_exposed": "Rip Curl, Kathmandu (both KMD Brands), LSKD, Sportscraft, Purebaby, Antler, Decjuba and other retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce marketing/reviews/loyalty provider. Yotpo told merchants around 13 Dec that a third party accessed an internal data system and downloaded order-related data; depending on the merchant it can include shopper names, emails, phone numbers, postal addresses and order/product details. LSKD says Club LSKD loyalty data was accessed. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
-   "source_name": "Nacionale / SmartCompany",
-   "source_url": "https://www.nacionale.com/en/articles/what-is-yotpo-company-behind-data-breach-barnes-noble-rip-curl-kathmandu",
+   "source_name": "Assured breach tracker / SmartCompany",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-16T20:45:00+11:00"
+   "updated_at": "2026-12-17T08:30:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -87,16 +87,16 @@
    "disclosed": "2026-12-16",
    "org": "Alliance Aviation Services",
    "sector": "Transport (airline)",
-   "severity": "Low",
+   "severity": "Medium",
    "affected": null,
-   "affected_note": "No passenger or client data identified as accessed",
-   "data_exposed": "Alliance told the ASX on 16 Dec it is investigating a cyber security incident found on 14 Dec. It says no passenger or client data has been identified as accessed or taken, flights are unaffected and it doesn't expect an earnings impact. The ACSC has been notified.",
-   "action": "No action needed for passengers at this stage; watch for updates.",
-   "source_name": "StockWireX (ASX:AQZ)",
-   "source_url": "https://stockwirex.com/asx-stock-news/industrials/aqz-alliance-aviation-services-cyber-incident-december-2026/",
-   "status": "Investigating",
+   "affected_note": "Current and former employees and contractors (small number); no passenger data identified",
+   "data_exposed": "Alliance told the ASX on 16 Dec that a cyber security incident found on 14 Dec affected a small amount of personal information about current and former employees and contractors, plus some commercial data. No passenger or client data has been identified as involved, flights are unaffected and it doesn't expect an earnings impact. The ACSC has been notified.",
+   "action": "Alliance staff and contractors: watch for phishing or payroll-change requests quoting your employment. No action needed for passengers at this stage.",
+   "source_name": "CyberSecurity Hunter (ASX:AQZ)",
+   "source_url": "https://cybersecurityhunter.com/breach-tracker/",
+   "status": "Confirmed",
    "added_at": "2026-12-16T18:23:00+11:00",
-   "updated_at": "2026-12-16T18:23:00+11:00"
+   "updated_at": "2026-12-17T08:30:00+11:00"
   },
   {
    "id": "2026-12-15-tafe-nsw",
@@ -177,6 +177,22 @@
    "status": "Investigating",
    "added_at": "2026-12-15T20:36:00+11:00",
    "updated_at": "2026-12-16T14:48:00+11:00"
+  },
+  {
+   "id": "2026-12-15-kantoko",
+   "disclosed": "2026-12-15",
+   "org": "Kantoko (ADHD care provider)",
+   "sector": "Healthcare (telehealth / mental health)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Patients (number not disclosed)",
+   "data_exposed": "ADHD care provider Kantoko told patients their personal information was accessed in two cyber security incidents, one in October and one in December 2026. What data was involved and how many patients are affected have not been published.",
+   "action": "Kantoko patients: be alert to scam contact quoting your ADHD care, prescriptions or appointments; never pay or verify identity via a link. Health clients: one breach often leads to a second — review access after any incident.",
+   "source_name": "news.com.au (NewsWire hacking list)",
+   "source_url": "https://www.news24.com.au/latest/hackers-target-nsw-legal-aid-in-dupe-phone-call-as-cyber-breaches-hit-aussie-organisations/news-story/4993fcb5f6e76c938ec6667b49f5a82b",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T08:30:00+11:00",
+   "updated_at": "2026-12-17T08:30:00+11:00"
   },
   {
    "id": "2026-12-15-bendigo-health",
@@ -433,6 +449,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-swancare",
+   "disclosed": "2026-12-10",
+   "org": "SwanCare",
+   "sector": "Aged care (WA not-for-profit)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "WA not-for-profit aged care provider SwanCare told stakeholders it was affected by a cyber security incident through a third-party email platform, in the same week Regis and Estia disclosed incidents. Details of the data involved have not been published.",
+   "action": "SwanCare residents, families and staff: treat unexpected emails about fees, care or account changes with caution and confirm by phone. Aged-care clients: review email-platform vendors and their access to your data.",
+   "source_name": "The Weekly SOURCE",
+   "source_url": "https://www.theweeklysource.com.au/aged-care-cyber-security-incidents/",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T09:00:00+11:00",
+   "updated_at": "2026-12-17T08:30:00+11:00"
   },
   {
    "id": "2026-12-10-qld-dept-justice",
@@ -778,13 +810,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known; online shopping for millions of customers disrupted",
-   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping for Woolworths supermarkets (AU & NZ), Big W and Milkrun remains shut; on 16 Dec CEO Amanda Bardwell reportedly said online services won't be back until the new year. Stores are open but some shelves are short as ordering has gone partly manual. In-store Everyday Rewards redemption returned on 12 Dec and DoorDash orders still work. On 14 Dec Woolworths told the ASX the disruption cut about $180m from group sales between 8 and 13 Dec. Whether further data was taken is not yet known.",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. On 16 Dec CEO Amanda Bardwell said Woolworths' own online shopping (supermarkets AU & NZ, Big W, Milkrun) won't resume before 2027, that card details weren't accessed, and that no further detail on data can be given while systems are offline and the criminal investigation continues. The NSW Supreme Court has granted Woolworths an interim injunction to protect the information. Shortages continue in Sydney, Melbourne, south-east Queensland and SA. In-store Everyday Rewards works and DoorDash orders still work. About $180m in sales was lost between 8 and 13 Dec.",
    "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
-   "source_name": "PiQ Markets (Woolworths 16 Dec update)",
-   "source_url": "https://piqmarkets.com/story/australia-counts-23-cyber-incidents-in-december-as-woolworths-shelves-empty",
+   "source_name": "Wikipedia: 2026 Woolworths cyber attacks (citing iTnews)",
+   "source_url": "https://en.wikipedia.org/wiki/2026_Woolworths_cyber_attacks",
    "status": "Investigating",
    "added_at": "2026-12-09T15:35:00+11:00",
-   "updated_at": "2026-12-16T18:23:00+11:00"
+   "updated_at": "2026-12-17T08:30:00+11:00"
   },
   {
    "id": "2026-12-08-latrobe-community-health",
