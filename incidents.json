@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-16T14:48:00+11:00",
- "last_result": "4 new (Origin Energy portal, Universal Store, Yotpo brands, Bendigo Health), 2 updated",
+ "last_checked": "2026-12-16T18:23:00+11:00",
+ "last_result": "3 new (Corrective Services NSW, Alliance Aviation, MEAA), 3 updated",
  "incidents": [
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
@@ -51,6 +51,54 @@
    "updated_at": "2026-12-16T14:48:00+11:00"
   },
   {
+   "id": "2026-12-16-meaa",
+   "disclosed": "2026-12-16",
+   "org": "Media, Entertainment & Arts Alliance (MEAA)",
+   "sector": "Union / not-for-profit",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Some members (number not disclosed)",
+   "data_exposed": "MEAA, the union for journalists, artists and performers, is contacting members after a technology provider that connects some of its systems was compromised via a known Microsoft vulnerability; 'some member details' were impacted.",
+   "action": "MEAA members: watch for phishing that quotes your membership. Clients: patch Microsoft web servers (.NET/IIS) and ask integration providers whether they're affected.",
+   "source_name": "Cyber Daily (exclusive)",
+   "source_url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-details-impacted",
+   "status": "Confirmed",
+   "added_at": "2026-12-16T18:23:00+11:00",
+   "updated_at": "2026-12-16T18:23:00+11:00"
+  },
+  {
+   "id": "2026-12-16-csnsw-just-connect",
+   "disclosed": "2026-12-16",
+   "org": "Corrective Services NSW – Just Connect system",
+   "sector": "State government (corrections)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Corrective Services Minister Anoulack Chantivong said on 16 Dec that hackers accessed offender data — names and current and historical locations — on the Just Connect system, which handles prisoner video calls, training and visit bookings. It is unclear whether affected offenders have been contacted.",
+   "action": "People who book prison visits or professional calls through Just Connect: be wary of contact quoting those bookings. Justice-sector clients: review third-party scheduling platforms and remote-access controls.",
+   "source_name": "Border Mail (AAP)",
+   "source_url": "https://www.bordermail.com.au/story/9410399/lives-at-risk-amid-spiralling-legal-service-breaches/",
+   "status": "Investigating",
+   "added_at": "2026-12-16T18:23:00+11:00",
+   "updated_at": "2026-12-16T18:23:00+11:00"
+  },
+  {
+   "id": "2026-12-16-alliance-aviation",
+   "disclosed": "2026-12-16",
+   "org": "Alliance Aviation Services",
+   "sector": "Transport (airline)",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "No passenger or client data identified as accessed",
+   "data_exposed": "Alliance told the ASX on 16 Dec it is investigating a cyber security incident found on 14 Dec. It says no passenger or client data has been identified as accessed or taken, flights are unaffected and it doesn't expect an earnings impact. The ACSC has been notified.",
+   "action": "No action needed for passengers at this stage; watch for updates.",
+   "source_name": "StockWireX (ASX:AQZ)",
+   "source_url": "https://stockwirex.com/asx-stock-news/industrials/aqz-alliance-aviation-services-cyber-incident-december-2026/",
+   "status": "Investigating",
+   "added_at": "2026-12-16T18:23:00+11:00",
+   "updated_at": "2026-12-16T18:23:00+11:00"
+  },
+  {
    "id": "2026-12-15-tafe-nsw",
    "disclosed": "2026-12-15",
    "org": "TAFE NSW",
@@ -74,13 +122,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "NSW Police said a third-party provider used on its website was breached and insurance details were accessed. NSW Police's own core systems were not reported as affected.",
+   "data_exposed": "NSW Police said a third-party provider used on its website was breached (alerted Sun 13 Dec); initial investigations indicate details about insurance matters were accessed and a handful of insurance documents are believed exfiltrated. On 16 Dec NSW Police took its Community Portal and GunSafe Portal offline as a precaution on ASD and Cyber Security NSW advice, so gun licence applications and police checks are unavailable. Strike Force Civic is investigating.",
    "action": "Anyone who lodged an insurance-related report or request through the NSW Police website: watch for scam calls or emails about your claim or report, and confirm any contact through official NSW Police channels.",
-   "source_name": "CyberSIXT (citing ABC News)",
-   "source_url": "https://cybersixt.com/originals/nsw-police-legal-aid-cyberattack",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters",
    "status": "Investigating",
    "added_at": "2026-12-15T20:36:00+11:00",
-   "updated_at": "2026-12-15T20:36:00+11:00"
+   "updated_at": "2026-12-16T18:23:00+11:00"
   },
   {
    "id": "2026-12-15-nib-world-nomads",
@@ -730,13 +778,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known; online shopping for millions of customers disrupted",
-   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping for Woolworths supermarkets (AU & NZ), Big W and Milkrun remains shut with no restart date; stores are open but some shelves are short as ordering has gone partly manual, hitting fresh produce and meat suppliers. In-store Everyday Rewards redemption returned on 12 Dec. On 14 Dec Woolworths told the ASX the disruption cut about $180m from group sales between 8 and 13 Dec. NSW Police Cyber Force is investigating. Whether further data was taken is not yet known.",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. Online shopping for Woolworths supermarkets (AU & NZ), Big W and Milkrun remains shut; on 16 Dec CEO Amanda Bardwell reportedly said online services won't be back until the new year. Stores are open but some shelves are short as ordering has gone partly manual. In-store Everyday Rewards redemption returned on 12 Dec and DoorDash orders still work. On 14 Dec Woolworths told the ASX the disruption cut about $180m from group sales between 8 and 13 Dec. Whether further data was taken is not yet known.",
    "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
-   "source_name": "Mumbrella (Woolworths ASX update, 14 Dec)",
-   "source_url": "https://mumbrella.com.au/woolworths-cyber-attacks-wipe-180m-from-sales-in-six-days-948149",
+   "source_name": "PiQ Markets (Woolworths 16 Dec update)",
+   "source_url": "https://piqmarkets.com/story/australia-counts-23-cyber-incidents-in-december-as-woolworths-shelves-empty",
    "status": "Investigating",
    "added_at": "2026-12-09T15:35:00+11:00",
-   "updated_at": "2026-12-14T11:49:00+11:00"
+   "updated_at": "2026-12-16T18:23:00+11:00"
   },
   {
    "id": "2026-12-08-latrobe-community-health",
@@ -954,13 +1002,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed. Hacker claims ~178,000 patient encounter rows (FY2018–19)",
-   "data_exposed": "Cabrini confirmed a malicious cyber incident involving one administrative staff account. On 9 Dec it texted patients that most data accessed was administrative and business-related but that it also included limited patient information. The '2027 Dataleaks' group claims patient encounter records, emergency contacts and billing files; those claims are not verified.",
+   "data_exposed": "Cabrini confirmed a cyber incident involving unauthorised access to a single staff account. It told Cyber Daily on 16 Dec that the compromise reached patient health management data. On 9 Dec it texted patients that most data was administrative/business but included limited patient information. The '2027 Dataleaks' group claims patient encounter records, emergency contacts and billing files; those volumes are not verified.",
    "action": "Patients: be alert to scam contact quoting Cabrini visits or billing. Health businesses: a single compromised staff account was the entry point; enforce MFA and monitor for unusual mailbox/account activity.",
-   "source_name": "BreachNews",
-   "source_url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+   "source_name": "Cyber Daily (exclusive)",
+   "source_url": "https://www.cyberdaily.au/security/14599-exclusive-cabrini-health-investigating-cyber-incident-following-2027-dataleaks-hack-claims",
    "status": "Confirmed",
    "added_at": "2026-12-09T15:30:00+11:00",
-   "updated_at": "2026-12-10T08:45:00+11:00"
+   "updated_at": "2026-12-16T18:23:00+11:00"
   },
   {
    "id": "2026-12-03-albury-wodonga-health",
