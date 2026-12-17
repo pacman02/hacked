@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-17T19:45:00+11:00",
- "last_result": "4 new (Hearing Australia claim, CPSU, Meshki, Bazaarvoice), 3 updated (Legal Aid NSW, Yotpo brands, Woolworths court orders)",
+ "last_checked": "2026-12-18T08:30:00+11:00",
+ "last_result": "1 new (ANMF WA), 3 updated (Coles impact & AI link, Cisco second CVE, Yotpo brands incl. Bonds)",
  "incidents": [
   {
    "id": "2026-12-17-surf-life-saving",
@@ -53,34 +53,50 @@
   {
    "id": "2026-12-17-cisco-asa-ftd-cve-2026-131524",
    "disclosed": "2026-12-17",
-   "org": "Cisco Secure Firewall ASA / FTD – CVE-2026-131524 (actively exploited)",
+   "org": "Cisco Secure Firewall ASA / FTD – CVE-2026-131524 (actively exploited) and CVE-2026-131525",
    "sector": "Vendor vulnerability (firewalls/VPN)",
    "severity": "Critical",
    "affected": null,
    "affected_note": "Any organisation running unpatched Cisco ASA or FTD",
-   "data_exposed": "Cisco has warned of a maximum-severity (CVSS 10) remote code execution flaw in Secure Firewall ASA and FTD software that is being actively exploited in the wild. Attackers can run code remotely without authentication. Firewalls and VPN gateways are a common entry point for data theft and ransomware.",
+   "data_exposed": "Cisco has warned of a maximum-severity (CVSS 10) remote code execution flaw (CVE-2026-131524), a heap-based buffer overflow in the VPN web server of Secure Firewall ASA and FTD software, which is being actively exploited in the wild; attackers can run code without authentication and Cisco says no workarounds are available. A second pre-authentication flaw (CVE-2026-131525) affecting ASA/Firepower was published on 17 Dec. Firewalls and VPN gateways are a common entry point for data theft and ransomware.",
    "action": "Clients with Cisco ASA/FTD: patch to Cisco's fixed release immediately, or disable the affected web/VPN services until patched; check for signs of compromise and report to ASD's ACSC (1300 CYBER1) if found. Contact Sterling IT on 02 8000 6666 (option 1 for 24x7) if unsure.",
    "source_name": "Cyber Daily",
-   "source_url": "https://www.cyberdaily.au/security",
+   "source_url": "https://www.cyberdaily.au/security/14610-upgrade-now-cisco-asa-and-ftd-vulnerability-exploited-in-the-wild",
    "status": "Confirmed",
    "added_at": "2026-12-17T16:27:00+11:00",
-   "updated_at": "2026-12-17T16:27:00+11:00"
+   "updated_at": "2026-12-18T08:30:00+11:00"
+  },
+  {
+   "id": "2026-12-17-anmf-wa",
+   "disclosed": "2026-12-17",
+   "org": "Australian Nursing and Midwifery Federation (WA)",
+   "sector": "Union / not-for-profit",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Members (union has about 45,000 members)",
+   "data_exposed": "The WA branch of the nurses' union, representing about 45,000 nurses and midwives, said a membership system supported by a third-party provider was breached. What member data was involved has not been published.",
+   "action": "ANMF WA members: watch for phishing or calls quoting your union membership or workplace; confirm any contact via the union's official number.",
+   "source_name": "news.com.au (NewsWire hacking list)",
+   "source_url": "https://www.news24.com.au/latest/hackers-target-nsw-legal-aid-in-dupe-phone-call-as-cyber-breaches-hit-aussie-organisations/news-story/4993fcb5f6e76c938ec6667b49f5a82b",
+   "status": "Confirmed",
+   "added_at": "2026-12-18T08:30:00+11:00",
+   "updated_at": "2026-12-18T08:30:00+11:00"
   },
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
    "disclosed": "2026-12-16",
-   "org": "Yotpo e-commerce platform (David Jones, Rip Curl, Kathmandu, LSKD, Quad Lock, P.E Nation, JAG, Sportscraft and others)",
+   "org": "Yotpo e-commerce platform (David Jones, Bonds, Rip Curl, Kathmandu, LSKD, Quad Lock, P.E Nation, Pushys and others)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "A growing list of retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider: David Jones, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation and P.E Nation, plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
+   "data_exposed": "A growing list of retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider: David Jones, Bonds, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation and Pushys (which says it had stopped using Yotpo before the breach but past data was still exposed), plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
-   "source_name": "SBS News",
-   "source_url": "https://sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-17T19:45:00+11:00"
+   "updated_at": "2026-12-18T08:30:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -1431,16 +1447,16 @@
    "disclosed": "2026-11-16",
    "org": "Coles Group",
    "sector": "Retail",
-   "severity": "Low",
+   "severity": "Medium",
    "affected": 0,
-   "affected_note": "No evidence of data taken (so far)",
-   "data_exposed": "None confirmed. Investigation with ACSC ongoing.",
-   "action": "No action needed now. Watch for any update confirming data loss.",
-   "source_name": "Insurance Business",
-   "source_url": "https://www.insurancebusinessmag.com/au/news/cyber/coles-investigates-cyber-security-incident-no-data-loss-found-597412.aspx",
+   "affected_note": "No evidence of data taken; operations disrupted",
+   "data_exposed": "The attack began late on Friday 13 Nov and Coles disclosed it on 16 Nov, saying it found no evidence customer, team or supplier data was compromised. On 18 Dec the ABC reported, citing two sources, that the intruder obtained dozens of user credentials moving across multiple servers, that three supermarkets went offline from the network, the refunds system was briefly down, hundreds of Liquorland orders were affected and distribution centres had to plan deliveries manually. Sources say AI hacking tools likely played a key role, possibly Australia's first known AI-assisted hack. Coles declined to comment on the specific claims.",
+   "action": "No customer action needed now. Businesses: AI-driven attacks move across systems in minutes — make sure alerts on new admin accounts and unusual logins page someone 24x7.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
    "status": "Investigating",
    "added_at": "2026-11-16T18:00:00+11:00",
-   "updated_at": "2026-12-08T22:35:00+11:00"
+   "updated_at": "2026-12-18T08:30:00+11:00"
   },
   {
    "id": "2026-11-12-expedia",
