@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-17T16:27:00+11:00",
- "last_result": "1 Critical (Cisco ASA/FTD flaw exploited), 4 other new, 5 updated (incl. Legal Aid NSW leak claim)",
+ "last_checked": "2026-12-17T19:45:00+11:00",
+ "last_result": "4 new (Hearing Australia claim, CPSU, Meshki, Bazaarvoice), 3 updated (Legal Aid NSW, Yotpo brands, Woolworths court orders)",
  "incidents": [
   {
    "id": "2026-12-17-surf-life-saving",
@@ -69,18 +69,18 @@
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
    "disclosed": "2026-12-16",
-   "org": "Yotpo e-commerce platform (David Jones, Rip Curl, Kathmandu, LSKD, Quad Lock, Sportscraft, Purebaby, Antler, Decjuba and others)",
+   "org": "Yotpo e-commerce platform (David Jones, Rip Curl, Kathmandu, LSKD, Quad Lock, P.E Nation, JAG, Sportscraft and others)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "David Jones, Rip Curl, Kathmandu (both KMD Brands), LSKD, Quad Lock, Sportscraft, Purebaby, Antler, Decjuba and other retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider. Yotpo says a third party accessed internal data systems and downloaded order-related data, and that the access was contained as of 14 Dec. Depending on the merchant, data can include shopper names, emails, phone numbers, postal addresses and order/product details. Payment cards are not reported as affected.",
+   "data_exposed": "A growing list of retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider: David Jones, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation and P.E Nation, plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
-   "source_name": "SmartCompany (updated 17 Dec)",
-   "source_url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+   "source_name": "SBS News",
+   "source_url": "https://sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-17T16:27:00+11:00"
+   "updated_at": "2026-12-17T19:45:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -115,6 +115,22 @@
    "updated_at": "2026-12-16T20:45:00+11:00"
   },
   {
+   "id": "2026-12-16-meshki",
+   "disclosed": "2026-12-16",
+   "org": "Meshki",
+   "sector": "Retail (fashion)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Customers (number not disclosed)",
+   "data_exposed": "Australian fashion label Meshki disclosed a data breach on 16 Dec involving customers' full names, email addresses, phone numbers and one further data type. Number affected not disclosed.",
+   "action": "Meshki customers: expect fake order, refund or delivery messages; go to the website directly rather than clicking links.",
+   "source_name": "WhoLostMyData (OzBreach register)",
+   "source_url": "https://www.wholostmydata.com/",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T19:45:00+11:00",
+   "updated_at": "2026-12-17T19:45:00+11:00"
+  },
+  {
    "id": "2026-12-16-meaa",
    "disclosed": "2026-12-16",
    "org": "Media, Entertainment & Arts Alliance (MEAA)",
@@ -131,6 +147,22 @@
    "updated_at": "2026-12-16T18:23:00+11:00"
   },
   {
+   "id": "2026-12-16-hearing-australia",
+   "disclosed": "2026-12-16",
+   "org": "Hearing Australia",
+   "sector": "Healthcare (federal government hearing services)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed; claim cites 59,326 appointment rows",
+   "data_exposed": "The extortion group '2027 Dataleaks' (behind the Monash IVF, 4Cyte and Legal Aid NSW claims) listed Hearing Australia on 16 Dec, claiming a 6,458-file archive including 59,326 appointment rows, 76,970 voucher entries, children's clinical reports and stored site-account passwords. Hearing Australia has not publicly confirmed the claim. The group's listings show countdowns to publication around 26 Dec.",
+   "action": "Hearing Australia clients and parents: be alert to scam contact quoting appointments or hearing vouchers. Health clients: stored passwords in documents are a recurring finding in these leaks — move them into a password manager.",
+   "source_name": "SOCRadar / Ransomware.live",
+   "source_url": "https://ransomware.socradar.io/victims/hearing-australia-2027-dataleaks-ce52d5c0",
+   "status": "Unverified claim",
+   "added_at": "2026-12-17T19:45:00+11:00",
+   "updated_at": "2026-12-17T19:45:00+11:00"
+  },
+  {
    "id": "2026-12-16-csnsw-just-connect",
    "disclosed": "2026-12-16",
    "org": "Corrective Services NSW – Just Connect system",
@@ -145,6 +177,22 @@
    "status": "Investigating",
    "added_at": "2026-12-16T18:23:00+11:00",
    "updated_at": "2026-12-17T16:27:00+11:00"
+  },
+  {
+   "id": "2026-12-16-cpsu",
+   "disclosed": "2026-12-16",
+   "org": "Community and Public Sector Union (CPSU)",
+   "sector": "Union / not-for-profit",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Members (number not disclosed)",
+   "data_exposed": "The CPSU disclosed a data breach on 16 Dec affecting members' full names, phone numbers and email addresses. Number of members affected not disclosed.",
+   "action": "CPSU members (many are public servants): watch for phishing or calls quoting union membership, and never share work credentials.",
+   "source_name": "WhoLostMyData (OzBreach register)",
+   "source_url": "https://www.wholostmydata.com/",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T19:45:00+11:00",
+   "updated_at": "2026-12-17T19:45:00+11:00"
   },
   {
    "id": "2026-12-16-alliance-aviation",
@@ -250,13 +298,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known",
-   "data_exposed": "A hacker gained access to Legal Aid NSW files by phoning a staff member and posing as the IT help desk; the staff member allowed remote access and files were downloaded to a private server (identified 14 Dec). The NSW Chief Cyber Security Officer declared a major incident and NSW Police are investigating. On 17 Dec the extortion group '2027 Dataleaks' (behind the Monash IVF and 4Cyte leaks) claimed a 6,763-file Legal Aid NSW archive including trust-payment emails and family law case data, and says publication is imminent; this claim is not yet verified. Legal Aid clients include people facing criminal, family and domestic violence matters.",
+   "data_exposed": "A hacker gained access to Legal Aid NSW files by phoning a staff member and posing as the IT help desk; the staff member allowed remote access and files were downloaded to a private server (identified 14 Dec). The NSW Chief Cyber Security Officer declared a major incident and NSW Police are investigating. On 16–17 Dec the extortion group '2027 Dataleaks' listed Legal Aid NSW, claiming a 6,763-file archive including 264 trust-payment emails, settlement files across 75 matters, and family law case files containing legal and medical correspondence. Trackers show the listing as 'negotiating' with a countdown to publication around 26 Dec. The claim is not verified by Legal Aid NSW.",
    "action": "Legal Aid NSW clients: be very wary of calls, texts or emails mentioning your legal matter, and check any request with Legal Aid on its published number. Family violence clients: if worried your location or details could be exposed, talk to your Legal Aid contact or a support service about a safety plan.",
-   "source_name": "Cyber Daily (exclusive)",
-   "source_url": "https://www.cyberdaily.au/security/14609-exclusive-2027-dataleaks-claims-legal-aid-nsw-hack-family-law-case-data-allegedly-compromised",
+   "source_name": "Lawyers Weekly / Cyber Daily",
+   "source_url": "https://www.lawyersweekly.com.au/biglaw/45748-alleged-legal-aid-nsw-hackers-reveal-extent-of-breach",
    "status": "Investigating",
    "added_at": "2026-12-15T20:36:00+11:00",
-   "updated_at": "2026-12-17T16:27:00+11:00"
+   "updated_at": "2026-12-17T19:45:00+11:00"
   },
   {
    "id": "2026-12-15-kantoko",
@@ -890,13 +938,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known; online shopping for millions of customers disrupted",
-   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. On 16 Dec CEO Amanda Bardwell said Woolworths' own online shopping (supermarkets AU & NZ, Big W, Milkrun) won't resume before 2027 and told 8,000 staff 'full operational recovery will take many months'. She said card details weren't accessed. The NSW Supreme Court has granted an interim injunction to protect the stolen information. Shortages continue in Sydney, Melbourne, south-east Queensland and SA. In-store Everyday Rewards works and DoorDash orders still work. About $180m in sales was lost between 8 and 13 Dec.",
+   "data_exposed": "Woolworths identified 'potential unauthorised activity by cyber criminals across additional systems' on 8 Dec, four days after the first breach. On 16 Dec CEO Amanda Bardwell said Woolworths' own online shopping (supermarkets AU & NZ, Big W, Milkrun) won't resume before 2027 and told staff 'full operational recovery will take many months'. Card details weren't accessed. NSW Supreme Court orders restrain the unknown attackers from publishing or sharing the stolen dataset and require them to remove anything already posted, with service allowed via encrypted messaging. Shortages continue in Sydney, Melbourne, south-east Queensland and SA. About $180m in sales was lost between 8 and 13 Dec.",
    "action": "With sites offline before Christmas, expect fake 'service restored', refund, order-problem and points messages with links. Only use the official app or type woolworths.com.au yourself. Businesses: a second intrusion days after the first is common; after any incident, assume attackers may still have access until proven otherwise.",
-   "source_name": "ABC News",
-   "source_url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14611-woolworths-secures-court-order-against-alleged-data-thief",
    "status": "Investigating",
    "added_at": "2026-12-09T15:35:00+11:00",
-   "updated_at": "2026-12-17T16:27:00+11:00"
+   "updated_at": "2026-12-17T19:45:00+11:00"
   },
   {
    "id": "2026-12-08-latrobe-community-health",
@@ -1169,6 +1217,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-01-bazaarvoice",
+   "disclosed": "2026-12-01",
+   "org": "Bazaarvoice review platform (JB Hi-Fi, Officeworks and other retailers)",
+   "sector": "SaaS / Retail",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Shoppers who received review-request emails (number not disclosed)",
+   "data_exposed": "Global product-review platform Bazaarvoice disclosed that unauthorised individuals accessed data on its platform between 15 and 22 Oct 2026. Retailers hand it customer order details so it can email review requests, so shoppers who never wrote a review may be affected. ChannelNews reports JB Hi-Fi and Officeworks customers may be caught up; its Australian clients include many major retailers. Bazaarvoice has not said how many Australians are affected.",
+   "action": "Online shoppers: treat 'review your recent purchase' emails with caution and don't log in via their links. E-commerce clients: check whether you use Bazaarvoice and whether you've received a notice.",
+   "source_name": "Cyber Daily / ChannelNews",
+   "source_url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/",
+   "status": "Confirmed",
+   "added_at": "2026-12-01T09:00:00+11:00",
+   "updated_at": "2026-12-17T19:45:00+11:00"
   },
   {
    "id": "2026-12-01-ai-card-theft-campaign",
