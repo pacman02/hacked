@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-18T19:00:00+11:00",
- "last_result": "No new incidents; 2 updated (Simpology lenders affected, Yotpo brands incl. Archies & Bulk Nutrients)",
+ "last_checked": "2026-12-19T07:30:00+11:00",
+ "last_result": "8 added (Kmart via Yotpo, Energy Queensland meter portal, plus 6 earlier incidents found in the full-year cross-check); Yotpo updated (Bras N Things, Strandbags, Mocka and more)",
  "incidents": [
   {
    "id": "2026-12-18-simpology-amp-bank",
@@ -17,6 +17,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-18T18:12:00+11:00",
    "updated_at": "2026-12-18T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-18-kmart-yotpo",
+   "disclosed": "2026-12-18",
+   "org": "Kmart Australia (via Yotpo)",
+   "sector": "Retail",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Online shoppers (number not disclosed)",
+   "data_exposed": "Kmart emailed online customers on 18 Dec to say their details were accessed in the breach at Yotpo, its third-party product reviews provider. Kmart says the accessed data included names, email addresses, order numbers and items bought. Kmart is one of Australia's biggest retailers, so expect a large wave of fake order and review-request emails.",
+   "action": "Kmart online shoppers: be suspicious of emails about orders, refunds or reviews; go to kmart.com.au directly rather than clicking links.",
+   "source_name": "TechHelp (citing 7NEWS)",
+   "source_url": "https://techhelp.ca/yotpo-data-breach/",
+   "status": "Confirmed",
+   "added_at": "2026-12-19T07:30:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
   },
   {
    "id": "2026-12-17-surf-life-saving",
@@ -117,18 +133,18 @@
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
    "disclosed": "2026-12-16",
-   "org": "Yotpo e-commerce platform (David Jones, Bonds, Rip Curl, Kathmandu, Billabong, Archies, Bulk Nutrients, LSKD, Quad Lock and dozens more)",
+   "org": "Yotpo e-commerce platform (Kmart, David Jones, Bonds, Rip Curl, Kathmandu, Billabong, Bras N Things, Strandbags, Mocka and dozens more)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: David Jones, Bonds, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, Go-To Skincare and Pushys (some no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Bondi Sands, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, Go-To Skincare and Pushys (some no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, plus overseas brands such as Barnes & Noble and Ledger. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
-   "source_name": "SmartCompany (updated 18 Dec)",
+   "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-18T19:00:00+11:00"
+   "updated_at": "2026-12-19T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -465,6 +481,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-13T04:58:00+11:00",
    "updated_at": "2026-12-13T04:58:00+11:00"
+  },
+  {
+   "id": "2026-12-12-energy-queensland-metering-portal",
+   "disclosed": "2026-12-12",
+   "org": "Energy Queensland / Yurika (household meter portal)",
+   "sector": "Energy & utilities",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "A cyber incident at an external metering service provider (InfoDynamics) led Energy Queensland to suspend a platform residents use to monitor their household electricity meters, run through its subsidiary Yurika. The provider took its website down. What data, if any, was taken has not been disclosed.",
+   "action": "Queensland electricity customers: watch for fake energy bill, refund or meter-reading messages; check accounts by logging in directly.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774",
+   "status": "Investigating",
+   "added_at": "2026-12-12T09:00:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
   },
   {
    "id": "2026-12-12-afg-brokerengine",
@@ -1235,6 +1267,22 @@
    "updated_at": "2026-12-09T15:30:00+11:00"
   },
   {
+   "id": "2026-12-02-murdoch-university-turnitin",
+   "disclosed": "2026-12-02",
+   "org": "Murdoch University (via Turnitin)",
+   "sector": "Education",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Murdoch University confirmed that some university data was compromised in a cyber incident at Turnitin, the plagiarism-checking service used by many Australian universities and schools.",
+   "action": "Murdoch students and staff: watch for phishing that mentions assignments or Turnitin; education clients using Turnitin should check for vendor notices.",
+   "source_name": "Murdoch University announcement",
+   "source_url": "https://www.murdoch.edu.au/mymurdoch/announcements/cybersecurity-incident--turnitin",
+   "status": "Confirmed",
+   "added_at": "2026-12-02T09:00:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-02-kinatico",
    "disclosed": "2026-12-02",
    "org": "Kinatico (Cited platform)",
@@ -1699,6 +1747,22 @@
    "updated_at": "2026-12-11T23:30:00+11:00"
   },
   {
+   "id": "2026-10-22-st-peters-anglican-campbelltown",
+   "disclosed": "2026-10-22",
+   "org": "St Peter's Anglican School (Campbelltown Anglican Schools Council)",
+   "sector": "Education",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "The Campbelltown Anglican Schools Council confirmed it was investigating a cyber incident at St Peter's Anglican School after the ransomware group The Gentlemen listed the school on 14 Oct. What data was taken has not been stated.",
+   "action": "Parents and staff: be wary of messages that mention the school, fees or students; confirm any payment requests by phone.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14340-exclusive-campbelltown-anglican-schools-council-investigating-cyber-incident-following-ransomware-claims",
+   "status": "Confirmed",
+   "added_at": "2026-10-22T09:00:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
+  },
+  {
    "id": "2026-10-01-bathurst-rsl",
    "disclosed": "2026-10-22",
    "org": "Bathurst RSL Club",
@@ -1731,6 +1795,22 @@
    "updated_at": "2026-12-11T23:30:00+11:00"
   },
   {
+   "id": "2026-10-15-hunter-neurology",
+   "disclosed": "2026-10-15",
+   "org": "Hunter Neurology",
+   "sector": "Healthcare",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Hunter Neurology is investigating claims by the n0n hacking group that it stole patient images, letters, lab results and medical-records backups. The practice has not confirmed what was taken.",
+   "action": "Patients: watch for messages referencing your medical care or demanding payment; do not engage with extortion attempts and report them to ReportCyber.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14305-exclusive-hunter-neurology-investigating-patient-data-breach-claims",
+   "status": "Unverified claim",
+   "added_at": "2026-10-15T09:00:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
+  },
+  {
    "id": "2026-10-01-canva",
    "disclosed": "2026-10-15",
    "org": "Canva",
@@ -1761,6 +1841,22 @@
    "status": "Confirmed",
    "added_at": "2026-10-01T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-10-13-all-souls-st-gabriels-school",
+   "disclosed": "2026-10-13",
+   "org": "All Souls St Gabriels School (Charters Towers)",
+   "sector": "Education",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "All Souls St Gabriels School confirmed it was investigating a cyber incident after the ransomware group The Gentlemen listed it on 9 Oct. What data was taken has not been stated.",
+   "action": "Parents and staff: be wary of messages that mention the school, fees or students; confirm any payment requests by phone.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14287-exclusive-all-souls-st-gabriels-school-investigating-cyber-incident-in-wake-of-ransomware-claims",
+   "status": "Confirmed",
+   "added_at": "2026-10-13T09:00:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
   },
   {
    "id": "2026-10-01-icon-oncology",
@@ -1825,6 +1921,22 @@
    "status": "Confirmed",
    "added_at": "2026-10-02T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-10-01-st-james-anglican-school-wa",
+   "disclosed": "2026-10-01",
+   "org": "St James' Anglican School (WA)",
+   "sector": "Education",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "St James' Anglican School in WA is investigating a cyber incident after the ThreeAM ransomware group claimed an attack on 28 Sept. The school has not confirmed the claim and no data had been published.",
+   "action": "Parents and staff: be wary of messages that mention the school, fees or students; confirm any payment requests by phone.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://cyberdaily.au/security/14253-exclusive-wa-s-st-james-anglican-school-investigating-cyber-incident-in-wake-of-ransomware-claims",
+   "status": "Investigating",
+   "added_at": "2026-10-01T09:00:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
   },
   {
    "id": "2026-10-01-nt-health-royal-darwin",
@@ -2785,6 +2897,22 @@
    "status": "Confirmed",
    "added_at": "2026-02-01T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-02-22-viq-solutions-courts",
+   "disclosed": "2026-02-22",
+   "org": "Australian federal and state courts (via VIQ Solutions)",
+   "sector": "Government / courts",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Canadian transcription provider VIQ Solutions reported a breach involving sensitive Australian court files; the transcription work was allegedly subcontracted to e24 Technologies.",
+   "action": "Clients in legal, court or government work: review what data is shared with transcription and other subcontractors.",
+   "source_name": "Cyber News Centre",
+   "source_url": "https://www.cybernewscentre.com/22nd-february-2026-cyber-update-australian-court-data-exposed-in-major-third-party-breach-2/",
+   "status": "Confirmed",
+   "added_at": "2026-02-22T09:00:00+11:00",
+   "updated_at": "2026-12-19T07:30:00+11:00"
   },
   {
    "id": "2026-02-01-youx",
