@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-18T08:30:00+11:00",
- "last_result": "1 new (ANMF WA), 3 updated (Coles impact & AI link, Cisco second CVE, Yotpo brands incl. Bonds)",
+ "last_checked": "2026-12-18T12:00:00+11:00",
+ "last_result": "1 new (Klevo/FlyWallet), 3 updated (DoorDash scale, Yotpo brands incl. Billabong/Quiksilver, Meshki via Yotpo)",
  "incidents": [
   {
    "id": "2026-12-17-surf-life-saving",
@@ -51,6 +51,22 @@
    "updated_at": "2026-12-17T16:27:00+11:00"
   },
   {
+   "id": "2026-12-17-klevo-flywallet",
+   "disclosed": "2026-12-17",
+   "org": "Klevo Group – FlyWallet",
+   "sector": "Fintech / payments",
+   "severity": "Medium",
+   "affected": 1800,
+   "affected_note": "About 1,800 Australian users",
+   "data_exposed": "ASX-listed Klevo Group warned on 17 Dec of a potential data breach at its wholly owned subsidiary FlyWallet, potentially exposing personal details and card tokens of about 1,800 Australian users. Affected card tokens have been replaced; no passwords, card numbers or PINs were disclosed.",
+   "action": "FlyWallet users: check your linked card for unfamiliar transactions and watch for phishing asking you to 're-verify' your card.",
+   "source_name": "SmartCompany",
+   "source_url": "https://www.smartcompany.com.au/information-technology/australia-cyber-crisis-albanese-national-cabinet-latest-updates-woolworths-yotpo-more/",
+   "status": "Confirmed",
+   "added_at": "2026-12-18T12:00:00+11:00",
+   "updated_at": "2026-12-18T12:00:00+11:00"
+  },
+  {
    "id": "2026-12-17-cisco-asa-ftd-cve-2026-131524",
    "disclosed": "2026-12-17",
    "org": "Cisco Secure Firewall ASA / FTD – CVE-2026-131524 (actively exploited) and CVE-2026-131525",
@@ -85,18 +101,18 @@
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
    "disclosed": "2026-12-16",
-   "org": "Yotpo e-commerce platform (David Jones, Bonds, Rip Curl, Kathmandu, LSKD, Quad Lock, P.E Nation, Pushys and others)",
+   "org": "Yotpo e-commerce platform (David Jones, Bonds, Rip Curl, Kathmandu, Billabong, Quiksilver, LSKD, Quad Lock, Meshki and others)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "A growing list of retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider: David Jones, Bonds, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation and Pushys (which says it had stopped using Yotpo before the breach but past data was still exposed), plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
+   "data_exposed": "A growing list of retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider: David Jones, Bonds, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, Pushys (which had stopped using Yotpo before the breach), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
-   "source_name": "ABC News",
-   "source_url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+   "source_name": "The Nightly / ABC News",
+   "source_url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-18T08:30:00+11:00"
+   "updated_at": "2026-12-18T12:00:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -133,18 +149,18 @@
   {
    "id": "2026-12-16-meshki",
    "disclosed": "2026-12-16",
-   "org": "Meshki",
+   "org": "Meshki (via Yotpo)",
    "sector": "Retail (fashion)",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Customers (number not disclosed)",
-   "data_exposed": "Australian fashion label Meshki disclosed a data breach on 16 Dec involving customers' full names, email addresses, phone numbers and one further data type. Number affected not disclosed.",
+   "data_exposed": "Australian fashion label Meshki told customers their details were accessed in the breach at third-party e-commerce provider Yotpo, including full names, email addresses, phone numbers and one further data type. Number affected not disclosed.",
    "action": "Meshki customers: expect fake order, refund or delivery messages; go to the website directly rather than clicking links.",
-   "source_name": "WhoLostMyData (OzBreach register)",
-   "source_url": "https://www.wholostmydata.com/",
+   "source_name": "OzBreach",
+   "source_url": "https://ozbreach.com/",
    "status": "Confirmed",
    "added_at": "2026-12-17T19:45:00+11:00",
-   "updated_at": "2026-12-17T19:45:00+11:00"
+   "updated_at": "2026-12-18T12:00:00+11:00"
   },
   {
    "id": "2026-12-16-meaa",
@@ -1145,14 +1161,14 @@
    "sector": "Food delivery",
    "severity": "Medium",
    "affected": null,
-   "affected_note": "Not disclosed; customers in Australia and NZ included",
-   "data_exposed": "Names, email addresses, phone numbers and delivery addresses, taken between 22 Oct and 25 Nov using automated AI tools. No passwords, payment cards or government IDs.",
-   "action": "Expect convincing phishing texts, emails and calls quoting your real address or order details. Don't click links in 'DoorDash' messages about refunds or account problems; open the app directly. Attackers increasingly use AI to find weaknesses, so keep public-facing systems patched.",
-   "source_name": "Cyber Daily",
-   "source_url": "https://www.cyberdaily.au/security/14534-bad-delivery-doordash-confirms-ai-powered-cyber-attack",
+   "affected_note": "Not disclosed by DoorDash; Have I Been Pwned loaded ~273.9 million unique emails globally",
+   "data_exposed": "Names, email addresses, phone numbers and delivery addresses, taken between 22 Oct and 25 Nov using automated AI tools, affecting users in the US, Canada, Australia and NZ. No passwords, payment cards or government IDs. On 7 Dec Have I Been Pwned loaded a copy of the stolen data containing about 273.9 million unique email addresses; the number of Australians is not known.",
+   "action": "Check your email at haveibeenpwned.com. Expect convincing phishing texts, emails and calls quoting your real address or order details. Don't click links in 'DoorDash' messages about refunds or account problems; open the app directly.",
+   "source_name": "Crypto Briefing (citing Have I Been Pwned)",
+   "source_url": "https://cryptobriefing.com/doordash-data-breach-273-million-users/",
    "status": "Confirmed",
    "added_at": "2026-12-09T08:30:00+11:00",
-   "updated_at": "2026-12-09T08:30:00+11:00"
+   "updated_at": "2026-12-18T12:00:00+11:00"
   },
   {
    "id": "2026-12-04-dan-murphys",
