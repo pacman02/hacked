@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-18T18:12:00+11:00",
- "last_result": "1 new (Simpology/AMP Bank – ID documents), Yotpo brands updated",
+ "last_checked": "2026-12-18T19:00:00+11:00",
+ "last_result": "No new incidents; 2 updated (Simpology lenders affected, Yotpo brands incl. Archies & Bulk Nutrients)",
  "incidents": [
   {
    "id": "2026-12-18-simpology-amp-bank",
@@ -10,13 +10,13 @@
    "severity": "High",
    "affected": 4950,
    "affected_note": "About 4,950 individuals (mostly AMP Bank home-loan applicants)",
-   "data_exposed": "Mortgage technology firm Simpology says an intruder took data from its Loanapp broker lodgement platform on 17 Dec. AMP Bank confirmed about 4,950 individuals were affected, with driver's licence, passport and Medicare card details, names, contact details and mortgage application information accessed. AMP Bank savings and transaction accounts were not affected. Simpology suspended Loanapp application services, disrupting brokers and lenders before Christmas.",
+   "data_exposed": "Mortgage technology firm Simpology says an intruder took data from its Loanapp broker lodgement platform on 17 Dec. AMP Bank, one of more than 70 businesses partnered with Simpology, confirmed about 4,950 individuals were affected, with driver's licence, passport and Medicare card details, names, contact details and mortgage application information accessed. AMP Bank savings and transaction accounts were not affected. Simpology has suspended all access to Loanapp with no restoration timeframe, leaving brokers unable to lodge with lenders including AMP Bank, Athena and Granite Home Loans before Christmas.",
    "action": "AMP Bank home-loan applicants: replace your driver's licence and passport if notified, add a ban or alert on your credit file, and contact IDCARE (1800 595 160). Broker and lender clients: expect Loanapp downtime and verify any 'resubmit documents' requests by phone.",
-   "source_name": "The Adviser / Reuters",
-   "source_url": "https://www.theadviser.com.au/lender/49434-major-broker-lending-platform-suspended-amid-cyber-security-incident",
+   "source_name": "Mortgage Professional Australia / The Adviser",
+   "source_url": "https://www.mpamag.com/au/news/general/major-loan-platform-used-by-brokers-taken-down-in-cyber-incident/601568",
    "status": "Confirmed",
    "added_at": "2026-12-18T18:12:00+11:00",
-   "updated_at": "2026-12-18T18:12:00+11:00"
+   "updated_at": "2026-12-18T19:00:00+11:00"
   },
   {
    "id": "2026-12-17-surf-life-saving",
@@ -117,18 +117,18 @@
   {
    "id": "2026-12-16-yotpo-rip-curl-purebaby-antler",
    "disclosed": "2026-12-16",
-   "org": "Yotpo e-commerce platform (David Jones, Bonds, Rip Curl, Kathmandu, Billabong, Quiksilver, LSKD, Quad Lock, Meshki and others)",
+   "org": "Yotpo e-commerce platform (David Jones, Bonds, Rip Curl, Kathmandu, Billabong, Archies, Bulk Nutrients, LSKD, Quad Lock and dozens more)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "A growing list of retailers are telling customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: David Jones, Bonds, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Go-To Skincare and Pushys (both no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: David Jones, Bonds, Kathmandu, Rip Curl, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, Go-To Skincare and Pushys (some no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, plus overseas brands such as Barnes & Noble. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
-   "source_name": "Assured breach tracker / Bloomberg",
-   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "source_name": "SmartCompany (updated 18 Dec)",
+   "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-18T18:12:00+11:00"
+   "updated_at": "2026-12-18T19:00:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
