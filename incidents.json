@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-19T12:00:00+11:00",
- "last_result": "11 added (Officeworks trade-in partner Moorup, Monash Health via HMS, VetChat, plus councils and Queensland/Tasmanian agencies found in a catch-up sweep); Kmart details corrected",
+ "last_checked": "2026-12-19T19:00:00+11:00",
+ "last_result": "No new incidents; 2 updated (Yotpo adds Pablo & Rusty's and Patagonia; Officeworks/Moorup confirmed by Officeworks)",
  "incidents": [
   {
    "id": "2026-12-18-sunshine-coast-council",
@@ -154,13 +154,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Bondi Sands, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, Go-To Skincare and Pushys (some no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, plus overseas brands such as Barnes & Noble and Ledger. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Bondi Sands, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, Go-To Skincare and Pushys (some no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-19T07:30:00+11:00"
+   "updated_at": "2026-12-19T19:00:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -522,13 +522,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "About 10,000 Officeworks customers",
-   "data_exposed": "Moorup, the company that runs Officeworks' device trade-in program, confirmed a cyber incident. About 10,000 Officeworks trade-in customers may be affected, with names, contact details and driver's licence or passport numbers possibly accessed.",
+   "data_exposed": "Officeworks says it was notified on Monday 14 Dec of a cyber security incident at Moorup Technology, the third-party provider of its online and in-store device trade-in services. About 10,000 Officeworks customers may be affected; the information accessed may include names, contact details and driver licence or passport numbers. Moorup has contacted affected customers directly.",
    "action": "Officeworks trade-in customers: if notified, consider replacing your licence or passport number, add a credit-file ban or alert, and contact IDCARE (1800 595 160).",
-   "source_name": "Who Got Hit? tracker",
-   "source_url": "https://whogothit.com/incidents/moorup-technology-dec-2026/",
+   "source_name": "Officeworks media release",
+   "source_url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/moorup_media_release.pdf",
    "status": "Confirmed",
    "added_at": "2026-12-14T09:00:00+11:00",
-   "updated_at": "2026-12-19T12:00:00+11:00"
+   "updated_at": "2026-12-19T19:00:00+11:00"
   },
   {
    "id": "2026-12-14-monash-health-hms",
