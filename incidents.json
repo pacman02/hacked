@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-20T12:00:00+11:00",
- "last_result": "No new incidents; 2 updated (Officeworks confirms Bazaarvoice exposure; Yotpo adds Independence Australia)",
+ "last_checked": "2026-12-20T19:00:00+11:00",
+ "last_result": "1 added (Department of Home Affairs online services); no other changes",
  "incidents": [
+  {
+   "id": "2026-12-20-home-affairs",
+   "disclosed": "2026-12-20",
+   "org": "Department of Home Affairs (federal)",
+   "sector": "Federal government",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Home Affairs said on Sunday 20 Dec it is responding to a cyber incident affecting a limited number of non-core online services. As a precaution it took some online forms and portals offline while investigations continue, and has put alternative arrangements in place where possible. It has not said which services are affected or whether any data was accessed.",
+   "action": "Expect delays with some Home Affairs online forms and portals. Be wary of calls, emails or texts claiming to be from Home Affairs about visas, citizenship or the incident; go to homeaffairs.gov.au directly.",
+   "source_name": "Reuters (via Yahoo News)",
+   "source_url": "https://www.yahoo.com/news/articles/australia-home-affairs-hit-cyber-013856681.html",
+   "status": "Investigating",
+   "added_at": "2026-12-20T19:00:00+11:00",
+   "updated_at": "2026-12-20T19:00:00+11:00"
+  },
   {
    "id": "2026-12-19-aldi-australia",
    "disclosed": "2026-12-19",
