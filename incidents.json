@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-20T19:00:00+11:00",
- "last_result": "1 added (Department of Home Affairs online services); no other changes",
+ "last_checked": "2026-12-21T07:30:00+11:00",
+ "last_result": "4 added (Nimble lender ID/bank data, San Churro, Golf Australia GA CONNECT, Isentia, found in the full-year cross-check); Bazaarvoice adds Designer Appliances",
  "incidents": [
   {
    "id": "2026-12-20-home-affairs",
@@ -17,6 +17,22 @@
    "status": "Investigating",
    "added_at": "2026-12-20T19:00:00+11:00",
    "updated_at": "2026-12-20T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-19-golf-australia-ga-connect",
+   "disclosed": "2026-12-19",
+   "org": "Golf Australia (GA CONNECT handicapping platform)",
+   "sector": "Sport / not-for-profit",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Golf Australia cut third-party club software links to its GA CONNECT handicapping platform after unauthorised activity. It is not yet clear whether golfer data was accessed. GA CONNECT holds handicap and membership details for Australian golf club members.",
+   "action": "Golfers: be wary of emails about your Golf ID, handicap or club membership asking you to log in; use the Golf Australia app directly.",
+   "source_name": "CyberSecurity Hunter tracker",
+   "source_url": "https://cybersecurityhunter.com/data-breaches/in-2026/",
+   "status": "Investigating",
+   "added_at": "2026-12-19T09:00:00+11:00",
+   "updated_at": "2026-12-21T07:30:00+11:00"
   },
   {
    "id": "2026-12-19-aldi-australia",
@@ -67,6 +83,22 @@
    "updated_at": "2026-12-18T19:00:00+11:00"
   },
   {
+   "id": "2026-12-18-nimble",
+   "disclosed": "2026-12-18",
+   "org": "Nimble (short-term lender)",
+   "sector": "Financial services",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Short-term lender Nimble says an unauthorised external party accessed some systems holding customer information. The data may include contact details, dates of birth, passport, driver licence and Medicare details (some as scans), bank account numbers, salary and loan details, and for some customers health information given in hardship requests. Nimble has notified the OAIC and contacted customers it confirmed were affected, and says there is no evidence so far that the data has been published or misused.",
+   "action": "Nimble customers: if notified, consider replacing your licence or passport, put a ban or alert on your credit file, watch your bank account and contact IDCARE (1800 595 160). Be wary of loan or debt-collection contact you don't expect.",
+   "source_name": "The Nightly / Nimble customer notice",
+   "source_url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+   "status": "Confirmed",
+   "added_at": "2026-12-18T09:00:00+11:00",
+   "updated_at": "2026-12-21T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-18-kmart-yotpo",
    "disclosed": "2026-12-18",
    "org": "Kmart Australia (via Yotpo)",
@@ -97,6 +129,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-17T16:27:00+11:00",
    "updated_at": "2026-12-17T16:27:00+11:00"
+  },
+  {
+   "id": "2026-12-17-san-churro",
+   "disclosed": "2026-12-17",
+   "org": "San Churro (El Social loyalty program)",
+   "sector": "Hospitality / food retail",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Loyalty members (number not disclosed)",
+   "data_exposed": "San Churro told members of its loyalty program that a third-party supplier exposed basic contact and profile details.",
+   "action": "San Churro loyalty members: be wary of emails or texts offering rewards or asking you to log in; go to the app directly.",
+   "source_name": "CyberSecurity Hunter tracker",
+   "source_url": "https://cybersecurityhunter.com/data-breaches/in-2026/",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T09:00:00+11:00",
+   "updated_at": "2026-12-21T07:30:00+11:00"
   },
   {
    "id": "2026-12-17-professionals-australia",
@@ -145,6 +193,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-18T12:00:00+11:00",
    "updated_at": "2026-12-18T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-17-isentia",
+   "disclosed": "2026-12-17",
+   "org": "Isentia (media monitoring platform)",
+   "sector": "Media / SaaS",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Media monitoring firm Isentia took its platform offline after unauthorised access. It is not yet known whether client information was accessed. Isentia's clients include many government departments and large companies.",
+   "action": "Isentia clients: expect disruption to media monitoring and be alert to phishing referencing Isentia.",
+   "source_name": "PlayCISO December 2026 list",
+   "source_url": "https://playciso.com/blog/confirmed-data-breaches-december-2026",
+   "status": "Investigating",
+   "added_at": "2026-12-17T09:00:00+11:00",
+   "updated_at": "2026-12-21T07:30:00+11:00"
   },
   {
    "id": "2026-12-17-cisco-asa-ftd-cve-2026-131524",
@@ -1525,18 +1589,18 @@
   {
    "id": "2026-12-01-bazaarvoice",
    "disclosed": "2026-12-01",
-   "org": "Bazaarvoice review platform (Officeworks, Bondi Sands, Miele, JB Hi-Fi and other retailers)",
+   "org": "Bazaarvoice review platform (Officeworks, Bondi Sands, Miele, Designer Appliances, JB Hi-Fi and other retailers)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers who received review-request emails (number not disclosed)",
-   "data_exposed": "Global product-review platform Bazaarvoice disclosed that unauthorised individuals accessed data on its platform between 15 and 22 Oct 2026. Retailers hand it customer order details so it can email review requests, so shoppers who never wrote a review may be affected. ChannelNews reports JB Hi-Fi and Officeworks customers may be caught up; its Australian clients include many major retailers. Bazaarvoice has not said how many Australians are affected. Bondi Sands has since said some customer information was accessed and copied from Bazaarvoice, and Miele Australia is investigating after emails, order amounts, state and IP addresses of AU/NZ customers were exposed via Bazaarvoice. On 19 Dec Officeworks emailed customers confirming their email addresses, order IDs and customer-nominated nicknames were accessed via Bazaarvoice; it says no passwords, credit card or other payment details were accessed. This is separate from the Moorup trade-in incident.",
+   "data_exposed": "Global product-review platform Bazaarvoice disclosed that unauthorised individuals accessed data on its platform between 15 and 22 Oct 2026. Retailers hand it customer order details so it can email review requests, so shoppers who never wrote a review may be affected. ChannelNews reports JB Hi-Fi and Officeworks customers may be caught up; its Australian clients include many major retailers. Bazaarvoice has not said how many Australians are affected. Bondi Sands has since said some customer information was accessed and copied from Bazaarvoice, and Miele Australia is investigating after emails, order amounts, state and IP addresses of AU/NZ customers were exposed via Bazaarvoice. On 19 Dec Officeworks emailed customers confirming their email addresses, order IDs and customer-nominated nicknames were accessed via Bazaarvoice; it says no passwords, credit card or other payment details were accessed. This is separate from the Moorup trade-in incident. Designer Appliances has also confirmed customer names, emails, locations, IP addresses and purchase details were taken via Bazaarvoice (no card or ID data).",
    "action": "Online shoppers: treat 'review your recent purchase' emails with caution and don't log in via their links. E-commerce clients: check whether you use Bazaarvoice and whether you've received a notice.",
    "source_name": "ABC News",
    "source_url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
    "status": "Confirmed",
    "added_at": "2026-12-01T09:00:00+11:00",
-   "updated_at": "2026-12-20T12:00:00+11:00"
+   "updated_at": "2026-12-21T07:30:00+11:00"
   },
   {
    "id": "2026-12-01-ai-card-theft-campaign",
