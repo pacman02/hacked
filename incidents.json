@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-21T12:00:00+11:00",
- "last_result": "No new incidents; 2 updated (Home Affairs says incident contained; Yotpo adds Hello Molly)",
+ "last_checked": "2026-12-21T19:00:00+11:00",
+ "last_result": "No new incidents; 1 updated (Yotpo adds Macro Mike and ToniMay)",
  "incidents": [
   {
    "id": "2026-12-20-home-affairs",
@@ -250,13 +250,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-21T12:00:00+11:00"
+   "updated_at": "2026-12-21T19:00:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
