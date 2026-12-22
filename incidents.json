@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-22T19:00:00+11:00",
- "last_result": "0 new, 1 updated (Yotpo brands)",
+ "last_checked": "2026-12-23T07:30:00+11:00",
+ "last_result": "6 new (incl. Dicker Data Microsoft CSP breach)",
  "incidents": [
+  {
+   "id": "2026-12-21-wild-secrets-phe",
+   "disclosed": "2026-12-21",
+   "org": "Wild Secrets (PHE International)",
+   "sector": "Retail / online",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "PHE International, parent of adult retailer Wild Secrets, told customers some personal information was stolen in a cyber incident and has reported the breach to the OAIC. Earlier reports indicated partial card data may be involved.",
+   "action": "Wild Secrets customers: watch card statements and expect discreet-looking phishing or extortion-style emails; do not respond to threats and report them to ReportCyber.",
+   "source_name": "Assured breach tracker / CyberSecurity Hunter",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T07:30:00+11:00",
+   "updated_at": "2026-12-23T07:30:00+11:00"
+  },
   {
    "id": "2026-12-21-rolex-australia",
    "disclosed": "2026-12-21",
@@ -17,6 +33,38 @@
    "status": "Confirmed",
    "added_at": "2026-12-22T07:30:00+11:00",
    "updated_at": "2026-12-22T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-21-guess-australia",
+   "disclosed": "2026-12-21",
+   "org": "GUESS Australia (via review/loyalty/SMS provider)",
+   "sector": "Retail / fashion",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "GUESS Australia told customers a third party downloaded customer names, emails, phone numbers and order details from its review, loyalty and SMS provider (the same pattern as the Yotpo breach). Payment details were not involved.",
+   "action": "GUESS customers: be wary of order, delivery or 'reward' texts and emails that quote your name or purchases; don't click links, log in directly instead.",
+   "source_name": "Assured breach tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T07:30:00+11:00",
+   "updated_at": "2026-12-23T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-21-dicker-data",
+   "disclosed": "2026-12-21",
+   "org": "Dicker Data (Microsoft CSP partner environments)",
+   "sector": "IT / technology distribution",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "57 Microsoft tenancies across 48 partners targeted; several accessed",
+   "data_exposed": "Dicker Data (ASX:DDR), a major Australian IT distributor and Microsoft Cloud Solution Provider, says an unauthorised third party used compromised application credentials on 19-20 Dec to access the environments it uses to manage partners' Microsoft services. Using Dicker Data's delegated (GDAP) admin access, the attacker created user accounts, assigned admin privileges and reset passwords in some tenancies. 57 tenancies belonging to 48 partners and their end customers were targeted. Access has been removed, affected tenancies notified, and Dicker Data is removing default GDAP access to partner tenancies. No evidence of data theft so far.",
+   "action": "Businesses buying Microsoft 365 through a Dicker Data reseller: ask your IT provider to check Entra ID sign-in and audit logs from 18 Dec for new admin accounts, role changes and password resets (Dicker Data asks for logs to be exported by 24 Dec), remove partner GDAP relationships you don't need, and confirm MFA on all admin accounts.",
+   "source_name": "Dicker Data / ASX announcement",
+   "source_url": "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T07:30:00+11:00",
+   "updated_at": "2026-12-23T07:30:00+11:00"
   },
   {
    "id": "2026-12-20-home-affairs",
@@ -99,6 +147,22 @@
    "updated_at": "2026-12-18T19:00:00+11:00"
   },
   {
+   "id": "2026-12-18-redcat",
+   "disclosed": "2026-12-18",
+   "org": "Redcat (hospitality technology provider)",
+   "sector": "SaaS / hospitality tech",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Hospitality POS and ordering technology provider Redcat detected unauthorised activity in its IT environment in late November. It says it has found no evidence customer information was misused.",
+   "action": "Venues using Redcat systems: confirm with Redcat whether your environment was affected and rotate any shared credentials or API keys.",
+   "source_name": "Assured breach tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-18T09:00:00+11:00",
+   "updated_at": "2026-12-23T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-18-nimble",
    "disclosed": "2026-12-18",
    "org": "Nimble (short-term lender)",
@@ -129,6 +193,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-19T07:30:00+11:00",
    "updated_at": "2026-12-19T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-18-amana-living",
+   "disclosed": "2026-12-18",
+   "org": "Amana Living",
+   "sector": "Aged care",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "A small number of people (per the company)",
+   "data_exposed": "WA aged care and retirement living provider Amana Living says an external party copied a limited amount of information from one of its systems, affecting personal information of a small number of people. The 2027 Dataleaks extortion group has listed Amana Living on its leak site.",
+   "action": "Amana Living residents, families and staff: watch for contact from Amana and be cautious of calls or emails referencing care arrangements.",
+   "source_name": "Assured breach tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-18T09:00:00+11:00",
+   "updated_at": "2026-12-23T07:30:00+11:00"
   },
   {
    "id": "2026-12-17-surf-life-saving",
@@ -241,6 +321,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-17T16:27:00+11:00",
    "updated_at": "2026-12-18T08:30:00+11:00"
+  },
+  {
+   "id": "2026-12-17-bureau-of-meteorology-claim",
+   "disclosed": "2026-12-17",
+   "org": "Bureau of Meteorology (claimed)",
+   "sector": "Federal government",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "The MemoryHole group has claimed a breach of the Bureau of Meteorology (bom.gov.au), listed on 17 Dec. BoM has not confirmed the claim and no data sample has been verified.",
+   "action": "No action for the public at this stage. Be wary of emails claiming to come from BoM.",
+   "source_name": "Breachsense / CyberSecurity Hunter",
+   "source_url": "https://www.breachsense.com/breaches/bureau-of-meteorology-data-breach/",
+   "status": "Unverified claim",
+   "added_at": "2026-12-17T09:00:00+11:00",
+   "updated_at": "2026-12-23T07:30:00+11:00"
   },
   {
    "id": "2026-12-17-anmf-wa",
