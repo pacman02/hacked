@@ -1,7 +1,39 @@
 {
- "last_checked": "2026-12-23T12:00:00+11:00",
- "last_result": "7 new, 2 updated (incl. Synergy Wholesale, nib, Qld Health)",
+ "last_checked": "2026-12-23T19:00:00+11:00",
+ "last_result": "2 new (Petbarn, ASIC services suspended)",
  "incidents": [
+  {
+   "id": "2026-12-23-petbarn",
+   "disclosed": "2026-12-23",
+   "org": "Petbarn",
+   "sector": "Retail / pet supplies",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Petbarn told customers on 23 Dec that an unauthorised party accessed a customer database between 18 and 19 Dec (detected 19 Dec). Data that may have been accessed: billing details; partial card details (last four digits, card type and expiry date); order details (items, dates, amounts); dates of birth and gender where provided; IP addresses; and for PayPal customers, the PayPal email address or payer ID. Petbarn says full card numbers, security codes and PayPal passwords were not stored in that database. It says it blocked the access path and secured the database.",
+   "action": "Petbarn customers: expect convincing phishing that quotes your pet orders or card's last four digits; never confirm card details by phone, SMS or email; watch card and PayPal statements and enable PayPal two-step verification.",
+   "source_name": "7NEWS / ABC News business live",
+   "source_url": "https://au.headtopics.com/news/petbarn-data-breach-exposes-customer-details-90977044",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T19:00:00+11:00",
+   "updated_at": "2026-12-23T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-23-asic-services-suspended",
+   "disclosed": "2026-12-23",
+   "org": "ASIC (online registers and portals suspended)",
+   "sector": "Federal government / regulator",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Service disruption only",
+   "data_exposed": "The corporate regulator ASIC suspended its online registers, portals and transactional services from 5pm on 23 Dec until 9am on 4 Jan 2027 as a precaution amid the wave of cyber attacks on government. ASIC has not reported a breach. Other government bodies are also taking services offline over the holiday period.",
+   "action": "Businesses: company searches, business-name renewals and ASIC lodgements won't be available until 4 Jan; plan around deadlines and be wary of 'renew your business name' or ASIC payment emails during the outage, which are likely scams.",
+   "source_name": "The Canberra Times / The Guardian",
+   "source_url": "https://www.canberratimes.com.au/story/9413670/several-australian-government-services-go-offline-over-christmas/",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T19:00:00+11:00",
+   "updated_at": "2026-12-23T19:00:00+11:00"
+  },
   {
    "id": "2026-12-22-synergy-wholesale",
    "disclosed": "2026-12-22",
