@@ -1,7 +1,55 @@
 {
- "last_checked": "2026-12-23T19:00:00+11:00",
- "last_result": "2 new (Petbarn, ASIC services suspended)",
+ "last_checked": "2026-12-24T07:30:00+11:00",
+ "last_result": "6 new, 2 updated (incl. WEHI claim, Fujifilm, Snowy's)",
  "incidents": [
+  {
+   "id": "2026-12-24-health-department-disconnections",
+   "disclosed": "2026-12-24",
+   "org": "Department of Health, Disability and Ageing (precautionary system disconnections)",
+   "sector": "Federal government / health",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Service disruption only",
+   "data_exposed": "The federal health department is temporarily disconnecting some systems over the holiday period 'as a precaution against heightened security risks'. The Hearing Services Program online portal is unavailable from 3pm on 24 Dec until 12pm on 4 Jan. No breach has been reported. This follows ASIC's holiday shutdown and comes after CI-ISAC raised the national critical-infrastructure cyber threat level to High.",
+   "action": "Hearing Services Program providers and clients: plan around the portal outage until 4 Jan and treat any emails or calls about the outage asking for logins or payments as scams.",
+   "source_name": "InDaily (AAP)",
+   "source_url": "https://www.indailyqld.com.au/news/just-in/2026/12/22/pms-warnings-over-increasing-cyber-attacks",
+   "status": "Confirmed",
+   "added_at": "2026-12-24T07:30:00+11:00",
+   "updated_at": "2026-12-24T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-23-wehi-blood-donor-claim",
+   "disclosed": "2026-12-23",
+   "org": "WEHI (Walter and Eliza Hall Institute) - volunteer blood donor data",
+   "sector": "Medical research",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "2027 Dataleaks claims 8,360 files (unverified)",
+   "data_exposed": "Melbourne medical research institute WEHI is investigating a reported breach of data about volunteer blood donors used in its research. The 2027 Dataleaks extortion group, which has targeted many Australian health organisations this month, claims to hold 8,360 files. WEHI has not confirmed what was taken.",
+   "action": "WEHI research blood donors: watch for contact from WEHI and be wary of messages referencing your donations or health details; don't engage with extortion messages and report them to ReportCyber.",
+   "source_name": "Ironsights breach tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
+   "status": "Unverified claim",
+   "added_at": "2026-12-24T07:30:00+11:00",
+   "updated_at": "2026-12-24T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-23-smith-family-funraisin",
+   "disclosed": "2026-12-23",
+   "org": "The Smith Family (via Funraisin donation platform)",
+   "sector": "Charity / not-for-profit",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Children's charity The Smith Family is investigating whether supporter information was accessed through the breach of fundraising platform Funraisin, the same platform where malicious code was added to an MS Plus donation page (and MS Ireland's) to collect donors' personal and card details. Not yet confirmed for The Smith Family.",
+   "action": "Recent Smith Family online donors: check card statements and be wary of 'donation receipt' or 'payment failed' messages; donate only via the charity's own site.",
+   "source_name": "Ironsights breach tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
+   "status": "Investigating",
+   "added_at": "2026-12-24T07:30:00+11:00",
+   "updated_at": "2026-12-24T07:30:00+11:00"
+  },
   {
    "id": "2026-12-23-petbarn",
    "disclosed": "2026-12-23",
@@ -483,6 +531,22 @@
    "updated_at": "2026-12-23T07:30:00+11:00"
   },
   {
+   "id": "2026-12-17-beserk",
+   "disclosed": "2026-12-17",
+   "org": "Beserk",
+   "sector": "Retail / online fashion",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Some customers (number not disclosed)",
+   "data_exposed": "Online alternative-fashion retailer Beserk says a data breach affected some customers, who were then sent scam emails from Beserk's own official email addresses. Bank and payment details were reportedly not accessed.",
+   "action": "Beserk customers: don't click links in recent emails claiming to be from Beserk (even from its real address); change your Beserk password and any reused passwords.",
+   "source_name": "Ironsights breach tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T09:00:00+11:00",
+   "updated_at": "2026-12-24T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-17-anmf-wa",
    "disclosed": "2026-12-17",
    "org": "Australian Nursing and Midwifery Federation (WA)",
@@ -506,13 +570,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected.",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-23T12:00:00+11:00"
+   "updated_at": "2026-12-24T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -1137,6 +1201,22 @@
    "status": "Resolved",
    "added_at": "2026-12-13T04:58:00+11:00",
    "updated_at": "2026-12-15T08:30:00+11:00"
+  },
+  {
+   "id": "2026-12-11-fujifilm-photo-printing",
+   "disclosed": "2026-12-11",
+   "org": "Fujifilm (photo printing for Officeworks, BIG W, Harvey Norman)",
+   "sector": "Retail services / printing",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Service disruption; data impact not stated",
+   "data_exposed": "Fujifilm suspended photo printing services that power in-store and online photo printing at Officeworks, BIG W and Harvey Norman from 11 Dec over what it describes as an 'incident' it is investigating, leaving services offline through the Christmas period. Fujifilm has not said whether customer photos or data were accessed.",
+   "action": "Customers with photo orders lodged via Officeworks, BIG W or Harvey Norman: watch for updates from the retailer; be wary of 'your photo order' refund or re-upload messages and only use the retailer's official site or app.",
+   "source_name": "InDaily SA",
+   "source_url": "https://www.indailysa.com.au/news/business/2026/12/21/photos-finished-cyber-chaos-hits-south-aussie-festive-prints",
+   "status": "Investigating",
+   "added_at": "2026-12-11T09:00:00+11:00",
+   "updated_at": "2026-12-24T07:30:00+11:00"
   },
   {
    "id": "2026-12-11-david-jones",
@@ -1850,13 +1930,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers who received review-request emails (number not disclosed)",
-   "data_exposed": "Global product-review platform Bazaarvoice disclosed that unauthorised individuals accessed data on its platform between 15 and 22 Oct 2026. Retailers hand it customer order details so it can email review requests, so shoppers who never wrote a review may be affected. ChannelNews reports JB Hi-Fi and Officeworks customers may be caught up; its Australian clients include many major retailers. Bazaarvoice has not said how many Australians are affected. Bondi Sands has since said some customer information was accessed and copied from Bazaarvoice, and Miele Australia is investigating after emails, order amounts, state and IP addresses of AU/NZ customers were exposed via Bazaarvoice. On 19 Dec Officeworks emailed customers confirming their email addresses, order IDs and customer-nominated nicknames were accessed via Bazaarvoice; it says no passwords, credit card or other payment details were accessed. This is separate from the Moorup trade-in incident. Designer Appliances has also confirmed customer names, emails, locations, IP addresses and purchase details were taken via Bazaarvoice (no card or ID data). On 22 Dec JB Hi-Fi emailed customers that names, email addresses, review nicknames, order IDs, order totals and IP-based location data may have been exposed via Bazaarvoice.",
+   "data_exposed": "Global product-review platform Bazaarvoice disclosed that unauthorised individuals accessed data on its platform between 15 and 22 Oct 2026. Retailers hand it customer order details so it can email review requests, so shoppers who never wrote a review may be affected. ChannelNews reports JB Hi-Fi and Officeworks customers may be caught up; its Australian clients include many major retailers. Bazaarvoice has not said how many Australians are affected. Bondi Sands has since said some customer information was accessed and copied from Bazaarvoice, and Miele Australia is investigating after emails, order amounts, state and IP addresses of AU/NZ customers were exposed via Bazaarvoice. On 19 Dec Officeworks emailed customers confirming their email addresses, order IDs and customer-nominated nicknames were accessed via Bazaarvoice; it says no passwords, credit card or other payment details were accessed. This is separate from the Moorup trade-in incident. Designer Appliances has also confirmed customer names, emails, locations, IP addresses and purchase details were taken via Bazaarvoice (no card or ID data). On 22 Dec JB Hi-Fi emailed customers that names, email addresses, review nicknames, order IDs, order totals and IP-based location data may have been exposed via Bazaarvoice. Sparky Direct has also told customers first names, emails, order numbers, totals, city and state were exposed.",
    "action": "Online shoppers: treat 'review your recent purchase' emails with caution and don't log in via their links. E-commerce clients: check whether you use Bazaarvoice and whether you've received a notice.",
    "source_name": "ABC News",
    "source_url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
    "status": "Confirmed",
    "added_at": "2026-12-01T09:00:00+11:00",
-   "updated_at": "2026-12-23T12:00:00+11:00"
+   "updated_at": "2026-12-24T07:30:00+11:00"
   },
   {
    "id": "2026-12-01-ai-card-theft-campaign",
@@ -2033,6 +2113,22 @@
    "status": "Investigating",
    "added_at": "2026-11-16T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-11-16-snowys-camping",
+   "disclosed": "2026-11-16",
+   "org": "Snowy's Camping Goods (formerly Snowys Outdoors)",
+   "sector": "Retail / outdoor",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Online customers who checked out, signed in or created an account 5 Oct - 16 Nov",
+   "data_exposed": "Adelaide-founded camping retailer Snowy's Camping Goods warned online customers that malicious code ran on its website between 5 Oct and 16 Nov 2026, collecting information as shoppers entered it at checkout, sign-in or account creation. Names, email addresses, phone numbers and passwords may have been exposed. Disclosed after 16 Nov 2026; exact disclosure date not confirmed.",
+   "action": "Snowy's online customers: change your Snowy's password and the same password anywhere else you used it, enable MFA, and check card statements for unfamiliar transactions.",
+   "source_name": "News.com.au (via YourLifeChoices)",
+   "source_url": "https://www.yourlifechoices.com.au/technology/bought-camping-gear-online-retailer-warns-customers-passwords-may-be-exposed/",
+   "status": "Confirmed",
+   "added_at": "2026-11-16T09:00:00+11:00",
+   "updated_at": "2026-12-24T07:30:00+11:00"
   },
   {
    "id": "2026-11-16-gratifii",
