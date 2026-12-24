@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-24T12:00:00+11:00",
- "last_result": "1 new, 9 updated (ASU; State Trustees bank details; Dicker Data TAP bypass)",
+ "last_checked": "2026-12-24T19:00:00+11:00",
+ "last_result": "0 new, 1 updated (Everlight confirmed: Canberra hospital patient data)",
  "incidents": [
   {
    "id": "2026-12-24-health-department-disconnections",
@@ -1417,14 +1417,14 @@
    "sector": "Healthcare (teleradiology)",
    "severity": "High",
    "affected": null,
-   "affected_note": "Not disclosed",
-   "data_exposed": "Extortion group 2027 Dataleaks listed the teleradiology provider, which reports scans for hospitals across Australia, on its leak site. Everlight has not publicly confirmed an incident.",
+   "affected_note": "Canberra Hospital and North Canberra Hospital patients (number not yet known)",
+   "data_exposed": "Extortion group 2027 Dataleaks listed the teleradiology provider, which reports scans for hospitals across Australia, on its leak site in early December. Update 24 Dec: Canberra Health Services says personal and clinical patient information was accessed in the cyber attack on Everlight, which provides services to Canberra Hospital and North Canberra Hospital. CHS was briefed on Everlight's investigation on Christmas Eve and is reviewing the data with Everlight and Digital Canberra; identified patients will be contacted directly over the coming weeks. Other hospitals that use Everlight may also be affected.",
    "action": "Watch for scam emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts. Health-data extortion: if contacted directly by the hackers, don't reply or pay; report to ReportCyber (cyber.gov.au) and the provider.",
-   "source_name": "Cyber Security Hunter ANZ tracker (citing ABC News)",
-   "source_url": "https://cybersecurityhunter.com/breach-tracker/",
-   "status": "Unverified claim",
+   "source_name": "The Canberra Times",
+   "source_url": "https://www.canberratimes.com.au/story/9414013/canberra-patients-to-be-contacted-after-medical-imaging-breach/",
+   "status": "Confirmed",
    "added_at": "2026-12-11T23:30:00+11:00",
-   "updated_at": "2026-12-11T23:30:00+11:00"
+   "updated_at": "2026-12-24T19:00:00+11:00"
   },
   {
    "id": "2026-12-10-endeavour-group",
