@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-24T07:30:00+11:00",
- "last_result": "6 new, 2 updated (incl. WEHI claim, Fujifilm, Snowy's)",
+ "last_checked": "2026-12-24T12:00:00+11:00",
+ "last_result": "1 new, 9 updated (ASU; State Trustees bank details; Dicker Data TAP bypass)",
  "incidents": [
   {
    "id": "2026-12-24-health-department-disconnections",
@@ -26,13 +26,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "2027 Dataleaks claims 8,360 files (unverified)",
-   "data_exposed": "Melbourne medical research institute WEHI is investigating a reported breach of data about volunteer blood donors used in its research. The 2027 Dataleaks extortion group, which has targeted many Australian health organisations this month, claims to hold 8,360 files. WEHI has not confirmed what was taken.",
+   "data_exposed": "Melbourne medical research institute WEHI is investigating a reported breach of data about volunteer blood donors used in its research. The 2027 Dataleaks extortion group, which has targeted many Australian health organisations this month, claims to hold 8,360 files. WEHI has not confirmed what was taken. SBS News reports the data may include volunteer donors' medical conditions and medications; 2027 Dataleaks listed WEHI on 21 Dec.",
    "action": "WEHI research blood donors: watch for contact from WEHI and be wary of messages referencing your donations or health details; don't engage with extortion messages and report them to ReportCyber.",
    "source_name": "Ironsights breach tracker",
    "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
    "status": "Unverified claim",
    "added_at": "2026-12-24T07:30:00+11:00",
-   "updated_at": "2026-12-24T07:30:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-23-smith-family-funraisin",
@@ -42,13 +42,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Children's charity The Smith Family is investigating whether supporter information was accessed through the breach of fundraising platform Funraisin, the same platform where malicious code was added to an MS Plus donation page (and MS Ireland's) to collect donors' personal and card details. Not yet confirmed for The Smith Family.",
+   "data_exposed": "Children's charity The Smith Family is investigating whether supporter information was accessed through the breach of fundraising platform Funraisin, the same platform where malicious code was added to an MS Plus donation page (and MS Ireland's) to collect donors' personal and card details. Not yet confirmed for The Smith Family. Update: The Smith Family says Funraisin reported on 8 Dec that information entered into some donation pages may have been accessed, with suspicious activity on 20-29 Nov and 3-5 Dec; it has contacted affected supporters.",
    "action": "Recent Smith Family online donors: check card statements and be wary of 'donation receipt' or 'payment failed' messages; donate only via the charity's own site.",
    "source_name": "Ironsights breach tracker",
    "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
    "status": "Investigating",
    "added_at": "2026-12-24T07:30:00+11:00",
-   "updated_at": "2026-12-24T07:30:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-23-petbarn",
@@ -67,6 +67,22 @@
    "updated_at": "2026-12-23T19:00:00+11:00"
   },
   {
+   "id": "2026-12-23-australian-services-union",
+   "disclosed": "2026-12-23",
+   "org": "Australian Services Union (ASU)",
+   "sector": "Union / not-for-profit",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "The ASU says it is investigating a recent cyber incident with cyber security specialists and has taken its website and membership portal offline as a precaution (offline since 17 Dec). It has not said whether member data was accessed. Several other unions (ANMF, CPSU, MEAA, Professionals Australia) have reported incidents this month.",
+   "action": "ASU members: be wary of emails or texts about membership, fees or the portal while it is offline; contact the union via its published phone number.",
+   "source_name": "ASU notice (via Groundwire breach register)",
+   "source_url": "https://dailybriefing.groundwiresecurity.com/register",
+   "status": "Investigating",
+   "added_at": "2026-12-24T12:00:00+11:00",
+   "updated_at": "2026-12-24T12:00:00+11:00"
+  },
+  {
    "id": "2026-12-23-asic-services-suspended",
    "disclosed": "2026-12-23",
    "org": "ASIC (online registers and portals suspended)",
@@ -74,13 +90,13 @@
    "severity": "Low",
    "affected": null,
    "affected_note": "Service disruption only",
-   "data_exposed": "The corporate regulator ASIC suspended its online registers, portals and transactional services from 5pm on 23 Dec until 9am on 4 Jan 2027 as a precaution amid the wave of cyber attacks on government. ASIC has not reported a breach. Other government bodies are also taking services offline over the holiday period.",
+   "data_exposed": "The corporate regulator ASIC suspended its online registers, portals and transactional services from 5pm on 23 Dec until 9am on 4 Jan 2027 as a precaution amid the wave of cyber attacks on government. ASIC has not reported a breach. Other government bodies are also taking services offline over the holiday period. ASIC says there will be no late fees or regulatory action for deadlines missed during the shutdown.",
    "action": "Businesses: company searches, business-name renewals and ASIC lodgements won't be available until 4 Jan; plan around deadlines and be wary of 'renew your business name' or ASIC payment emails during the outage, which are likely scams.",
    "source_name": "The Canberra Times / The Guardian",
    "source_url": "https://www.canberratimes.com.au/story/9413670/several-australian-government-services-go-offline-over-christmas/",
    "status": "Confirmed",
    "added_at": "2026-12-23T19:00:00+11:00",
-   "updated_at": "2026-12-23T19:00:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-22-synergy-wholesale",
@@ -106,13 +122,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Victoria's public trustee told clients their personal data had been accessed, according to The Guardian. The number of clients and how the access occurred have not been stated. State Trustees manages finances and estates for many vulnerable Victorians.",
+   "data_exposed": "Victoria's public trustee told clients their personal data had been accessed, according to The Guardian. The number of clients and how the access occurred have not been stated. State Trustees manages finances and estates for many vulnerable Victorians. Update: State Trustees says usernames, passwords, wills, powers of attorney and superannuation details were not accessed, but limited bank details were affected in a very small number of cases; those clients were called personally and offered free credit monitoring.",
    "action": "State Trustees clients and families: be wary of anyone contacting you about estates, wills or money transfers; confirm through State Trustees' published number (1300 138 672).",
    "source_name": "The Guardian (via Assured tracker)",
    "source_url": "https://assured.au/insights/australian-breach-tracker/",
-   "status": "Investigating",
+   "status": "Confirmed",
    "added_at": "2026-12-23T12:00:00+11:00",
-   "updated_at": "2026-12-23T12:00:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-22-queensland-health-maple",
@@ -154,13 +170,13 @@
    "severity": "Low",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Suspicious activity was detected on one MAST server and public-facing services (boat registration and licensing) were shut down as a precaution. The minister said there was no evidence so far that information was accessed.",
+   "data_exposed": "Suspicious activity was detected on one MAST server and public-facing services (boat registration and licensing) were shut down as a precaution. The minister said there was no evidence so far that information was accessed. Update: services were restored the same day (22 Dec).",
    "action": "Tasmanian boat owners and licence holders: expect delays to online services; be wary of renewal or payment messages until MAST confirms services are restored.",
    "source_name": "Pulse Tasmania (via Assured tracker)",
    "source_url": "https://assured.au/insights/australian-breach-tracker/",
-   "status": "Investigating",
+   "status": "Confirmed",
    "added_at": "2026-12-23T12:00:00+11:00",
-   "updated_at": "2026-12-23T12:00:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-22-act-courts-epiq",
@@ -170,13 +186,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not yet known",
-   "data_exposed": "A third party accessed file servers at Epiq Australia, the court's recording and transcription provider. Some court files were on those servers but the affected matters are not yet known. The court says its own systems were not affected; it is investigating with forensic specialists and will notify anyone at risk (enquiries: databreach@courts.act.gov.au). Epiq also holds transcription contracts with other Australian courts.",
+   "data_exposed": "A third party accessed file servers at Epiq Australia, the court's recording and transcription provider. Some court files were on those servers but the affected matters are not yet known. The court says its own systems were not affected; it is investigating with forensic specialists and will notify anyone at risk (enquiries: databreach@courts.act.gov.au). Epiq also holds transcription contracts with other Australian courts. Update: Epiq told the courts on 14 Dec; the affected transcripts are mostly from matters in 2001-2008, 2011 and 2013, with an extremely limited number from 2018-2024 and none from 2025 on. Epiq says the incident is contained.",
    "action": "Parties to ACT court or tribunal matters: watch for contact from the court; report suspicious approaches referencing your case.",
    "source_name": "ACT Courts information alert (via Assured tracker)",
    "source_url": "https://assured.au/insights/australian-breach-tracker/",
    "status": "Investigating",
    "added_at": "2026-12-23T12:00:00+11:00",
-   "updated_at": "2026-12-23T12:00:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-21-wild-secrets-phe",
@@ -250,13 +266,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "57 Microsoft tenancies across 48 partners targeted; several accessed",
-   "data_exposed": "Dicker Data (ASX:DDR), a major Australian IT distributor and Microsoft Cloud Solution Provider, says an unauthorised third party used compromised application credentials on 19-20 Dec to access the environments it uses to manage partners' Microsoft services. Using Dicker Data's delegated (GDAP) admin access, the attacker created user accounts, assigned admin privileges and reset passwords in some tenancies. 57 tenancies belonging to 48 partners and their end customers were targeted. Access has been removed, affected tenancies notified, and Dicker Data is removing default GDAP access to partner tenancies. No evidence of data theft so far.",
+   "data_exposed": "Dicker Data (ASX:DDR), a major Australian IT distributor and Microsoft Cloud Solution Provider, says an unauthorised third party used compromised application credentials on 19-20 Dec to access the environments it uses to manage partners' Microsoft services. Using Dicker Data's delegated (GDAP) admin access, the attacker created user accounts, assigned admin privileges and reset passwords in some tenancies. 57 tenancies belonging to 48 partners and their end customers were targeted. Access has been removed, affected tenancies notified, and Dicker Data is removing default GDAP access to partner tenancies. No evidence of data theft so far. Update: Dicker Data says the attacker bypassed MFA by issuing Temporary Access Passes (TAPs) in the targeted tenancies, and that its internal systems, billing and website were not accessed.",
    "action": "Businesses buying Microsoft 365 through a Dicker Data reseller: ask your IT provider to check Entra ID sign-in and audit logs from 18 Dec for new admin accounts, role changes and password resets (Dicker Data asks for logs to be exported by 24 Dec), remove partner GDAP relationships you don't need, and confirm MFA on all admin accounts.",
    "source_name": "Dicker Data / ASX announcement",
    "source_url": "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
    "status": "Confirmed",
    "added_at": "2026-12-23T07:30:00+11:00",
-   "updated_at": "2026-12-23T07:30:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-20-home-affairs",
@@ -489,14 +505,14 @@
    "sector": "Media / SaaS",
    "severity": "Low",
    "affected": null,
-   "affected_note": "Not disclosed",
-   "data_exposed": "Media monitoring firm Isentia took its platform offline after unauthorised access. It is not yet known whether client information was accessed. Isentia's clients include many government departments and large companies.",
+   "affected_note": "About 2,500 clients (usernames and emails)",
+   "data_exposed": "Media monitoring firm Isentia took its platform offline after unauthorised access. It is not yet known whether client information was accessed. Isentia's clients include many government departments and large companies. Update: parent Pulsar Group says some usernames and email addresses of about 2,500 clients, including government, may have been accessed; MediaPortal has been offline since 17 Dec.",
    "action": "Isentia clients: expect disruption to media monitoring and be alert to phishing referencing Isentia.",
    "source_name": "PlayCISO December 2026 list",
    "source_url": "https://playciso.com/blog/confirmed-data-breaches-december-2026",
-   "status": "Investigating",
+   "status": "Confirmed",
    "added_at": "2026-12-17T09:00:00+11:00",
-   "updated_at": "2026-12-21T07:30:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-17-cisco-asa-ftd-cve-2026-131524",
@@ -570,13 +586,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-24T07:30:00+11:00"
+   "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
