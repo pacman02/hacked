@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-25T12:00:00+11:00",
- "last_result": "1 new, 2 updated (Union Innovation Hub; Melbourne Dental insider theft; Yotpo brands)",
+ "last_checked": "2026-12-25T19:00:00+11:00",
+ "last_result": "2 new, 1 corrected (Entertainment Rewards replaces mis-named Event Cinemas entry; Papinelle)",
  "incidents": [
   {
    "id": "2026-12-24-supre",
@@ -33,6 +33,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-25T07:30:00+11:00",
    "updated_at": "2026-12-25T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-24-papinelle-triple-whale",
+   "disclosed": "2026-12-24",
+   "org": "Papinelle (via analytics provider Triple Whale)",
+   "sector": "Retail / fashion",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Australian online store customers (number not disclosed)",
+   "data_exposed": "Sleepwear brand Papinelle says an unauthorised party exploited a vulnerability at e-commerce analytics provider Triple Whale and used its Shopify integration to access Australian online store customer records, possibly including names, emails, home and mailing addresses, phone numbers, customer segment and total spend. No banking, password or payment card details. Triple Whale was also behind the earlier Scanlan Theodore breach.",
+   "action": "Papinelle customers: expect phishing that quotes your order history; don't click links in unexpected 'order' or 'refund' messages.",
+   "source_name": "Papinelle FAQ / Triple Whale notice (via WolfIQ tracker)",
+   "source_url": "https://www.wolfiq.com.au/australian-data-breaches",
+   "status": "Confirmed",
+   "added_at": "2026-12-25T19:00:00+11:00",
+   "updated_at": "2026-12-25T19:00:00+11:00"
   },
   {
    "id": "2026-12-24-melbourne-dental-clinic",
@@ -83,20 +99,20 @@
    "updated_at": "2026-12-24T07:30:00+11:00"
   },
   {
-   "id": "2026-12-24-event-cinemas-rewards",
+   "id": "2026-12-24-entertainment-rewards",
    "disclosed": "2026-12-24",
-   "org": "Event Cinemas (Cinebuzz / Rewards)",
-   "sector": "Entertainment / loyalty",
+   "org": "Entertainment Rewards (Entertainment Book)",
+   "sector": "Loyalty / discounts platform",
    "severity": "Medium",
    "affected": null,
-   "affected_note": "Not disclosed",
-   "data_exposed": "Event Cinemas has confirmed that rewards members' names, contact details, purchase histories and partial payment card information were compromised.",
-   "action": "Event Cinemas rewards members: watch card statements, change your account password, and be wary of 'free tickets' or 'rewards expiring' messages.",
-   "source_name": "7NEWS (via Headtopics)",
-   "source_url": "https://au.headtopics.com/news/supre-confirms-data-breach-exposing-32-000-customers-91011411",
+   "affected_note": "Members (number not disclosed)",
+   "data_exposed": "Entertainment Rewards (formerly Entertainment Book) says unauthorised activity affected its platform systems. Member names, emails, phone numbers, postal addresses, dates of birth (where supplied), membership details and order and redemption history may have been accessed. Card payment details and passwords were not affected.",
+   "action": "Entertainment members: be wary of 'membership renewal' or 'voucher' emails and texts; log in only via the official app or site.",
+   "source_name": "Entertainment Rewards cyber incident notice (via WolfIQ tracker)",
+   "source_url": "https://www.wolfiq.com.au/australian-data-breaches",
    "status": "Confirmed",
-   "added_at": "2026-12-25T07:30:00+11:00",
-   "updated_at": "2026-12-25T07:30:00+11:00"
+   "added_at": "2026-12-25T19:00:00+11:00",
+   "updated_at": "2026-12-25T19:00:00+11:00"
   },
   {
    "id": "2026-12-23-wehi-blood-donor-claim",
