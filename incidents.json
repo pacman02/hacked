@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-25T07:30:00+11:00",
- "last_result": "5 new, 1 updated (Supré card skimming, Praemium, MatchWorks)",
+ "last_checked": "2026-12-25T12:00:00+11:00",
+ "last_result": "1 new, 2 updated (Union Innovation Hub; Melbourne Dental insider theft; Yotpo brands)",
  "incidents": [
   {
    "id": "2026-12-24-supre",
@@ -42,13 +42,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Current and former patients (number under review)",
-   "data_exposed": "The Melbourne Dental Clinic says patient personal information was accessed in a cyber incident; the exact data types and number of affected current and former patients are still under review. University of Melbourne data was not compromised.",
+   "data_exposed": "The University of Melbourne's teaching dental clinic, Melbourne Dental Clinic, says patient data was copied and removed from its systems without authorisation by two former employees; the clinic says it was not a cyber attack. What information was taken and how many current and former patients are affected are still under review. University of Melbourne data was not compromised.",
    "action": "Melbourne Dental Clinic patients: watch for a notification and be wary of contact referencing your dental treatment or appointments.",
-   "source_name": "WolfIQ breach tracker",
-   "source_url": "https://www.wolfiq.com.au/australian-data-breaches",
-   "status": "Investigating",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284",
+   "status": "Confirmed",
    "added_at": "2026-12-25T07:30:00+11:00",
-   "updated_at": "2026-12-25T07:30:00+11:00"
+   "updated_at": "2026-12-25T12:00:00+11:00"
   },
   {
    "id": "2026-12-24-matchworks",
@@ -499,6 +499,22 @@
    "updated_at": "2026-12-23T07:30:00+11:00"
   },
   {
+   "id": "2026-12-17-union-innovation-hub",
+   "disclosed": "2026-12-17",
+   "org": "Union Innovation Hub (ACTU-owned union technology provider)",
+   "sector": "Union / not-for-profit technology",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Some union members (number not disclosed)",
+   "data_exposed": "The Union Innovation Hub, the ACTU-owned digital agency that provides membership software and marketing systems to around 30 Australian unions, has confirmed an incident exposing contact details of some union members. This appears to be the shared third party behind this month's wave of union breaches (ANMF, CPSU, MEAA, Professionals Australia, ASU). The cause has not been disclosed.",
+   "action": "Union members: expect phishing that references your union, membership fees or renewals; never pay or log in via links in unexpected messages; contact your union directly.",
+   "source_name": "The Canberra Times (via WolfIQ tracker)",
+   "source_url": "https://www.wolfiq.com.au/australian-data-breaches",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T09:00:00+11:00",
+   "updated_at": "2026-12-25T12:00:00+11:00"
+  },
+  {
    "id": "2026-12-17-surf-life-saving",
    "disclosed": "2026-12-17",
    "org": "Surf Life Saving",
@@ -666,13 +682,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-24T12:00:00+11:00"
+   "updated_at": "2026-12-25T12:00:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
