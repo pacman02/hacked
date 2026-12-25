@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-25T19:00:00+11:00",
- "last_result": "2 new, 1 corrected (Entertainment Rewards replaces mis-named Event Cinemas entry; Papinelle)",
+ "last_checked": "2026-12-26T07:30:00+11:00",
+ "last_result": "3 new, 2 updated (IPC Health; Electrolux skimming report; Supré card + CVV via SkyGlue)",
  "incidents": [
+  {
+   "id": "2026-12-25-electrolux-australia-skimming",
+   "disclosed": "2026-12-25",
+   "org": "Electrolux Australia (online stores - reported skimming code)",
+   "sector": "Retail / appliances",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Media and security researchers reported card-skimming code on Electrolux's Australian online stores around 25 Dec, a day after the Supré skimming attack was revealed. Electrolux has not yet confirmed the incident or said what data or period is affected.",
+   "action": "Anyone who bought from Electrolux's Australian online stores recently: check card statements and consider asking your bank for a replacement card.",
+   "source_name": "CyberSecurity Hunter (media report)",
+   "source_url": "https://cybersecurityhunter.com/supre-data-breach-december-2026/",
+   "status": "Investigating",
+   "added_at": "2026-12-26T07:30:00+11:00",
+   "updated_at": "2026-12-26T07:30:00+11:00"
+  },
   {
    "id": "2026-12-24-supre",
    "disclosed": "2026-12-24",
@@ -10,13 +26,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "32,462 online customers",
-   "data_exposed": "Supré says criminals used an external website analytics service embedded on supre.com.au to capture checkout data, including credit card details and personal information, from customers who bought online between 10 Nov and 24 Dec 2026. Discovered on Christmas Eve; 32,462 customers were contacted directly the same day. Supré has disabled the service and notified the OAIC and ACSC.",
+   "data_exposed": "Supré says criminals used an external website analytics service embedded on supre.com.au to capture checkout data, including credit card details and personal information, from customers who bought online between 10 Nov and 24 Dec 2026. Discovered on Christmas Eve; 32,462 customers were contacted directly the same day. Supré has disabled the service and notified the OAIC and ACSC. Update: the skimming code was injected through SkyGlue, a third-party website monitoring tool; researchers (Sansec) detected it on 23 Dec. Reported data includes full card numbers, expiry dates and security codes plus names, emails, phone numbers and postal addresses. Shoppers who paid with Apple Pay, Google Pay or PayPal reportedly showed no sign of theft.",
    "action": "Supré online shoppers (10 Nov - 24 Dec): call your bank to cancel and replace the card used, check statements for unfamiliar transactions, and update the new card on direct debits and subscriptions. Change passwords on accounts linked to that card.",
    "source_name": "7NEWS (via Headtopics)",
    "source_url": "https://au.headtopics.com/news/supre-confirms-data-breach-exposing-32-000-customers-91011411",
    "status": "Confirmed",
    "added_at": "2026-12-25T07:30:00+11:00",
-   "updated_at": "2026-12-25T07:30:00+11:00"
+   "updated_at": "2026-12-26T07:30:00+11:00"
   },
   {
    "id": "2026-12-24-praemium-powerwrap",
@@ -81,6 +97,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-25T07:30:00+11:00",
    "updated_at": "2026-12-25T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-24-ipc-health",
+   "disclosed": "2026-12-24",
+   "org": "IPC Health",
+   "sector": "Community health (Victoria)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Being identified",
+   "data_exposed": "Melbourne community health provider IPC Health says there was unauthorised access to internal information on 10 Dec and some internal files were downloaded. The data types and individuals affected are still being identified. Electronic health records and client information systems were not compromised.",
+   "action": "IPC Health clients and staff: watch for a notification; be wary of calls or emails referencing your care.",
+   "source_name": "IPC Health notice (via WolfIQ tracker)",
+   "source_url": "https://www.wolfiq.com.au/australian-data-breaches",
+   "status": "Confirmed",
+   "added_at": "2026-12-26T07:30:00+11:00",
+   "updated_at": "2026-12-26T07:30:00+11:00"
   },
   {
    "id": "2026-12-24-health-department-disconnections",
@@ -698,13 +730,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-25T12:00:00+11:00"
+   "updated_at": "2026-12-26T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -2769,6 +2801,22 @@
    "status": "Confirmed",
    "added_at": "2026-09-11T09:00:00+11:00",
    "updated_at": "2026-12-11T11:48:00+11:00"
+  },
+  {
+   "id": "2026-09-10-way-forward",
+   "disclosed": "2026-09-10",
+   "org": "Way Forward (debt help charity)",
+   "sector": "Charity / not-for-profit",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Not-for-profit Way Forward, which helps Australians in financial hardship with debt repayment plans, disclosed a third-party cyber incident affecting its customer management system and temporarily suspended payments.",
+   "action": "Way Forward clients: confirm any change to payment arrangements directly with Way Forward before paying.",
+   "source_name": "Cyber Daily",
+   "source_url": "https://www.cyberdaily.au/security/14173-exclusive-not-for-profit-way-forward-suspends-payments-following-external-cyber-incident",
+   "status": "Confirmed",
+   "added_at": "2026-09-10T09:00:00+11:00",
+   "updated_at": "2026-12-26T07:30:00+11:00"
   },
   {
    "id": "2026-09-01-mathspace",
