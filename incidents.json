@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-26T07:30:00+11:00",
- "last_result": "3 new, 2 updated (IPC Health; Electrolux skimming report; Supré card + CVV via SkyGlue)",
+ "last_checked": "2026-12-26T12:00:00+11:00",
+ "last_result": "1 new (JB Hi-Fi Commercial and Education Portal, 10 Dec - previously missed)",
  "incidents": [
   {
    "id": "2026-12-25-electrolux-australia-skimming",
@@ -1521,6 +1521,22 @@
    "affected": null,
    "added_at": "2026-12-10T14:35:00+11:00",
    "updated_at": "2026-12-10T14:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-jb-hifi-commercial-education-portal",
+   "disclosed": "2026-12-10",
+   "org": "JB Hi-Fi (Commercial and Education Portal)",
+   "sector": "Retail / B2B and education sales",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Business and education customers (number not disclosed)",
+   "data_exposed": "JB Hi-Fi disclosed a cyber incident affecting its Commercial and Education Portal, used by business, school and government buyers, linked to the third-party hosting provider behind that portal. It has not said what data, if any, was accessed. This is separate from JB Hi-Fi's Bazaarvoice notice to retail customers.",
+   "action": "Businesses and schools with JB Hi-Fi Commercial or Education accounts: change the portal password (and anywhere it was reused) and treat unexpected invoices or bank-detail change requests claiming to be from JB Hi-Fi with suspicion.",
+   "source_name": "SmartCompany (via BreachHelp timeline)",
+   "source_url": "https://breachhelp.au/what-happened/",
+   "status": "Investigating",
+   "added_at": "2026-12-10T09:00:00+11:00",
+   "updated_at": "2026-12-26T12:00:00+11:00"
   },
   {
    "id": "2026-12-10-james-cook-university",
