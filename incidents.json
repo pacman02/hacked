@@ -1,22 +1,22 @@
 {
- "last_checked": "2026-12-26T19:00:00+11:00",
- "last_result": "No new incidents",
+ "last_checked": "2026-12-27T07:30:00+11:00",
+ "last_result": "10 new, 6 updated",
  "incidents": [
   {
    "id": "2026-12-25-electrolux-australia-skimming",
    "disclosed": "2026-12-25",
-   "org": "Electrolux Australia (online stores - reported skimming code)",
+   "org": "Electrolux Group online stores (Electrolux, Westinghouse, AEG, Beefeater BBQ, Unilux)",
    "sector": "Retail / appliances",
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Media and security researchers reported card-skimming code on Electrolux's Australian online stores around 25 Dec, a day after the Supré skimming attack was revealed. Electrolux has not yet confirmed the incident or said what data or period is affected.",
-   "action": "Anyone who bought from Electrolux's Australian online stores recently: check card statements and consider asking your bank for a replacement card.",
-   "source_name": "CyberSecurity Hunter (media report)",
-   "source_url": "https://cybersecurityhunter.com/supre-data-breach-december-2026/",
-   "status": "Investigating",
+   "data_exposed": "Electrolux Group says malicious card-skimming code ran on five of its Australian online stores (Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux) from 1 September to 25 December 2026. The code showed shoppers a fake payment window to capture card details, then the real checkout. Electrolux disabled payment gateways on all five sites on 25 Dec while it investigated; security firm Dvuln had confirmed the live skimmer. The number of affected customers has not been disclosed.",
+   "action": "Anyone who paid by card on these five stores between 1 Sep and 25 Dec 2026: check statements and ask your bank for a replacement card.",
+   "source_name": "ABC News",
+   "source_url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
+   "status": "Confirmed",
    "added_at": "2026-12-26T07:30:00+11:00",
-   "updated_at": "2026-12-26T07:30:00+11:00"
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-24-supre",
@@ -179,6 +179,38 @@
    "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
+   "id": "2026-12-23-qld-health-learning-online",
+   "disclosed": "2026-12-23",
+   "org": "Queensland Health (Learning On-Line staff training platform)",
+   "sector": "Government / health",
+   "severity": "Medium",
+   "affected": 29267,
+   "affected_note": "29,267 Hospital and Health Service staff records",
+   "data_exposed": "A breach of Queensland Health's Learning On-Line staff training platform affected 29,267 Hospital and Health Service staff records. Data types not specified. Separate to the MAPLE licensing breach.",
+   "action": "Qld Health staff: Be wary of emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Ironsights tracker (Queensland Government cyber response page)",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-23-priceline-pulse-rewards",
+   "disclosed": "2026-12-23",
+   "org": "Priceline Pharmacy (Priceline Pulse rewards)",
+   "sector": "Retail / pharmacy",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Small number of members (Wesfarmers Health)",
+   "data_exposed": "Wesfarmers Health says there was unauthorised access to the Priceline Pulse rewards program on 17 Dec 2026, now contained. A small number of members' records may have been accessed; data types not specified.",
+   "action": "Priceline Pulse members: Be wary of emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Ironsights tracker (Wesfarmers Health statement)",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-23-petbarn",
    "disclosed": "2026-12-23",
    "org": "Petbarn",
@@ -193,6 +225,38 @@
    "status": "Confirmed",
    "added_at": "2026-12-23T19:00:00+11:00",
    "updated_at": "2026-12-23T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-23-nous-group",
+   "disclosed": "2026-12-23",
+   "org": "Nous Group (via Dicker Data)",
+   "sector": "Professional services / consulting",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Consultancy Nous Group is investigating unauthorised access to its IT environment involving Dicker Data, a provider in its technology supply chain (see Dicker Data entry). Data exposed not stated.",
+   "action": "Nous clients: be alert to unusual emails or invoices appearing to come from Nous.",
+   "source_name": "Ironsights tracker (Nous Group statement)",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Investigating",
+   "added_at": "2026-12-23T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-23-merit-technology-claim",
+   "disclosed": "2026-12-23",
+   "org": "Merit Technology (council software) – Rhysida claim",
+   "sector": "Software / local government",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Rhysida listed Australian software house Merit Technology (Merit Software) on 23 Dec, claiming 165 GB from systems it hosts, including property and request records for at least three Australian local councils. Not confirmed by Merit.",
+   "action": "Ratepayers of councils using Merit software: Be wary of emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Wasteland intel / Ransomware.live",
+   "source_url": "https://wasteland.me/intel/merit-technology-rhysida-ransomware",
+   "status": "Unverified claim",
+   "added_at": "2026-12-23T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-23-australian-services-union",
@@ -225,6 +289,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-23T19:00:00+11:00",
    "updated_at": "2026-12-25T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-22-university-of-queensland",
+   "disclosed": "2026-12-22",
+   "org": "University of Queensland",
+   "sector": "Education",
+   "severity": "Medium",
+   "affected": 14861,
+   "affected_note": "14,861 records",
+   "data_exposed": "UQ says attackers posing as IT staff on a Microsoft Teams call got into one staff account and extracted 14,861 records; data types not specified. The extortion group 2027 Dataleaks listed UQ on its leak site on 21–22 Dec.",
+   "action": "UQ staff and students: treat unexpected Teams calls or messages from 'IT support' with suspicion and verify through the official service desk. Be wary of emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Ironsights tracker (UQ statement)",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-22T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-22-synergy-wholesale",
@@ -323,6 +403,22 @@
    "updated_at": "2026-12-24T12:00:00+11:00"
   },
   {
+   "id": "2026-12-21-windcave-claim",
+   "disclosed": "2026-12-21",
+   "org": "Windcave (payments) – leak-site claim",
+   "sector": "Payments / fintech",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "2027 Dataleaks listed payment technology provider Windcave (EFTPOS, online and unattended payments, used by Australian merchants) on 21 Dec. Data claimed not detailed. Not confirmed by Windcave.",
+   "action": "Merchants using Windcave: watch for phishing about your merchant account and verify any change requests by phone.",
+   "source_name": "ThreatIntel NZ",
+   "source_url": "https://www.threatintel.co.nz/windcave-payment-giant-claimed-as-ransomware-victim/",
+   "status": "Unverified claim",
+   "added_at": "2026-12-21T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-21-wild-secrets-phe",
    "disclosed": "2026-12-21",
    "org": "Wild Secrets (PHE International)",
@@ -353,6 +449,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-22T07:30:00+11:00",
    "updated_at": "2026-12-22T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-21-integratedliving",
+   "disclosed": "2026-12-21",
+   "org": "integratedliving Australia",
+   "sector": "Aged care / home care",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Home and aged care provider integratedliving says unauthorised access to a single internal account involved some staff and client information.",
+   "action": "integratedliving clients and families: Be wary of emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Ironsights tracker (integratedliving statement)",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-21T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-21-guess-australia",
@@ -423,16 +535,16 @@
    "disclosed": "2026-12-19",
    "org": "Golf Australia (GA CONNECT handicapping platform)",
    "sector": "Sport / not-for-profit",
-   "severity": "Low",
-   "affected": null,
-   "affected_note": "Not disclosed",
-   "data_exposed": "Golf Australia cut third-party club software links to its GA CONNECT handicapping platform after unauthorised activity. It is not yet clear whether golfer data was accessed. GA CONNECT holds handicap and membership details for Australian golf club members.",
+   "severity": "Medium",
+   "affected": 4405,
+   "affected_note": "4,405 golfers across 38 clubs and facilities",
+   "data_exposed": "Golf Australia confirmed that cyber criminals used the connection of club software provider MiClub into its GA CONNECT handicapping system to access personal information of 4,405 golfers across 38 clubs and facilities (detected 18 Dec). No passwords, payment or financial details were accessed. All third-party software connections were suspended, pausing handicapping at many clubs. MiClub reported a second incident on 23 Dec and took its own systems offline.",
    "action": "Golfers: be wary of emails about your Golf ID, handicap or club membership asking you to log in; use the Golf Australia app directly.",
-   "source_name": "CyberSecurity Hunter tracker",
-   "source_url": "https://cybersecurityhunter.com/data-breaches/in-2026/",
-   "status": "Investigating",
+   "source_name": "Australasian Leisure Management",
+   "source_url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs",
+   "status": "Confirmed",
    "added_at": "2026-12-19T09:00:00+11:00",
-   "updated_at": "2026-12-21T07:30:00+11:00"
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-19-aldi-australia",
@@ -545,6 +657,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-18T09:00:00+11:00",
    "updated_at": "2026-12-23T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-17-veritas-check",
+   "disclosed": "2026-12-17",
+   "org": "Veritas Check (national police check provider)",
+   "sector": "Professional services / screening",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Perth-based national police check provider Veritas Check identified unauthorised access to customer data on 14 Dec and took its systems offline, expected to remain down until 11 Jan 2027. Data types not specified.",
+   "action": "Recent Veritas Check applicants: watch for scams using your details, and consider IDCARE advice if ID documents were uploaded.",
+   "source_name": "Ironsights tracker (Veritas Check notice)",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-17-union-innovation-hub",
@@ -730,13 +858,29 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, Loop (earplugs), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-26T07:30:00+11:00"
+   "updated_at": "2026-12-27T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-16-warrigal-claim",
+   "disclosed": "2026-12-16",
+   "org": "Warrigal (aged care) – leak-site claim",
+   "sector": "Aged care",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "2027 Dataleaks listed Warrigal, a multi-site aged care provider, on 16 Dec, claiming staff material including shared sign-in details for medication services and site administration, Wi-Fi passwords and internal phone-system details. Ransomware.live marks the listing 'Published'. Not confirmed by Warrigal.",
+   "action": "Warrigal residents' families and staff: Be wary of emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts.",
+   "source_name": "Ransomware.live",
+   "source_url": "https://www.ransomware.live/id/d2FycmlnYWwuY29tLmF1QDIwMjcgRGF0YWxlYWtz",
+   "status": "Unverified claim",
+   "added_at": "2026-12-16T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-universal-store",
@@ -810,13 +954,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed; claim cites 59,326 appointment rows",
-   "data_exposed": "The extortion group '2027 Dataleaks' (behind the Monash IVF, 4Cyte and Legal Aid NSW claims) listed Hearing Australia on 16 Dec, claiming a 6,458-file archive including 59,326 appointment rows, 76,970 voucher entries, children's clinical reports and stored site-account passwords. Hearing Australia has not publicly confirmed the claim. The group's listings show countdowns to publication around 26 Dec.",
+   "data_exposed": "The extortion group '2027 Dataleaks' (behind the Monash IVF, 4Cyte and Legal Aid NSW claims) listed Hearing Australia on 16 Dec, claiming a 6,458-file archive including 59,326 appointment rows, 76,970 voucher entries, children's clinical reports and stored site-account passwords. Hearing Australia has since confirmed it is responding to a cyber incident identified on 11 Dec, has notified the privacy regulator and is still working out what was accessed; it has not confirmed the hackers' specific claims. The group's listings show countdowns to publication around 26 Dec.",
    "action": "Hearing Australia clients and parents: be alert to scam contact quoting appointments or hearing vouchers. Health clients: stored passwords in documents are a recurring finding in these leaks — move them into a password manager.",
-   "source_name": "SOCRadar / Ransomware.live",
-   "source_url": "https://ransomware.socradar.io/victims/hearing-australia-2027-dataleaks-ce52d5c0",
-   "status": "Unverified claim",
+   "source_name": "IBTimes Australia / Ransomware.live",
+   "source_url": "https://www.ibtimes.com.au/australia-cyberattacks-stolen-data-scams-1881916",
+   "status": "Investigating",
    "added_at": "2026-12-17T19:45:00+11:00",
-   "updated_at": "2026-12-17T19:45:00+11:00"
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-csnsw-just-connect",
@@ -1002,13 +1146,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not yet known",
-   "data_exposed": "A hacker gained access to Legal Aid NSW files by phoning a staff member and posing as the IT help desk; the staff member allowed remote access and files were downloaded to a private server (identified 14 Dec). The NSW Chief Cyber Security Officer declared a major incident and NSW Police are investigating. On 16–17 Dec the extortion group '2027 Dataleaks' listed Legal Aid NSW, claiming a 6,763-file archive including 264 trust-payment emails, settlement files across 75 matters, and family law case files containing legal and medical correspondence. Trackers show the listing as 'negotiating' with a countdown to publication around 26 Dec. The claim is not verified by Legal Aid NSW.",
+   "data_exposed": "A hacker gained access to Legal Aid NSW files by phoning a staff member and posing as the IT help desk; the staff member allowed remote access and files were downloaded to a private server (identified 14 Dec). The NSW Chief Cyber Security Officer declared a major incident and NSW Police are investigating. On 16–17 Dec the extortion group '2027 Dataleaks' listed Legal Aid NSW, claiming a 6,763-file archive including 264 trust-payment emails, settlement files across 75 matters, and family law case files containing legal and medical correspondence. Trackers show the listing as 'negotiating' with a countdown to publication around 26 Dec. The claim is not verified by Legal Aid NSW. Ransomware.live now marks the listing's status as 'Published'; Legal Aid NSW has not commented on any release.",
    "action": "Legal Aid NSW clients: be very wary of calls, texts or emails mentioning your legal matter, and check any request with Legal Aid on its published number. Family violence clients: if worried your location or details could be exposed, talk to your Legal Aid contact or a support service about a safety plan.",
    "source_name": "Lawyers Weekly / Cyber Daily",
    "source_url": "https://www.lawyersweekly.com.au/biglaw/45748-alleged-legal-aid-nsw-hackers-reveal-extent-of-breach",
    "status": "Investigating",
    "added_at": "2026-12-15T20:36:00+11:00",
-   "updated_at": "2026-12-17T19:45:00+11:00"
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-15-kantoko",
@@ -1025,6 +1169,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-17T08:30:00+11:00",
    "updated_at": "2026-12-17T08:30:00+11:00"
+  },
+  {
+   "id": "2026-12-15-fair-go-finance",
+   "disclosed": "2026-12-15",
+   "org": "Fair Go Finance",
+   "sector": "Finance / personal loans",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Personal loan provider Fair Go Finance says an unauthorised external party accessed some systems holding customer information. Data types not specified.",
+   "action": "Fair Go Finance customers: Be wary of emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts. Check your credit file for unfamiliar applications.",
+   "source_name": "Ironsights tracker (Fair Go Finance notice)",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-15T09:00:00+11:00",
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-15-bendigo-health",
@@ -1577,14 +1737,14 @@
    "sector": "Healthcare (teleradiology)",
    "severity": "High",
    "affected": null,
-   "affected_note": "Canberra Hospital and North Canberra Hospital patients (number not yet known)",
-   "data_exposed": "Extortion group 2027 Dataleaks listed the teleradiology provider, which reports scans for hospitals across Australia, on its leak site in early December. Update 24 Dec: Canberra Health Services says personal and clinical patient information was accessed in the cyber attack on Everlight, which provides services to Canberra Hospital and North Canberra Hospital. CHS was briefed on Everlight's investigation on Christmas Eve and is reviewing the data with Everlight and Digital Canberra; identified patients will be contacted directly over the coming weeks. Other hospitals that use Everlight may also be affected.",
+   "affected_note": "More than 380 Canberra patients; 15 Sunshine Coast and Gold Coast patients (Qld)",
+   "data_exposed": "Extortion group 2027 Dataleaks listed the teleradiology provider, which reports scans for hospitals across Australia, on its leak site in early December. Update 24 Dec: Canberra Health Services says personal and clinical patient information was accessed in the cyber attack on Everlight, which provides services to Canberra Hospital and North Canberra Hospital. CHS was briefed on Everlight's investigation on Christmas Eve and is reviewing the data with Everlight and Digital Canberra; identified patients will be contacted directly over the coming weeks. Other hospitals that use Everlight may also be affected. Update 26 Dec: The Canberra Times reports information on more than 380 Canberra patients (medical imaging 2019–2025) was accessed after an impostor posing as IT help desk staff phoned an Everlight employee on 7 Dec and was given access. Queensland Health says names, addresses, dates of birth and Medicare details of 15 Sunshine Coast and Gold Coast patients were also exposed.",
    "action": "Watch for scam emails, texts and calls that use these details; never give codes, passwords or card details to unexpected contacts. Health-data extortion: if contacted directly by the hackers, don't reply or pay; report to ReportCyber (cyber.gov.au) and the provider.",
    "source_name": "The Canberra Times",
-   "source_url": "https://www.canberratimes.com.au/story/9414013/canberra-patients-to-be-contacted-after-medical-imaging-breach/",
+   "source_url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/",
    "status": "Confirmed",
    "added_at": "2026-12-11T23:30:00+11:00",
-   "updated_at": "2026-12-24T19:00:00+11:00"
+   "updated_at": "2026-12-27T07:30:00+11:00"
   },
   {
    "id": "2026-12-10-endeavour-group",
