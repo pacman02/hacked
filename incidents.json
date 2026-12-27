@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-27T12:20:00+11:00",
- "last_result": "2 new (MSP vendor sweep)",
+ "last_checked": "2026-12-27T19:00:00+11:00",
+ "last_result": "2 new, 4 updated",
  "incidents": [
   {
    "id": "2026-12-26-rewst-classic",
@@ -26,13 +26,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed; CEO says credentials for about ten MSP clients exposed",
-   "data_exposed": "MSPbots emailed customers on 24 Dec and its CEO posted publicly on 25 Dec. An attacker sent queries through MSPbots' cloud to its agent on an MSP's PSA server, extracted a stored Microsoft 365 app secret and enabled command execution; malicious use of MSPbots Entra apps was seen in other partner environments (Huntress disabled more than 1,000 MSPbots apps). At a second MSP, over 450 passwords for the MSP and two clients were read from IT Glue in about 12 minutes. Entry point and full scope not yet disclosed.",
+   "data_exposed": "MSPbots emailed customers on 24 Dec and its CEO posted publicly on 25 Dec. An attacker sent queries through MSPbots' cloud to its agent on an MSP's PSA server, extracted a stored Microsoft 365 app secret and enabled command execution; malicious use of MSPbots Entra apps was seen in other partner environments (Huntress disabled more than 1,000 MSPbots apps). At a second MSP, over 450 passwords for the MSP and two clients were read from IT Glue in about 12 minutes. Entry point and full scope not yet disclosed. Kaseya has also urged its partners to revoke MSPbots access across connected platforms; Hudu published removal guidance on 25 Dec.",
    "action": "MSPs: revoke all MSPbots API keys, tokens and app consents (incl. former customers), remove MSPbots enterprise apps from M365 tenants, rotate secrets and passwords in documentation tools it could reach, and preserve Entra logs from 23 Dec.",
    "source_name": "SMTPedia",
    "source_url": "https://smtpedia.com/mspbots-breach-revoke-api-keys-microsoft-365-entra-apps/",
    "status": "Confirmed",
    "added_at": "2026-12-27T12:10:00+11:00",
-   "updated_at": "2026-12-27T12:10:00+11:00"
+   "updated_at": "2026-12-27T19:00:00+11:00"
   },
   {
    "id": "2026-12-25-electrolux-australia-skimming",
@@ -40,15 +40,15 @@
    "org": "Electrolux Group online stores (Electrolux, Westinghouse, AEG, Beefeater BBQ, Unilux)",
    "sector": "Retail / appliances",
    "severity": "High",
-   "affected": null,
-   "affected_note": "Not disclosed",
-   "data_exposed": "Electrolux Group says malicious card-skimming code ran on five of its Australian online stores (Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux) from 1 September to 25 December 2026. The code showed shoppers a fake payment window to capture card details, then the real checkout. Electrolux disabled payment gateways on all five sites on 25 Dec while it investigated; security firm Dvuln had confirmed the live skimmer. Online payments have since been restored. The number of affected customers has not been disclosed.",
+   "affected": 18000,
+   "affected_note": "Up to 18,000 online customers",
+   "data_exposed": "Electrolux Group says malicious card-skimming code ran on five of its Australian online stores (Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux) from 1 September to 25 December 2026. The code showed shoppers a fake payment window to capture card details, then the real checkout. Electrolux disabled payment gateways on all five sites on 25 Dec while it investigated; security firm Dvuln had confirmed the live skimmer. Online payments have since been restored. Electrolux says up to 18,000 customers may have been affected (27 Dec).",
    "action": "Anyone who paid by card on these five stores between 1 Sep and 25 Dec 2026: check statements and ask your bank for a replacement card.",
-   "source_name": "ABC News",
-   "source_url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
+   "source_name": "The Canberra Times / AAP",
+   "source_url": "https://www.canberratimes.com.au/story/9414263/credit-cards-among-data-compromised-in-electrolux-hack/",
    "status": "Confirmed",
    "added_at": "2026-12-26T07:30:00+11:00",
-   "updated_at": "2026-12-27T12:00:00+11:00"
+   "updated_at": "2026-12-27T19:00:00+11:00"
   },
   {
    "id": "2026-12-24-supre",
@@ -483,6 +483,22 @@
    "updated_at": "2026-12-22T07:30:00+11:00"
   },
   {
+   "id": "2026-12-21-ivanti-itsm-cloud",
+   "disclosed": "2026-12-21",
+   "org": "Ivanti Neurons for ITSM (cloud) – stolen integration secrets",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "A limited number of customer environments; 13 cloud environments suspended",
+   "data_exposed": "Ivanti confirmed attackers accessed a database of credentials customers had stored in its cloud IT Service Management platform and suspended all ITSM cloud environments on 21 Dec, with no restoration date. Microsoft says the attacker (Storm-3429) used the stolen app secrets to sign in to customers' Microsoft 365/Entra tenants as the integration apps, without password or MFA, searched mailboxes and pulled Azure keys. No CVE or zero-day involved.",
+   "action": "Ivanti ITSM customers (and MSPs managing them): rotate or delete client secrets on every Entra app connected to Ivanti, review Entra sign-in and audit logs from 20 Dec, check mailbox access and Azure Key Vault activity, and rotate any keys the apps could reach.",
+   "source_name": "Breach News",
+   "source_url": "https://breachnews.com/cyber-attacks/ivanti-suspends-cloud-itsm-environments-security-incident-credentials/",
+   "status": "Confirmed",
+   "added_at": "2026-12-27T19:00:00+11:00",
+   "updated_at": "2026-12-27T19:00:00+11:00"
+  },
+  {
    "id": "2026-12-21-integratedliving",
    "disclosed": "2026-12-21",
    "org": "integratedliving Australia",
@@ -906,13 +922,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, Loop (earplugs), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, Loop (earplugs), Beginning Boutique (former Yotpo customer; notified 27 Dec), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-27T07:30:00+11:00"
+   "updated_at": "2026-12-27T19:00:00+11:00"
   },
   {
    "id": "2026-12-16-warrigal-claim",
@@ -1833,14 +1849,14 @@
    "sector": "Retail (hardware)",
    "severity": "Medium",
    "affected": 70000,
-   "affected_note": "About 70,000 customer and supplier records",
-   "data_exposed": "Bunnings detected an attack on 9 Dec: an unidentified party used a system vulnerability to access a Bunnings database, now contained. About 70,000 customer and supplier records in Australia and New Zealand were accessed: names, email addresses and, in some cases, phone numbers. Wesfarmers says credit card information, dates of birth, transaction history and passwords were not involved. UPDATE 14 Dec: Wesfarmers told the ASX the ongoing investigation found further unauthorised access to customer information through Bunnings' online order platforms in Australia and New Zealand; the extra scope is not yet quantified.",
+   "affected_note": "About 70,000 customer and supplier records initially; full extent of online-order breach not confirmed",
+   "data_exposed": "Bunnings detected an attack on 9 Dec: an unidentified party used a system vulnerability to access a Bunnings database, now contained. About 70,000 customer and supplier records in Australia and New Zealand were accessed: names, email addresses and, in some cases, phone numbers. Wesfarmers says credit card information, dates of birth, transaction history and passwords were not involved. UPDATE 14 Dec: Wesfarmers told the ASX the ongoing investigation found further unauthorised access to customer information through Bunnings' online order platforms in Australia and New Zealand; the extra scope is not yet quantified. UPDATE 27 Dec: Bunnings emailed all online customers on 26–27 Dec warning that some of their personal information on its e-commerce platforms may have been illegally accessed, and said it cannot confirm whether customers beyond those already contacted were affected.",
    "action": "Bunnings customers and trade suppliers: expect phishing quoting your name, e.g. fake order, PowerPass, refund or 'invoice update' emails. Suppliers: verify any change of bank details by phone. Don't click links; use the Bunnings app or website directly.",
-   "source_name": "Yahoo Finance (Wesfarmers ASX update, 14 Dec)",
-   "source_url": "https://au.finance.yahoo.com/news/australian-shares-close-flat-woolworths-054029816.html",
+   "source_name": "ABC News (via Kiosk News)",
+   "source_url": "https://kiosknews.app/article/0c9d10355bd182bb",
    "status": "Developing",
    "added_at": "2026-12-10T18:50:00+11:00",
-   "updated_at": "2026-12-15T08:30:00+11:00"
+   "updated_at": "2026-12-27T19:00:00+11:00"
   },
   {
    "id": "2026-12-10-boost-juice",
@@ -2657,6 +2673,22 @@
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-11-07-msp-process",
+   "disclosed": "2026-11-07",
+   "org": "MSP Process (MSP onboarding and automation software)",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Over 1,000 MSPs use it; Huntress saw malicious token grants in 47 tenants",
+   "data_exposed": "Attackers breached MSP Process (6–7 Nov) and used its access to move into customer Microsoft Entra tenants. Stolen data reportedly included Entra app client IDs and secrets, admin refresh tokens and GDAP relationship lists; the app's permissions let anyone holding its secret act in client tenants without sign-in or MFA. Huntress reported successful malicious token grants in 47 tenants, with significant post-compromise activity in one. The vendor says it is contained, with Sophos leading response; Partner Center integrations were switched off.",
+   "action": "MSPs that used MSP Process: delete client secrets on connected partner apps (and any you didn't add), revoke the connecting admin's sessions, audit Entra logs from 6 Nov for app role grants and new secrets, rotate credentials kept in SharePoint/OneDrive, and don't reconnect until the vendor confirms it is clean.",
+   "source_name": "The Stack",
+   "source_url": "https://www.thestack.technology/msp-software-firm-hacked-with-customer-entra-environments-now-getting-pwned/",
+   "status": "Confirmed",
+   "added_at": "2026-11-07T09:00:00+11:00",
+   "updated_at": "2026-12-27T19:00:00+11:00"
   },
   {
    "id": "2026-11-01-who-gives-a-crap",
