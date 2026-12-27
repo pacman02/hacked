@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-27T12:10:00+11:00",
- "last_result": "6 new (MSP vendor incidents)",
+ "last_checked": "2026-12-27T12:20:00+11:00",
+ "last_result": "2 new (MSP vendor sweep)",
  "incidents": [
   {
    "id": "2026-12-26-rewst-classic",
@@ -2531,6 +2531,22 @@
    "updated_at": "2026-12-24T07:30:00+11:00"
   },
   {
+   "id": "2026-11-16-n-able-mail-assure",
+   "disclosed": "2026-11-16",
+   "org": "N-able Mail Assure / SpamExperts hosted cloud",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "MSPs and their clients using Mail Assure / SpamExperts (Americas, APAC incl. Australia, Europe)",
+   "data_exposed": "N-able confirmed unauthorised access to a server in its Mail Assure and SpamExperts hosted cloud environment, causing a multi-day global email-filtering outage across the Americas, APAC and Europe from 16 Nov 2026. What data, if any, was taken has not been detailed in the reporting seen.",
+   "action": "MSPs using Mail Assure/SpamExperts: follow N-able's advisory, rotate any credentials or API keys used with the service, and review mail flow and quarantine settings after restoration.",
+   "source_name": "TechJacks Solutions intel report",
+   "source_url": "https://techjacksolutions.com/wp-content/uploads/2026/11/scc-irp-2026-11-20-1.pdf",
+   "status": "Confirmed",
+   "added_at": "2026-11-16T09:00:00+11:00",
+   "updated_at": "2026-12-27T12:20:00+11:00"
+  },
+  {
    "id": "2026-11-16-gratifii",
    "disclosed": "2026-11-16",
    "org": "Gratifii (Gratifii Connect)",
@@ -3329,6 +3345,22 @@
    "status": "Confirmed",
    "added_at": "2026-08-01T09:00:00+11:00",
    "updated_at": "2026-12-11T11:48:00+11:00"
+  },
+  {
+   "id": "2026-08-01-n-able-n-central",
+   "disclosed": "2026-08-01",
+   "org": "N-able N-central RMM (CVE-2026-18556 / CVE-2026-18577)",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "Limited number of confirmed victims; one partner and nine downstream client organisations in one Huntress case",
+   "data_exposed": "N-able confirmed active exploitation of authentication-bypass flaws in N-central (cloud and on-premises), giving attackers administrative access. Attackers used compromised servers to push into managed endpoints via Take Control and set up Cloudflare Tunnel services for persistence. Huntress confirmed one case reaching a partner and nine of its client organisations. The first patch was incomplete; N-able widened the scope to all versions before 2026.3.",
+   "action": "N-central users: upgrade to 2026.3 with hotfixes through 2026.3.1.10, review Take Control activity and check managed hosts for new Cloudflare Tunnel services.",
+   "source_name": "Decryption Digest / Mallory",
+   "source_url": "https://www.decryptiondigest.com/blog/n-central-cve-2026-18577-msp-supply-chain-exploit",
+   "status": "Confirmed",
+   "added_at": "2026-08-01T09:00:00+11:00",
+   "updated_at": "2026-12-27T12:20:00+11:00"
   },
   {
    "id": "2026-08-01-hachette-alliance-distribution",
