@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-27T07:30:00+11:00",
- "last_result": "10 new, 6 updated",
+ "last_checked": "2026-12-27T12:00:00+11:00",
+ "last_result": "No new incidents, 1 updated",
  "incidents": [
   {
    "id": "2026-12-25-electrolux-australia-skimming",
@@ -10,13 +10,13 @@
    "severity": "High",
    "affected": null,
    "affected_note": "Not disclosed",
-   "data_exposed": "Electrolux Group says malicious card-skimming code ran on five of its Australian online stores (Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux) from 1 September to 25 December 2026. The code showed shoppers a fake payment window to capture card details, then the real checkout. Electrolux disabled payment gateways on all five sites on 25 Dec while it investigated; security firm Dvuln had confirmed the live skimmer. The number of affected customers has not been disclosed.",
+   "data_exposed": "Electrolux Group says malicious card-skimming code ran on five of its Australian online stores (Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux) from 1 September to 25 December 2026. The code showed shoppers a fake payment window to capture card details, then the real checkout. Electrolux disabled payment gateways on all five sites on 25 Dec while it investigated; security firm Dvuln had confirmed the live skimmer. Online payments have since been restored. The number of affected customers has not been disclosed.",
    "action": "Anyone who paid by card on these five stores between 1 Sep and 25 Dec 2026: check statements and ask your bank for a replacement card.",
    "source_name": "ABC News",
    "source_url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
    "status": "Confirmed",
    "added_at": "2026-12-26T07:30:00+11:00",
-   "updated_at": "2026-12-27T07:30:00+11:00"
+   "updated_at": "2026-12-27T12:00:00+11:00"
   },
   {
    "id": "2026-12-24-supre",
