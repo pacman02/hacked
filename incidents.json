@@ -1,7 +1,39 @@
 {
- "last_checked": "2026-12-27T12:00:00+11:00",
- "last_result": "No new incidents, 1 updated",
+ "last_checked": "2026-12-27T12:10:00+11:00",
+ "last_result": "6 new (MSP vendor incidents)",
  "incidents": [
+  {
+   "id": "2026-12-26-rewst-classic",
+   "disclosed": "2026-12-26",
+   "org": "Rewst (Rewst Classic MSP automation platform)",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Documentation platform Hudu blocked Rewst Classic IP addresses from all Hudu-hosted instances on 26 Dec as a precaution after a reported Rewst security incident that developed over the previous week. Hudu says it is not aware of Hudu data being accessed through Rewst. Rewst has not yet published details of what was affected.",
+   "action": "MSPs using Rewst Classic: review Rewst-connected API keys and app consents (PSA, RMM, documentation, Microsoft 365); self-hosted Hudu users should consider disabling the Rewst API key until Rewst gives guidance.",
+   "source_name": "Hudu Community",
+   "source_url": "https://community.hudu.com/discussions/post/rewst-security-incident-what-hudu-customers-should-know-WtQ6fVL22J4qrru",
+   "status": "Investigating",
+   "added_at": "2026-12-27T12:10:00+11:00",
+   "updated_at": "2026-12-27T12:10:00+11:00"
+  },
+  {
+   "id": "2026-12-25-mspbots",
+   "disclosed": "2026-12-25",
+   "org": "MSPbots (MSP reporting and automation)",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Not disclosed; CEO says credentials for about ten MSP clients exposed",
+   "data_exposed": "MSPbots emailed customers on 24 Dec and its CEO posted publicly on 25 Dec. An attacker sent queries through MSPbots' cloud to its agent on an MSP's PSA server, extracted a stored Microsoft 365 app secret and enabled command execution; malicious use of MSPbots Entra apps was seen in other partner environments (Huntress disabled more than 1,000 MSPbots apps). At a second MSP, over 450 passwords for the MSP and two clients were read from IT Glue in about 12 minutes. Entry point and full scope not yet disclosed.",
+   "action": "MSPs: revoke all MSPbots API keys, tokens and app consents (incl. former customers), remove MSPbots enterprise apps from M365 tenants, rotate secrets and passwords in documentation tools it could reach, and preserve Entra logs from 23 Dec.",
+   "source_name": "SMTPedia",
+   "source_url": "https://smtpedia.com/mspbots-breach-revoke-api-keys-microsoft-365-entra-apps/",
+   "status": "Confirmed",
+   "added_at": "2026-12-27T12:10:00+11:00",
+   "updated_at": "2026-12-27T12:10:00+11:00"
+  },
   {
    "id": "2026-12-25-electrolux-australia-skimming",
    "disclosed": "2026-12-25",
@@ -513,6 +545,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-23T07:30:00+11:00",
    "updated_at": "2026-12-24T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-20-thread-connectwise-integration",
+   "disclosed": "2026-12-20",
+   "org": "Thread (AI service desk) – ConnectWise PSA/Automate/RMM API credentials",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Some ConnectWise partners",
+   "data_exposed": "On 20 Dec Thread, a third-party AI service desk used by MSPs, detected unauthorised activity in its production environment and took its platform offline. Thread told ConnectWise that API credentials used to connect Thread to ConnectWise PSA, Automate and RMM for some partners may have been exposed; ConnectWise disabled the Thread integration Client ID. Indicator shared: IP 47.74.8.171.",
+   "action": "MSPs using Thread: disable Thread integrations, reset the API credentials it used in PSA/Automate/RMM, rotate other Thread-connected keys, and check logs for 47.74.8.171.",
+   "source_name": "ConnectWise Trust Center",
+   "source_url": "https://www.connectwise.com/company/trust/advisories",
+   "status": "Confirmed",
+   "added_at": "2026-12-27T12:10:00+11:00",
+   "updated_at": "2026-12-27T12:10:00+11:00"
   },
   {
    "id": "2026-12-20-home-affairs",
@@ -2371,6 +2419,22 @@
    "updated_at": "2026-12-08T22:35:00+11:00"
   },
   {
+   "id": "2026-11-24-connectwise-apim-key-rotation",
+   "disclosed": "2026-11-24",
+   "org": "ConnectWise Cloud Backup/Migration APIs – precautionary key rotation",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Partners using these public APIs",
+   "data_exposed": "After Microsoft disclosed a flaw in Azure API Management Classic that could expose stored credentials (fixed 19 Nov), ConnectWise rotated subscription keys for its Cloud Backup and Migration public APIs as a precaution. Old keys no longer work. ConnectWise reports no evidence of exploitation.",
+   "action": "Partners using these APIs: get replacement keys from the partner portal and update integrations.",
+   "source_name": "ConnectWise Trust Center",
+   "source_url": "https://www.connectwise.com/company/trust/advisories",
+   "status": "Confirmed",
+   "added_at": "2026-11-24T09:00:00+11:00",
+   "updated_at": "2026-12-27T12:10:00+11:00"
+  },
+  {
    "id": "2026-11-20-hitachi-vantara",
    "disclosed": "2026-11-20",
    "org": "Hitachi Vantara",
@@ -2481,6 +2545,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-10T00:10:00+11:00",
    "updated_at": "2026-12-10T00:10:00+11:00"
+  },
+  {
+   "id": "2026-11-16-connectwise-screenconnect",
+   "disclosed": "2026-11-16",
+   "org": "ConnectWise ScreenConnect (extensions / CVE-2026-84869)",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "Huntress reported six compromised MSPs and at least 286 endpoints across 47 organisations",
+   "data_exposed": "Attackers abused compromised ScreenConnect environments, linked to third-party extensions such as RMM+, to install rogue remote-access clients and steal technician sessions; reporting also ties the campaign to CVE-2026-84869 (CVSS 9.9), which lets a malicious session guest run a file on a technician's machine without the usual prompt. ConnectWise confirmed unauthorised access to partner accounts; its latest update (16 Nov) says the investigation is complete but activity continues against unpatched on-premises servers. First disclosed earlier in November; date shown is ConnectWise's latest update.",
+   "action": "ScreenConnect partners: disable the identified extensions, update on-premises servers, and make sure every technician client is version 26.6.5 or later.",
+   "source_name": "ConnectWise Trust Center / Mallory",
+   "source_url": "https://www.connectwise.com/company/trust/advisories",
+   "status": "Confirmed",
+   "added_at": "2026-11-16T09:00:00+11:00",
+   "updated_at": "2026-12-27T12:10:00+11:00"
   },
   {
    "id": "2026-11-16-coles",
@@ -2753,6 +2833,22 @@
    "status": "Confirmed",
    "added_at": "2026-10-16T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-10-16-connectwise-cloud-backup",
+   "disclosed": "2026-10-16",
+   "org": "ConnectWise Cloud Backup (formerly SkyKick) – M365 app identities abused",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Sign-ins attempted to more than 2,250 Microsoft 365 tenants",
+   "data_exposed": "Attackers abused ConnectWise Cloud Backup application credentials to authenticate directly into customers' Microsoft 365 tenants (bypassing MFA by signing in as the app). Microsoft attributes it to China-aligned Storm-0940 using the ARTEX AI framework. Cloud Backup, SaaS Security and Cloud Automation were suspended; restoration completed 19 Nov but partners must re-authorise each tenant with the new app. Investigation not closed.",
+   "action": "MSPs: re-authorise tenants with the new 'ConnectWise Cloud Backup for M365' app, don't re-enable old apps, and review sign-in logs of managed tenants.",
+   "source_name": "ConnectWise Trust Center",
+   "source_url": "https://www.connectwise.com/company/trust/advisories",
+   "status": "Confirmed",
+   "added_at": "2026-10-16T09:00:00+11:00",
+   "updated_at": "2026-12-27T12:10:00+11:00"
   },
   {
    "id": "2026-10-15-hunter-neurology",
