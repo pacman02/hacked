@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-27T19:00:00+11:00",
- "last_result": "2 new, 4 updated",
+ "last_checked": "2026-12-28T07:30:00+11:00",
+ "last_result": "2 new",
  "incidents": [
+  {
+   "id": "2026-12-27-connectwise-portal-australia",
+   "disclosed": "2026-12-27",
+   "org": "ConnectWise Portal for Australia (PSA Classic integrations)",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "A limited number of ConnectWise partners in Australia",
+   "data_exposed": "ConnectWise detected suspicious activity on certain database servers in Australia and took the ConnectWise Portal for Australia (and services that depend on it) offline. It says the activity is contained and the portal was restored (update 27 Dec, 14:55 UTC). As a precaution it reset the PSA Classic integration API keys of a limited number of Australian partners. PSA (Manage) accessed independently of the Portal was not affected, and products outside Australia were not impacted. ConnectWise has not said whether any data was taken.",
+   "action": "Australian ConnectWise partners: watch for ConnectWise's direct contact, reconnect PSA Classic integrations with new keys per its setup guide, and review PSA API member activity for anything unexpected.",
+   "source_name": "ConnectWise Trust Center",
+   "source_url": "https://www.connectwise.com/company/trust/advisories",
+   "status": "Confirmed",
+   "added_at": "2026-12-28T07:30:00+11:00",
+   "updated_at": "2026-12-28T07:30:00+11:00"
+  },
   {
    "id": "2026-12-26-rewst-classic",
    "disclosed": "2026-12-26",
@@ -17,6 +33,22 @@
    "status": "Investigating",
    "added_at": "2026-12-27T12:10:00+11:00",
    "updated_at": "2026-12-27T12:10:00+11:00"
+  },
+  {
+   "id": "2026-12-26-hellofresh",
+   "disclosed": "2026-12-26",
+   "org": "HelloFresh Australia (HelloFresh Group)",
+   "sector": "Retail / meal kits",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed (group-wide, several countries)",
+   "data_exposed": "HelloFresh Group says unauthorised actors used AI-powered methods to access customer information across its brands. Australian customers were notified; exposed information may include names, addresses, emails, phone numbers and order details. HelloFresh says passwords and full payment details were not exposed. No customer numbers given.",
+   "action": "HelloFresh customers: expect delivery, billing and 'account problem' scams that quote your order details; don't click links, log in through the app.",
+   "source_name": "Assured breach tracker (HelloFresh Group statement, 24 Dec)",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2026-12-26T09:00:00+11:00",
+   "updated_at": "2026-12-28T07:30:00+11:00"
   },
   {
    "id": "2026-12-25-mspbots",
