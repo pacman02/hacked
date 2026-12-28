@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-28T12:00:00+11:00",
- "last_result": "1 new (Synnex Australia)",
+ "last_checked": "2026-12-28T19:00:00+11:00",
+ "last_result": "1 new (Critical: HaloPSA Halo2Shell)",
  "incidents": [
   {
    "id": "2026-12-28-synnex-australia-partner-access",
@@ -17,6 +17,22 @@
    "status": "Investigating",
    "added_at": "2026-12-28T12:00:00+11:00",
    "updated_at": "2026-12-28T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-28-halopsa-halo2shell",
+   "disclosed": "2026-12-28",
+   "org": "HaloPSA / HaloITSM – \"Halo2Shell\" unauthenticated exploit",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "All HaloPSA/HaloITSM customers; hosted patched 28 Dec, self-hosted must patch",
+   "data_exposed": "On 27 Dec 2026 (~20:35 UTC) a researcher published a working, no-login exploit chain for HaloPSA (\"Halo2Shell\", rated 9.8 against 2.250.112, no CVE yet). It starts with an unauthenticated SQL injection at /api/tickets that creates an administrator API application, then runs code through the bundled wkhtmltoimage tool, reaching SYSTEM on the server. A compromised Halo server exposes the credentials it stores for Microsoft 365, RMM, payment and other integrations, and can email every client from a trusted address. Halo took all hosted instances offline at 22:37 UTC, patched the original flaw by 00:03 UTC and further flaws later, and says all hosted instances were patched and back online at 06:25 UTC on 28 Dec (investigation still open; some anonymous/unauthenticated functions disabled). Huntress has not seen exploitation but found ~56 likely self-hosted Halo servers among its partners. NinjaOne is reported (unconfirmed) to have disabled its HaloPSA integration globally as a precaution.",
+   "action": "Hosted Halo: confirm portals, web forms, email-to-ticket and integrations work; check Configuration > Integrations > API for unknown API apps (esp. HALOPSA-OP-* 'HALOPSA operator temporary API key') and unexpected admin password changes. Self-hosted (incl. test/UAT): take offline or block POST /api/tickets and /api/kbarticle/vote until Halo's fixed build is installed; snapshot and keep IIS logs; hunt for User-Agent Halo2Shell/1.0, w3wp > wkhtmltoimage > cmd/powershell, outbound TCP 4444. If anything is found, rotate every secret stored in Halo from a clean machine and warn clients about suspicious ticket emails.",
+   "source_name": "Huntress",
+   "source_url": "https://www.huntress.com/blog/halo2shell-halopsa",
+   "status": "Confirmed",
+   "added_at": "2026-12-28T19:00:00+11:00",
+   "updated_at": "2026-12-28T19:00:00+11:00"
   },
   {
    "id": "2026-12-27-connectwise-portal-australia",
