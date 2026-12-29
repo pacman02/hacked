@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-29T12:00:00+11:00",
- "last_result": "1 new, 2 updated (Synnex Australia: 426+ tenancies)",
+ "last_checked": "2026-12-29T19:00:00+11:00",
+ "last_result": "1 updated (Synnex Australia confirms; GDAP removed for all partners)",
  "incidents": [
   {
    "id": "2026-12-28-synnex-australia-partner-access",
@@ -9,14 +9,14 @@
    "sector": "MSP software (global; used by Australian MSPs and their clients)",
    "severity": "High",
    "affected": null,
-   "affected_note": "At least 426 Microsoft 365 tenancies seen by Huntress (Key Vault tokens in 20); Synnex has not confirmed",
-   "data_exposed": "Huntress published a support article on 27 Dec 2026 saying it believes Synnex Australia (Microsoft CSP distributor) is actively compromised. On 27 Dec (UTC) one Synnex technician login used delegated partner access (GDAP) to obtain Azure Resource Manager tokens in at least 426 Microsoft 365 tenants Huntress protects, and Key Vault tokens in 20 of them; a second technician login was tried from Tokyo and Hong Kong and blocked by Conditional Access, and sign-ins with two Synnex app IDs from overseas failed. The successful sign-ins reused an existing session from a Melbourne Azure range also used by Synnex automation, consistent with a stolen session or an attacker working through a Synnex server. Huntress found no new admins, role changes or password resets in Entra audit logs but cannot see activity inside Azure. Synnex Australia has not published a statement. This is separate from the Dicker Data incident of 19–20 Dec.",
-   "action": "MSPs: preserve Entra sign-in logs now (Entra ID Free keeps only 7 days). Check Partner relationships in every client tenant – including tenants that buy through other providers using Synnex. Where Entra ID P1 is available, block Synnex Australia's service-provider access with Conditional Access; otherwise remove its delegated (GDAP) roles. Review Azure subscriptions, Activity logs, Key Vault logs and Entra audit logs from 26 Dec. Keep the block until Synnex confirms sessions are revoked, and contact Synnex to ask whether your customers were affected.",
-   "source_name": "Huntress support article (via CIAOPS)",
-   "source_url": "https://blog.ciaops.com/2026/12/29/the-synnex-australia-compromise-what-huntress-found-and-how-to-check-and-fix-it-with-grok-bot/",
-   "status": "Investigating",
+   "affected_note": "At least 426 Microsoft 365 tenancies seen by Huntress (Key Vault tokens in 20); Synnex has removed all partners' GDAP access",
+   "data_exposed": "UPDATE 29 Dec: Synnex Australia has reportedly confirmed in a partner notice that unauthorised access on 27 Dec reached the environments it uses to administer partners' Microsoft services, touching Azure Key Vault and Azure Resource Manager in some customer tenants. It says it has revoked all active sessions and removed Microsoft GDAP delegated access for ALL partners, and plans to bring its cloud portal back on 31 Dec. Huntress published a support article on 27 Dec 2026 saying it believes Synnex Australia (Microsoft CSP distributor) is actively compromised. On 27 Dec (UTC) one Synnex technician login used delegated partner access (GDAP) to obtain Azure Resource Manager tokens in at least 426 Microsoft 365 tenants Huntress protects, and Key Vault tokens in 20 of them; a second technician login was tried from Tokyo and Hong Kong and blocked by Conditional Access, and sign-ins with two Synnex app IDs from overseas failed. The successful sign-ins reused an existing session from a Melbourne Azure range also used by Synnex automation, consistent with a stolen session or an attacker working through a Synnex server. Huntress found no new admins, role changes or password resets in Entra audit logs but cannot see activity inside Azure. This is separate from the Dicker Data incident of 19–20 Dec.",
+   "action": "Synnex has removed GDAP for all partners – expect delegated admin via Synnex to stop working, and don't re-accept new Synnex GDAP invitations until you've checked them. MSPs: preserve Entra sign-in logs now (Entra ID Free keeps only 7 days). Check Partner relationships in every client tenant – including tenants that buy through other providers using Synnex. Where Entra ID P1 is available, block Synnex Australia's service-provider access with Conditional Access; otherwise remove its delegated (GDAP) roles. Review Azure subscriptions, Activity logs, Key Vault logs and Entra audit logs from 26 Dec. Keep the block until Synnex confirms sessions are revoked, and contact Synnex to ask whether your customers were affected.",
+   "source_name": "Synnex partner notice (via Nvdium) / Huntress",
+   "source_url": "https://nvdium.com/en/articles/592881482",
+   "status": "Confirmed",
    "added_at": "2026-12-28T12:00:00+11:00",
-   "updated_at": "2026-12-29T12:00:00+11:00"
+   "updated_at": "2026-12-29T19:00:00+11:00"
   },
   {
    "id": "2026-12-28-halopsa-halo2shell",
