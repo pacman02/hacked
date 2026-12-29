@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-29T07:30:00+11:00",
- "last_result": "2 new, 1 updated (Halo2Shell exploited)",
+ "last_checked": "2026-12-29T12:00:00+11:00",
+ "last_result": "1 new, 2 updated (Synnex Australia: 426+ tenancies)",
  "incidents": [
   {
    "id": "2026-12-28-synnex-australia-partner-access",
@@ -9,14 +9,14 @@
    "sector": "MSP software (global; used by Australian MSPs and their clients)",
    "severity": "High",
    "affected": null,
-   "affected_note": "Not disclosed; Microsoft 365 tenancies managed through Synnex",
-   "data_exposed": "Security firm Huntress has told customers that a partner login belonging to Synnex Australia was used on 27 December 2026 to access Microsoft 365 tenancies it protects. This looks like misuse of the distributor's delegated (GDAP) partner access, similar to the Dicker Data incident of 19–20 December. Synnex Australia has not yet published a statement; scope and data accessed are unknown.",
-   "action": "MSPs buying Microsoft CSP through Synnex: in Partner Center review admin relationships and remove or narrow Synnex's GDAP roles where not needed; in each client tenant check Entra sign-in and audit logs from 26 Dec for Synnex / partner (service provider) sign-ins, new users, role assignments, app consents and mailbox rules; contact Synnex for their notice.",
-   "source_name": "Ironsights tracker (Huntress notice to customers)",
-   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "affected_note": "At least 426 Microsoft 365 tenancies seen by Huntress (Key Vault tokens in 20); Synnex has not confirmed",
+   "data_exposed": "Huntress published a support article on 27 Dec 2026 saying it believes Synnex Australia (Microsoft CSP distributor) is actively compromised. On 27 Dec (UTC) one Synnex technician login used delegated partner access (GDAP) to obtain Azure Resource Manager tokens in at least 426 Microsoft 365 tenants Huntress protects, and Key Vault tokens in 20 of them; a second technician login was tried from Tokyo and Hong Kong and blocked by Conditional Access, and sign-ins with two Synnex app IDs from overseas failed. The successful sign-ins reused an existing session from a Melbourne Azure range also used by Synnex automation, consistent with a stolen session or an attacker working through a Synnex server. Huntress found no new admins, role changes or password resets in Entra audit logs but cannot see activity inside Azure. Synnex Australia has not published a statement. This is separate from the Dicker Data incident of 19–20 Dec.",
+   "action": "MSPs: preserve Entra sign-in logs now (Entra ID Free keeps only 7 days). Check Partner relationships in every client tenant – including tenants that buy through other providers using Synnex. Where Entra ID P1 is available, block Synnex Australia's service-provider access with Conditional Access; otherwise remove its delegated (GDAP) roles. Review Azure subscriptions, Activity logs, Key Vault logs and Entra audit logs from 26 Dec. Keep the block until Synnex confirms sessions are revoked, and contact Synnex to ask whether your customers were affected.",
+   "source_name": "Huntress support article (via CIAOPS)",
+   "source_url": "https://blog.ciaops.com/2026/12/29/the-synnex-australia-compromise-what-huntress-found-and-how-to-check-and-fix-it-with-grok-bot/",
    "status": "Investigating",
    "added_at": "2026-12-28T12:00:00+11:00",
-   "updated_at": "2026-12-28T12:00:00+11:00"
+   "updated_at": "2026-12-29T12:00:00+11:00"
   },
   {
    "id": "2026-12-28-halopsa-halo2shell",
@@ -617,14 +617,30 @@
    "sector": "IT / technology distribution",
    "severity": "High",
    "affected": null,
-   "affected_note": "57 Microsoft tenancies across 48 partners targeted; several accessed",
-   "data_exposed": "Dicker Data (ASX:DDR), a major Australian IT distributor and Microsoft Cloud Solution Provider, says an unauthorised third party used compromised application credentials on 19-20 Dec to access the environments it uses to manage partners' Microsoft services. Using Dicker Data's delegated (GDAP) admin access, the attacker created user accounts, assigned admin privileges and reset passwords in some tenancies. 57 tenancies belonging to 48 partners and their end customers were targeted. Access has been removed, affected tenancies notified, and Dicker Data is removing default GDAP access to partner tenancies. No evidence of data theft so far. Update: Dicker Data says the attacker bypassed MFA by issuing Temporary Access Passes (TAPs) in the targeted tenancies, and that its internal systems, billing and website were not accessed.",
+   "affected_note": "62 Microsoft tenancies managed by 53 partners targeted (earlier figure 57/48); several accessed",
+   "data_exposed": "Dicker Data (ASX:DDR), a major Australian IT distributor and Microsoft Cloud Solution Provider, says an unauthorised third party used stolen credentials on 19-20 Dec, bypassing MFA with Temporary Access Passes, to access the Microsoft CSP management environments it uses to manage partners' Microsoft services. Using Dicker Data's delegated (GDAP) admin access, the attacker created user accounts, assigned admin privileges and reset passwords in some tenancies. Dicker Data's latest update puts the number targeted at 62 tenancies managed by 53 partners (initially 57 tenancies / 48 partners). Its internal systems, billing and website were not accessed. Access was removed, sessions revoked and TAP creation disabled; on 24 Dec it said it is terminating default and other broad GDAP relationships. No evidence of data theft so far.",
    "action": "Businesses buying Microsoft 365 through a Dicker Data reseller: ask your IT provider to check Entra ID sign-in and audit logs from 18 Dec for new admin accounts, role changes and password resets (Dicker Data asks for logs to be exported by 24 Dec), remove partner GDAP relationships you don't need, and confirm MFA on all admin accounts.",
    "source_name": "Dicker Data / ASX announcement",
-   "source_url": "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
+   "source_url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
    "status": "Confirmed",
    "added_at": "2026-12-23T07:30:00+11:00",
-   "updated_at": "2026-12-24T12:00:00+11:00"
+   "updated_at": "2026-12-29T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-21-click-clickdimensions",
+   "disclosed": "2026-12-21",
+   "org": "Click (formerly ClickDimensions) – Dynamics 365 app secrets abused",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Click customers on Dynamics 365 Online (incl. AU data centre); 18 tenants confirmed by Huntress",
+   "data_exposed": "Click, a marketing-automation add-on for Microsoft Dynamics 365, took its platform offline across its US, EU, AU and Canada data centres on 21 Dec 2026 after attackers abused customers' Click application client secrets from about 18 Dec. Huntress saw the secrets used in 18 tenants to obtain tokens for Dataverse, Azure Resource Manager and Microsoft Graph; in one tenant the attacker took over a password-only app owner account and added new client secrets. eSentire reported Dynamics 365 file downloads in some environments. Cause still under investigation.",
+   "action": "Dynamics 365 customers using Click: delete the existing Click client secret on its Entra ID app registration and don't create a new one until Click says to; review app sign-ins for unknown secrets, accounts or permissions since 18 Dec; protect app owner accounts with MFA. On-premises customers: rotate Click service-account passwords.",
+   "source_name": "The Hacker News / Huntress",
+   "source_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "status": "Investigating",
+   "added_at": "2026-12-21T09:00:00+11:00",
+   "updated_at": "2026-12-29T12:00:00+11:00"
   },
   {
    "id": "2026-12-20-thread-connectwise-integration",
