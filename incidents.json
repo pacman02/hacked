@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-29T19:00:00+11:00",
- "last_result": "1 updated (Synnex Australia confirms; GDAP removed for all partners)",
+ "last_checked": "2026-12-30T07:30:00+11:00",
+ "last_result": "2 new (PaperCut zero-days, Simplesat)",
  "incidents": [
   {
    "id": "2026-12-28-synnex-australia-partner-access",
@@ -17,6 +17,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-28T12:00:00+11:00",
    "updated_at": "2026-12-29T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-28-simplesat-integration-platform",
+   "disclosed": "2026-12-28",
+   "org": "Simplesat – integration platform breach (API keys for PSAs incl. Autotask, HaloPSA, ConnectWise)",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Simplesat customers with PSA/helpdesk integrations; a few customers' connections used",
+   "data_exposed": "Simplesat, a CSAT survey tool widely used by MSPs, told customers that an unauthorised actor accessed its integration platform on 25 Dec 2026 and read stored connection details, including API keys and access tokens. On 26 Dec the actor used connections tied to a few Simplesat customers. Kaseya said it found no evidence of unauthorised connections to Autotask or Kaseya BMS, but disabled related Autotask API users and advised customers to rotate credentials. CloudRadial also issued a notice.",
+   "action": "If you use Simplesat: rotate the API keys/users it holds for your PSA (HaloPSA, Autotask, ConnectWise etc.), helpdesk and CRM; review those API users' activity since 25 Dec; then re-authorise only the integrations you still need.",
+   "source_name": "Kaseya advisory / CloudRadial (via MSP Incidents)",
+   "source_url": "https://forewarn.dev/threat/0355acec-7eb2-43c1-aee8-9f1de3e6dd53",
+   "status": "Confirmed",
+   "added_at": "2026-12-30T07:30:00+11:00",
+   "updated_at": "2026-12-30T07:30:00+11:00"
   },
   {
    "id": "2026-12-28-halopsa-halo2shell",
@@ -161,6 +177,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-25T19:00:00+11:00",
    "updated_at": "2026-12-25T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-24-papercut-ng-mf-zero-days",
+   "disclosed": "2026-12-24",
+   "org": "PaperCut NG/MF – zero-days exploited on internet-facing servers",
+   "sector": "Software (Australian vendor; print management used by schools, councils and businesses)",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "Any PaperCut NG/MF server, especially internet-facing; all versions before 26.0.8 / 25.0.15",
+   "data_exposed": "Melbourne-based PaperCut warned on 24 Dec 2026 that attackers are exploiting chains of unpatched vulnerabilities in internet-facing PaperCut NG and MF print-management servers in targeted, AI-assisted attacks. Even servers already on the 10 Dec security release (26.0.7 / 25.0.14) are exposed. Fixed versions 26.0.8 and 25.0.15 were scheduled for 10:00am AEDT on 29 Dec 2026 via the in-product upgrade check; CVE details to follow with the bulletin. PaperCut Hive, Pocket, Mobility Print and Print Deploy are not affected.",
+   "action": "Upgrade every PaperCut NG/MF application and site server to 26.0.8 (or 25.0.15) now; 24.x and older must move to 26 first. Until patched, block internet access to the server. Check for signs of compromise using PaperCut's list, review admin accounts and scripts, and treat any internet-exposed server as suspect.",
+   "source_name": "PaperCut advance notice / BleepingComputer",
+   "source_url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+   "status": "Confirmed",
+   "added_at": "2026-12-24T09:00:00+11:00",
+   "updated_at": "2026-12-30T07:30:00+11:00"
   },
   {
    "id": "2026-12-24-melbourne-dental-clinic",
