@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-30T12:00:00+11:00",
- "last_result": "No new incidents",
+ "last_checked": "2026-12-30T19:00:00+11:00",
+ "last_result": "2 new, 1 updated (Citrix CEM, SonicWall SMA1000, HaloPSA CVEs)",
  "incidents": [
   {
    "id": "2026-12-28-synnex-australia-partner-access",
@@ -42,13 +42,29 @@
    "severity": "Critical",
    "affected": null,
    "affected_note": "All HaloPSA/HaloITSM customers; hosted patched 28 Dec; unpatched self-hosted servers being exploited",
-   "data_exposed": "On 27 Dec 2026 (~20:35 UTC) a researcher published a working, no-login exploit chain for HaloPSA (\"Halo2Shell\", rated 9.8 against 2.250.112, no CVE yet). It starts with an unauthenticated SQL injection at /api/tickets that creates an administrator API application, then runs code through the bundled wkhtmltoimage tool, reaching SYSTEM on the server. A compromised Halo server exposes the credentials it stores for Microsoft 365, RMM, payment and other integrations, and can email every client from a trusted address. Halo took all hosted instances offline at 22:37 UTC, patched the original flaw by 00:03 UTC and further flaws later, and says all hosted instances were patched and back online at 06:25 UTC on 28 Dec (investigation still open; some anonymous/unauthenticated functions disabled). UPDATE 28 Dec (10:58 ET): Halo says the exploit has been used against some unpatched self-hosted servers and strongly recommends self-hosted customers go offline and apply the patch; one report cites Huntress seeing 223 exploit requests against one unpatched organisation. Fixed self-hosted builds per Huntress: 2.250.115 (stable) and 2.264.9 (beta). NinjaOne is reported (unconfirmed) to have disabled its HaloPSA integration globally as a precaution.",
+   "data_exposed": "On 27 Dec 2026 (~20:35 UTC) a researcher published a working, no-login exploit chain for HaloPSA (\"Halo2Shell\", rated 9.8 against 2.250.112, no CVE yet). It starts with an unauthenticated SQL injection at /api/tickets that creates an administrator API application, then runs code through the bundled wkhtmltoimage tool, reaching SYSTEM on the server. A compromised Halo server exposes the credentials it stores for Microsoft 365, RMM, payment and other integrations, and can email every client from a trusted address. Halo took all hosted instances offline at 22:37 UTC, patched the original flaw by 00:03 UTC and further flaws later, and says all hosted instances were patched and back online at 06:25 UTC on 28 Dec (investigation still open; some anonymous/unauthenticated functions disabled). UPDATE 28 Dec (10:58 ET): Halo says the exploit has been used against some unpatched self-hosted servers and strongly recommends self-hosted customers go offline and apply the patch; one report cites Huntress seeing 223 exploit requests against one unpatched organisation. Fixed self-hosted builds per Huntress: 2.250.115 (stable) and 2.264.9 (beta). NinjaOne is reported (unconfirmed) to have disabled its HaloPSA integration globally as a precaution. UPDATE 30 Dec: the flaws now have CVEs – CVE-2026-160777 (Halo2Shell, /api/tickets) and CVE-2026-160778 (CVSS 9.2, anonymous knowledge-base vote). Halo has taken trial instances offline until at least 5 Jan; its promised root-cause report is not out yet.",
    "action": "Self-hosted (incl. test/UAT): keep offline until on 2.250.115 (stable) or 2.264.9 (beta) – confirm build under ? > About – then hunt for compromise before reconnecting. Hosted Halo: confirm portals, web forms, email-to-ticket and integrations work; check Configuration > Integrations > API for unknown API apps (esp. HALOPSA-OP-* 'HALOPSA operator temporary API key') and unexpected admin password changes. Self-hosted (incl. test/UAT): take offline or block POST /api/tickets and /api/kbarticle/vote until Halo's fixed build is installed; snapshot and keep IIS logs; hunt for User-Agent Halo2Shell/1.0, w3wp > wkhtmltoimage > cmd/powershell, outbound TCP 4444. If anything is found, rotate every secret stored in Halo from a clean machine and warn clients about suspicious ticket emails.",
    "source_name": "Huntress / Halo incident updates",
    "source_url": "https://www.huntress.com/blog/halo2shell-halopsa",
    "status": "Confirmed",
    "added_at": "2026-12-28T19:00:00+11:00",
-   "updated_at": "2026-12-29T07:30:00+11:00"
+   "updated_at": "2026-12-30T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-28-citrix-endpoint-management-cloud",
+   "disclosed": "2026-12-28",
+   "org": "Citrix Endpoint Management (cloud) – customer credentials and data stolen",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Some Citrix Endpoint Management (XenMobile) cloud customers; all told to rotate",
+   "data_exposed": "Citrix says an attacker exploited CVE-2026-90436 (Apache Axis 1.4) on 24 Dec 2026 to take over one Endpoint Management cloud server, then reached service credentials, customer databases and backups, copying customer data. Secrets stored in the service can include Active Directory and Entra ID account passwords, Wi-Fi and VPN passwords pushed to devices, and Apple device-management certificates and tokens. Citrix has rebuilt the service and rotated its own credentials. On-premises XenMobile servers are also being exploited (bulletin CTX697472).",
+   "action": "Citrix Endpoint Management cloud customers: assume stored credentials, keys and certificates are compromised and replace them – AD/Entra service accounts, Wi-Fi/VPN passwords, Apple push and DEP/ABM tokens, API keys – then review sign-ins for those accounts since 24 Dec. On-prem XenMobile: install 10.15 RP15 hotfix / 10.16 RP10 hotfix or later.",
+   "source_name": "Citrix / BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "status": "Confirmed",
+   "added_at": "2026-12-30T19:00:00+11:00",
+   "updated_at": "2026-12-30T19:00:00+11:00"
   },
   {
    "id": "2026-12-27-connectwise-portal-australia",
@@ -881,6 +897,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-17T16:27:00+11:00",
    "updated_at": "2026-12-17T16:27:00+11:00"
+  },
+  {
+   "id": "2026-12-17-sonicwall-sma1000-auth-bypass",
+   "disclosed": "2026-12-17",
+   "org": "SonicWall SMA 1000 – authentication bypass exploited (CVE-2026-152654)",
+   "sector": "Network security / remote access (global; used by Australian businesses)",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "SMA 6210, 7210 and 8200v on 12.4.x up to 12.4.3-03670",
+   "data_exposed": "SonicWall disclosed on 17 Dec 2026 a CVSS 9.8 authentication bypass in the management REST API of SMA 1000 remote-access appliances and reported suspected exploitation; CISA has since added it to its known-exploited list (29 Dec). Build 12.4.3-03670, released for October's SMA attacks, is still vulnerable. Fixed in platform hotfix 12.4.3-04052. Patching does not remove accounts, SSH keys or config changes an attacker already made.",
+   "action": "SMA 1000 owners: install hotfix 12.4.3-04052 now, restrict the management console to trusted networks, then check for unknown admin accounts, SSH keys and config changes and rotate appliance and VPN user credentials.",
+   "source_name": "SonicWall SNWLID-2026-0024 / BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+   "status": "Confirmed",
+   "added_at": "2026-12-17T09:00:00+11:00",
+   "updated_at": "2026-12-30T19:00:00+11:00"
   },
   {
    "id": "2026-12-17-san-churro",
