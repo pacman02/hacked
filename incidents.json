@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-30T07:30:00+11:00",
- "last_result": "2 new (PaperCut zero-days, Simplesat)",
+ "last_checked": "2026-12-30T12:00:00+11:00",
+ "last_result": "No new incidents",
  "incidents": [
   {
    "id": "2026-12-28-synnex-australia-partner-access",
