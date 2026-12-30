@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-30T19:00:00+11:00",
- "last_result": "2 new, 1 updated (Citrix CEM, SonicWall SMA1000, HaloPSA CVEs)",
+ "last_checked": "2026-12-31T07:30:00+11:00",
+ "last_result": "1 new, 2 updated (Yotpo and Bazaarvoice brand lists)",
  "incidents": [
   {
    "id": "2026-12-28-synnex-australia-partner-access",
@@ -337,6 +337,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-23T09:00:00+11:00",
    "updated_at": "2026-12-27T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-23-qld-health-iag-sharepoint",
+   "disclosed": "2026-12-23",
+   "org": "Queensland Health (Information Asset Group SharePoint – help-desk impersonation)",
+   "sector": "Government / Health",
+   "severity": "Low",
+   "affected": 20,
+   "affected_note": "Fewer than 20 staff (work contact details)",
+   "data_exposed": "Queensland Health says an attacker impersonated a help desk to get into a SharePoint site used by one of its groups, exposing the work contact details of fewer than 20 staff. Separate from Queensland Health's MAPLE, Learning On-Line and Everlight Radiology incidents.",
+   "action": "Organisations: make sure your help desk verifies callers before resetting passwords or MFA – help-desk impersonation is behind many recent breaches.",
+   "source_name": "Ironsights tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T09:00:00+11:00",
+   "updated_at": "2026-12-31T07:30:00+11:00"
   },
   {
    "id": "2026-12-23-priceline-pulse-rewards",
@@ -1065,14 +1081,14 @@
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
-   "affected_note": "Shoppers of affected online stores (number not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, Loop (earplugs), Beginning Boutique (former Yotpo customer; notified 27 Dec), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands).",
+   "affected_note": "Shoppers of 79+ affected online stores (number of people not disclosed)",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, Loop (earplugs), Beginning Boutique (former Yotpo customer; notified 27 Dec), Culture Kings (emailed customers 30 Dec), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands). The Ironsights tracker now counts 79 organisations notifying customers about the Yotpo breach.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-27T19:00:00+11:00"
+   "updated_at": "2026-12-31T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-warrigal-claim",
@@ -2469,18 +2485,18 @@
   {
    "id": "2026-12-01-bazaarvoice",
    "disclosed": "2026-12-01",
-   "org": "Bazaarvoice review platform (Officeworks, Bondi Sands, Miele, Designer Appliances, JB Hi-Fi and other retailers)",
+   "org": "Bazaarvoice review platform (Officeworks, JB Hi-Fi, Baby Bunting, Bondi Sands, Miele and other retailers)",
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
    "affected_note": "Shoppers who received review-request emails (number not disclosed)",
-   "data_exposed": "Global product-review platform Bazaarvoice disclosed that unauthorised individuals accessed data on its platform between 15 and 22 Oct 2026. Retailers hand it customer order details so it can email review requests, so shoppers who never wrote a review may be affected. ChannelNews reports JB Hi-Fi and Officeworks customers may be caught up; its Australian clients include many major retailers. Bazaarvoice has not said how many Australians are affected. Bondi Sands has since said some customer information was accessed and copied from Bazaarvoice, and Miele Australia is investigating after emails, order amounts, state and IP addresses of AU/NZ customers were exposed via Bazaarvoice. On 19 Dec Officeworks emailed customers confirming their email addresses, order IDs and customer-nominated nicknames were accessed via Bazaarvoice; it says no passwords, credit card or other payment details were accessed. This is separate from the Moorup trade-in incident. Designer Appliances has also confirmed customer names, emails, locations, IP addresses and purchase details were taken via Bazaarvoice (no card or ID data). On 22 Dec JB Hi-Fi emailed customers that names, email addresses, review nicknames, order IDs, order totals and IP-based location data may have been exposed via Bazaarvoice. Sparky Direct has also told customers first names, emails, order numbers, totals, city and state were exposed.",
+   "data_exposed": "Global product-review platform Bazaarvoice disclosed that unauthorised individuals accessed data on its platform between 15 and 22 Oct 2026. Retailers hand it customer order details so it can email review requests, so shoppers who never wrote a review may be affected. ChannelNews reports JB Hi-Fi and Officeworks customers may be caught up; its Australian clients include many major retailers. Bazaarvoice has not said how many Australians are affected. Bondi Sands has since said some customer information was accessed and copied from Bazaarvoice, and Miele Australia is investigating after emails, order amounts, state and IP addresses of AU/NZ customers were exposed via Bazaarvoice. On 19 Dec Officeworks emailed customers confirming their email addresses, order IDs and customer-nominated nicknames were accessed via Bazaarvoice; it says no passwords, credit card or other payment details were accessed. This is separate from the Moorup trade-in incident. Designer Appliances has also confirmed customer names, emails, locations, IP addresses and purchase details were taken via Bazaarvoice (no card or ID data). On 22 Dec JB Hi-Fi emailed customers that names, email addresses, review nicknames, order IDs, order totals and IP-based location data may have been exposed via Bazaarvoice. Sparky Direct has also told customers first names, emails, order numbers, totals, city and state were exposed. Baby Bunting and Brooks Running Australia have also confirmed customer names, emails, order details and partial IP addresses were exposed via Bazaarvoice.",
    "action": "Online shoppers: treat 'review your recent purchase' emails with caution and don't log in via their links. E-commerce clients: check whether you use Bazaarvoice and whether you've received a notice.",
    "source_name": "ABC News",
    "source_url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
    "status": "Confirmed",
    "added_at": "2026-12-01T09:00:00+11:00",
-   "updated_at": "2026-12-24T07:30:00+11:00"
+   "updated_at": "2026-12-31T07:30:00+11:00"
   },
   {
    "id": "2026-12-01-ai-card-theft-campaign",
