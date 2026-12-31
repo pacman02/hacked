@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-31T19:00:00+11:00",
- "last_result": "1 new (CommSec ID documents via AU10TIX)",
+ "last_checked": "2027-01-01T07:30:00+11:00",
+ "last_result": "1 new, 1 updated (Citrix NetScaler exploitation; HaloPSA CVE on CISA KEV)",
  "incidents": [
   {
    "id": "2026-12-31-equifax-australia-credit-files",
@@ -74,13 +74,13 @@
    "severity": "Critical",
    "affected": null,
    "affected_note": "All HaloPSA/HaloITSM customers; hosted patched 28 Dec; unpatched self-hosted servers being exploited",
-   "data_exposed": "On 27 Dec 2026 (~20:35 UTC) a researcher published a working, no-login exploit chain for HaloPSA (\"Halo2Shell\", rated 9.8 against 2.250.112, no CVE yet). It starts with an unauthenticated SQL injection at /api/tickets that creates an administrator API application, then runs code through the bundled wkhtmltoimage tool, reaching SYSTEM on the server. A compromised Halo server exposes the credentials it stores for Microsoft 365, RMM, payment and other integrations, and can email every client from a trusted address. Halo took all hosted instances offline at 22:37 UTC, patched the original flaw by 00:03 UTC and further flaws later, and says all hosted instances were patched and back online at 06:25 UTC on 28 Dec (investigation still open; some anonymous/unauthenticated functions disabled). UPDATE 28 Dec (10:58 ET): Halo says the exploit has been used against some unpatched self-hosted servers and strongly recommends self-hosted customers go offline and apply the patch; one report cites Huntress seeing 223 exploit requests against one unpatched organisation. Fixed self-hosted builds per Huntress: 2.250.115 (stable) and 2.264.9 (beta). NinjaOne is reported (unconfirmed) to have disabled its HaloPSA integration globally as a precaution. UPDATE 30 Dec: the flaws now have CVEs – CVE-2026-160777 (Halo2Shell, /api/tickets) and CVE-2026-160778 (CVSS 9.2, anonymous knowledge-base vote). Halo has taken trial instances offline until at least 5 Jan; its promised root-cause report is not out yet.",
+   "data_exposed": "On 27 Dec 2026 (~20:35 UTC) a researcher published a working, no-login exploit chain for HaloPSA (\"Halo2Shell\", rated 9.8 against 2.250.112, no CVE yet). It starts with an unauthenticated SQL injection at /api/tickets that creates an administrator API application, then runs code through the bundled wkhtmltoimage tool, reaching SYSTEM on the server. A compromised Halo server exposes the credentials it stores for Microsoft 365, RMM, payment and other integrations, and can email every client from a trusted address. Halo took all hosted instances offline at 22:37 UTC, patched the original flaw by 00:03 UTC and further flaws later, and says all hosted instances were patched and back online at 06:25 UTC on 28 Dec (investigation still open; some anonymous/unauthenticated functions disabled). UPDATE 28 Dec (10:58 ET): Halo says the exploit has been used against some unpatched self-hosted servers and strongly recommends self-hosted customers go offline and apply the patch; one report cites Huntress seeing 223 exploit requests against one unpatched organisation. Fixed self-hosted builds per Huntress: 2.250.115 (stable) and 2.264.9 (beta). NinjaOne is reported (unconfirmed) to have disabled its HaloPSA integration globally as a precaution. UPDATE 30 Dec: the flaws now have CVEs – CVE-2026-160777 (Halo2Shell, /api/tickets) and CVE-2026-160778 (CVSS 9.2, anonymous knowledge-base vote). Halo has taken trial instances offline until at least 5 Jan; its promised root-cause report is not out yet. UPDATE 31 Dec: CISA has added CVE-2026-160777 to its Known Exploited Vulnerabilities catalog. Researchers (Lupovis) also report an AI-assisted operation abused HaloPSA's anonymous ticket-creation API on hosted tenants 24 days before Halo2Shell went public, though with no evidence it knew of the flaw. Halo says it is continuing to harden anonymous endpoints with no further issues found so far.",
    "action": "Self-hosted (incl. test/UAT): keep offline until on 2.250.115 (stable) or 2.264.9 (beta) – confirm build under ? > About – then hunt for compromise before reconnecting. Hosted Halo: confirm portals, web forms, email-to-ticket and integrations work; check Configuration > Integrations > API for unknown API apps (esp. HALOPSA-OP-* 'HALOPSA operator temporary API key') and unexpected admin password changes. Self-hosted (incl. test/UAT): take offline or block POST /api/tickets and /api/kbarticle/vote until Halo's fixed build is installed; snapshot and keep IIS logs; hunt for User-Agent Halo2Shell/1.0, w3wp > wkhtmltoimage > cmd/powershell, outbound TCP 4444. If anything is found, rotate every secret stored in Halo from a clean machine and warn clients about suspicious ticket emails.",
    "source_name": "Huntress / Halo incident updates",
    "source_url": "https://www.huntress.com/blog/halo2shell-halopsa",
    "status": "Confirmed",
    "added_at": "2026-12-28T19:00:00+11:00",
-   "updated_at": "2026-12-30T19:00:00+11:00"
+   "updated_at": "2027-01-01T07:30:00+11:00"
   },
   {
    "id": "2026-12-28-citrix-endpoint-management-cloud",
@@ -321,6 +321,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-25T19:00:00+11:00",
    "updated_at": "2026-12-25T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-24-citrix-netscaler-exploitation",
+   "disclosed": "2026-12-24",
+   "org": "Citrix NetScaler ADC / Gateway – mass exploitation of CVE-2026-19490 and SVM flaw CVE-2026-141110",
+   "sector": "Network security / remote access (global; used by Australian businesses)",
+   "severity": "Critical",
+   "affected": null,
+   "affected_note": "Unpatched internet-facing NetScaler ADC/Gateway (SAML/AAA or Gateway configured) and NetScaler SVM",
+   "data_exposed": "On 24 Dec 2026 an operator scanned 9,337 NetScaler endpoints in 69 countries and exploited CVE-2026-19490 (SAML authentication bypass, CVSS 9.3, patched in August and already on CISA's exploited list), taking 94 sessions in 8 seconds. Separately, Citrix's 10 Dec bulletins (CTX697390, CTX697402) fixed six critical NetScaler flaws, and CVE-2026-141110 (NetScaler SVM authentication bypass, CVSS 9.4) was exploited in a suspected AI-driven intrusion reported on 15 Dec.",
+   "action": "NetScaler owners: confirm ADC/Gateway are on builds covering CVE-2026-19490 and the 10 Dec bulletins (SVM 14.1-73.64 / 13.1-64.43 or later), keep SVM/management interfaces off the internet, kill active sessions after patching, and review for unknown admin accounts, web shells and log tampering.",
+   "source_name": "SOCRadar / Field Effect / Citrix",
+   "source_url": "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+   "status": "Confirmed",
+   "added_at": "2026-12-24T09:00:00+11:00",
+   "updated_at": "2027-01-01T07:30:00+11:00"
   },
   {
    "id": "2026-12-23-wehi-blood-donor-claim",
