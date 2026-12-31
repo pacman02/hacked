@@ -1,7 +1,23 @@
 {
- "last_checked": "2026-12-31T07:30:00+11:00",
- "last_result": "1 new, 2 updated (Yotpo and Bazaarvoice brand lists)",
+ "last_checked": "2026-12-31T12:00:00+11:00",
+ "last_result": "1 new, 1 updated (Equifax credit files; ConnectWise AU portal offline again)",
  "incidents": [
+  {
+   "id": "2026-12-31-equifax-australia-credit-files",
+   "disclosed": "2026-12-31",
+   "org": "Equifax Australia – credit files accessed with a lender's credentials",
+   "sector": "Finance / Credit reporting",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Number not disclosed; at least 10 people notified (fraudulent $1,000 loan attempts)",
+   "data_exposed": "Equifax confirmed an unauthorised third party used login credentials assigned to one of its lending customers to access individual credit files over three days. Credit files hold identity details, past credit applications and credit ratings, and the access was followed by attempts to take out $1,000 loans in people's names. Notices began arriving around Christmas. The lender named in alerts, Pepper Money, says it did not request the checks and its systems were not compromised. Equifax says it has disabled the access, found no sign its own systems were compromised, and will write to affected people and place blocks on their credit reports.",
+   "action": "Watch for an Equifax letter. Anyone worried can request a free credit ban (with Equifax, Experian and illion), check their credit report for unfamiliar enquiries or accounts, and treat calls or texts about loans they didn't apply for as possible scams.",
+   "source_name": "ABC News",
+   "source_url": "https://abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+   "status": "Confirmed",
+   "added_at": "2026-12-31T12:00:00+11:00",
+   "updated_at": "2026-12-31T12:00:00+11:00"
+  },
   {
    "id": "2026-12-28-synnex-australia-partner-access",
    "disclosed": "2026-12-28",
@@ -73,14 +89,14 @@
    "sector": "MSP software (global; used by Australian MSPs and their clients)",
    "severity": "Medium",
    "affected": null,
-   "affected_note": "A limited number of ConnectWise partners in Australia",
-   "data_exposed": "ConnectWise detected suspicious activity on certain database servers in Australia and took the ConnectWise Portal for Australia (and services that depend on it) offline. It says the activity is contained and the portal was restored (update 27 Dec, 14:55 UTC). As a precaution it reset the PSA Classic integration API keys of a limited number of Australian partners. PSA (Manage) accessed independently of the Portal was not affected, and products outside Australia were not impacted. ConnectWise has not said whether any data was taken.",
-   "action": "Australian ConnectWise partners: watch for ConnectWise's direct contact, reconnect PSA Classic integrations with new keys per its setup guide, and review PSA API member activity for anything unexpected.",
+   "affected_note": "ConnectWise partners in Australia (Portal console offline again since 30 Dec)",
+   "data_exposed": "UPDATE 30–31 Dec: ConnectWise observed further suspicious activity on database servers in Australia and on 30 Dec took the database and web servers behind the ConnectWise Portal for Australia offline again while it rebuilds them; the portal was still down early on 31 Dec. Partners cannot reach the Platform console, but core RMM operations (monitoring, patching, alerting, ScreenConnect remote access and PSA ticketing) continue; ScreenConnect is reachable directly or via ConnectWise Home. ConnectWise detected suspicious activity on certain database servers in Australia and took the ConnectWise Portal for Australia (and services that depend on it) offline. It says the activity is contained and the portal was restored (update 27 Dec, 14:55 UTC). As a precaution it reset the PSA Classic integration API keys of a limited number of Australian partners. PSA (Manage) accessed independently of the Portal was not affected, and products outside Australia were not impacted. ConnectWise has not said whether any data was taken.",
+   "action": "Australian ConnectWise partners: use ScreenConnect directly or ConnectWise Home while the Portal is down, don't follow 'portal restored' links in unexpected emails, and after it returns reconnect integrations with new keys and review PSA API member activity. Australian ConnectWise partners: watch for ConnectWise's direct contact, reconnect PSA Classic integrations with new keys per its setup guide, and review PSA API member activity for anything unexpected.",
    "source_name": "ConnectWise Trust Center",
    "source_url": "https://www.connectwise.com/company/trust/advisories",
-   "status": "Confirmed",
+   "status": "Investigating",
    "added_at": "2026-12-28T07:30:00+11:00",
-   "updated_at": "2026-12-28T07:30:00+11:00"
+   "updated_at": "2026-12-31T12:00:00+11:00"
   },
   {
    "id": "2026-12-26-rewst-classic",
