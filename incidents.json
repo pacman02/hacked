@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-31T12:00:00+11:00",
- "last_result": "1 new, 1 updated (Equifax credit files; ConnectWise AU portal offline again)",
+ "last_checked": "2026-12-31T19:00:00+11:00",
+ "last_result": "1 new (CommSec ID documents via AU10TIX)",
  "incidents": [
   {
    "id": "2026-12-31-equifax-australia-credit-files",
@@ -17,6 +17,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-31T12:00:00+11:00",
    "updated_at": "2026-12-31T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-31-commsec-au10tix",
+   "disclosed": "2026-12-31",
+   "org": "CommSec (Commonwealth Bank) – passport and photo-ID images stolen via ID-check provider AU10TIX",
+   "sector": "Finance / Share trading",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Undisclosed number of CommSec customers (a subset with international trading accounts)",
+   "data_exposed": "CommSec began notifying customers on 30 Dec 2026 that copies of their passports or photo ID – in at least one case with the selfie taken for the identity check – were stolen in a November breach at AU10TIX, a Dutch-Israeli identity-verification provider. AU10TIX says it found and fixed the flaw on 25 Nov and disclosed the breach on 5 Dec; CommSec says it learned it was affected on 21 Dec. CommBank has not said how many customers are affected. Coinbase, Saxo Bank and Payoneer have also confirmed customers were exposed in the AU10TIX breach.",
+   "action": "Affected CommSec customers: report the passport as compromised to the Australian Passport Office (and driver licence to your state road agency), consider a free credit ban, and watch for identity-theft attempts and scam calls using your ID details. Businesses: ask your ID-verification (KYC) providers whether they use AU10TIX.",
+   "source_name": "ABC News / The Canberra Times (AAP)",
+   "source_url": "https://www.theleader.com.au/story/9415877/australian-share-traders-alerted-over-data-breach/",
+   "status": "Confirmed",
+   "added_at": "2026-12-31T19:00:00+11:00",
+   "updated_at": "2026-12-31T19:00:00+11:00"
   },
   {
    "id": "2026-12-28-synnex-australia-partner-access",
