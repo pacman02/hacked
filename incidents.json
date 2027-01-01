@@ -1,6 +1,6 @@
 {
- "last_checked": "2027-01-02T04:40:00+11:00",
- "last_result": "No new incidents",
+ "last_checked": "2027-01-02T07:30:00+11:00",
+ "last_result": "30 added from full-year cross-check (incl. La Trobe, Airtasker), Yotpo list updated",
  "incidents": [
   {
    "affected": 4300,
@@ -465,6 +465,22 @@
    "status": "Unverified claim",
    "added_at": "2026-12-24T07:30:00+11:00",
    "updated_at": "2026-12-24T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-23-sw-accountants-advisors",
+   "disclosed": "2026-12-23",
+   "org": "SW Accountants & Advisors",
+   "sector": "Accounting",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "One staff account was accessed without authorisation, and some tax file numbers were involved. A '2027 Dataleaks' listing has also been reported.",
+   "action": "Clients: watch for ATO-themed scams and unexpected myGov changes; consider asking the ATO about extra identity protections if your TFN was involved. Accounting firms: enforce phishing-resistant MFA on every staff mailbox.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-23T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-12-23-smith-family-funraisin",
@@ -1257,14 +1273,14 @@
    "sector": "SaaS / Retail",
    "severity": "Medium",
    "affected": null,
-   "affected_note": "Shoppers of 79+ affected online stores (number of people not disclosed)",
-   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, Loop (earplugs), Beginning Boutique (former Yotpo customer; notified 27 Dec), Culture Kings (emailed customers 30 Dec), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands). The Ironsights tracker now counts 79 organisations notifying customers about the Yotpo breach.",
+   "affected_note": "Shoppers of 85+ affected online stores (number of people not disclosed)",
+   "data_exposed": "Dozens of Australian retailers have now told customers their data may have been exposed in a breach at Yotpo, a third-party e-commerce reviews/loyalty provider used by more than 35,000 brands: Kmart (see separate entry), David Jones, Bonds, Kathmandu, Rip Curl, Bras N Things, Strandbags, Mocka, Kidstuff, Billini, Bed Threads, The Future Collective Company (Nourished Life, Flora & Fauna), Simone Perele, Kikki.K, Selfie Leslie, Mode Mischief, Sheet Society, 4WD Supacentre, Decjuba, Alpha-H, SABA, Sportscraft, Purebaby, Antler, LSKD, Quad Lock, JAG, Huxbaby, Muscle Nation, P.E Nation, Meshki, Mr Vitamins, INDUSTRIE, Archies, Bulk Nutrients, Nala, Inglewood Coffee Roasters, Unison Label, and Pushys (some no longer Yotpo customers but historic data still exposed), Aje, AS Colour, Beacon Lighting, gift retailer Gift (TCN Group), IKEA Australia (customers who reviewed products in 2024 or earlier), Minimax, Maggie Beer Holdings (Maggie Beer, The Hamper Emporium, Gifts Australia), Ecosa, Boori, Dr. Dough Donuts, MX Store, ALEXANDRA, Surf Dive 'n Ski, Oboz (KMD Brands), MTB Direct, Orange Sherbet, PetPost, Petal & Pup, Fantastic Furniture (emailed customers 22 Dec), Supplement Mart, Tommee Tippee, I.AM.GIA, Tiger Mist, Sheridan Outlet, Loop (earplugs), Beginning Boutique (former Yotpo customer; notified 27 Dec), Culture Kings (emailed customers 30 Dec), and Authentic Brands Group labels Quiksilver, Billabong, Roxy and Volcom, Sydney coffee roaster Pablo & Rusty's, Princess Polly, Showpo, Hello Molly, Macro Mike, ToniMay, Henne, Early Settler, Go-To Skincare (no longer a Yotpo customer), swimwear brand Bydee, disability and continence supplier Independence Australia, Patagonia (which has eight Australian stores), plus overseas brands such as Barnes & Noble and Ledger and NZ retailers NZ Muscle and Kowtow. Yotpo says a third party accessed internal data systems and downloaded order-related data, contained as of 14 Dec. Depending on the retailer, data can include names, emails, phone numbers, postal addresses and order details. Payment cards are not reported as affected. Customers have also reported Yotpo-related notices from DB Cosmetics, Commonry, Hairhouse, Price Attack, endota, Creswick Woollen Mills, Eckersley's, AMF Magnetics, Crop Shop Boutique, Mingle Seasoning, Sportsgirl, Mizuno and Frank Body (not yet confirmed by the brands). Also notified (per the Ironsights tracker): Farmers Pick, City Chic, Elk The Label, Pace Athletic, Nudie Jeans and TEAMM8. The Ironsights tracker now counts 79+ organisations notifying customers about the Yotpo breach.",
    "action": "Online shoppers at these brands: expect convincing fake order, delivery or review-request emails. Shopify and e-commerce clients: check whether you use Yotpo and whether you've had an impact notice, and rotate any Yotpo API keys.",
    "source_name": "SmartCompany / ironsights tracker (updated 18 Dec)",
    "source_url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more",
    "status": "Confirmed",
    "added_at": "2026-12-16T14:48:00+11:00",
-   "updated_at": "2026-12-31T07:30:00+11:00"
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-warrigal-claim",
@@ -1345,6 +1361,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-16T18:23:00+11:00",
    "updated_at": "2026-12-16T18:23:00+11:00"
+  },
+  {
+   "id": "2026-12-16-macpherson-kelley",
+   "disclosed": "2026-12-16",
+   "org": "Macpherson Kelley (law firm)",
+   "sector": "Legal",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "The firm says one staff member's account was compromised, exposing mostly internal operational material and limited personal information, much of it more than 20 years old.",
+   "action": "Clients: treat unexpected emails about trust account or bank detail changes as suspicious – call the firm on a known number.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-16T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-12-16-hearing-australia",
@@ -1489,6 +1521,22 @@
    "status": "Investigating",
    "added_at": "2026-12-15T16:27:00+11:00",
    "updated_at": "2026-12-15T16:27:00+11:00"
+  },
+  {
+   "id": "2026-12-15-sydney-eye-hospital-foundation",
+   "disclosed": "2026-12-15",
+   "org": "Sydney Eye Hospital Foundation (Funraisin donation platform)",
+   "sector": "Charity / health fundraising",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "People who donated by card on 20–29 Nov or 3–5 Dec 2026",
+   "data_exposed": "Linked to the incident at donation platform Funraisin (separate entry). Card details, names, phone numbers and emails of people who gave by card on 20–29 Nov or 3–5 Dec 2026 may have been exposed; still under investigation.",
+   "action": "Donors in those dates: check card statements and ask your bank to reissue the card if worried.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Investigating",
+   "added_at": "2026-12-15T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-12-15-nsw-police-website-provider",
@@ -1795,6 +1843,22 @@
    "updated_at": "2026-12-13T04:58:00+11:00"
   },
   {
+   "id": "2026-12-12-legal-aid-queensland",
+   "disclosed": "2026-12-12",
+   "org": "Legal Aid Queensland",
+   "sector": "Government / legal",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "About 800 documents",
+   "data_exposed": "A phishing attack gave access to about 800 mostly administrative documents.",
+   "action": "Clients: be wary of emails or calls claiming to be Legal Aid Queensland asking for details or payment.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-12T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-12-energy-queensland-metering-portal",
    "disclosed": "2026-12-12",
    "org": "Energy Queensland / Yurika (household meter portal)",
@@ -2051,6 +2115,22 @@
    "updated_at": "2026-12-10T18:00:00+11:00"
   },
   {
+   "id": "2026-12-10-my-aged-care",
+   "disclosed": "2026-12-10",
+   "org": "My Aged Care – client records viewed after referrals closed",
+   "sector": "Government / aged care",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Client records were viewed by an aged care provider after the referrals had closed.",
+   "action": "My Aged Care clients and families: report any unexpected contact from providers you didn't choose.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-10T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-10-mind-australia",
    "disclosed": "2026-12-10",
    "org": "Mind Australia",
@@ -2225,6 +2305,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-10T22:35:00+11:00",
    "updated_at": "2026-12-10T22:35:00+11:00"
+  },
+  {
+   "id": "2026-12-10-beautyheaven",
+   "disclosed": "2026-12-10",
+   "org": "beautyheaven (beauty community site)",
+   "sector": "Online community",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Members were emailed about a security incident; the data involved hasn't been stated.",
+   "action": "Members: change your beautyheaven password and any reused elsewhere, and watch for phishing.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Investigating",
+   "added_at": "2026-12-10T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-12-10-abnormal-beauty",
@@ -2483,6 +2579,22 @@
    "updated_at": "2026-12-11T00:50:00+11:00"
   },
   {
+   "id": "2026-12-05-medmate-telehealth-platform",
+   "disclosed": "2026-12-05",
+   "org": "Medmate telehealth platform",
+   "sector": "Healthcare / telehealth",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Unauthorised access to the telehealth platform; the data involved hasn't been specified.",
+   "action": "Users: watch for scam messages about prescriptions or appointments; only log in through the official app.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Investigating",
+   "added_at": "2026-12-05T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-04-woolworths",
    "disclosed": "2026-12-04",
    "org": "Woolworths Group",
@@ -2643,6 +2755,38 @@
    "updated_at": "2026-12-10T00:10:00+11:00"
   },
   {
+   "id": "2026-12-02-engineers-australia",
+   "disclosed": "2026-12-02",
+   "org": "Engineers Australia – member portal",
+   "sector": "Professional body",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Assessment information could be reached through the member portal without proper login checks.",
+   "action": "Members: watch for phishing using your membership or assessment details.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-02T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
+   "id": "2026-12-02-chung-wah-community-care",
+   "disclosed": "2026-12-02",
+   "org": "Chung Wah Community Care",
+   "sector": "Community / aged care",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Information on an internal platform was accessed by automated AI programs.",
+   "action": "Clients and families: be wary of unexpected contact that quotes your care details.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-12-02T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-12-01-lorna-jane",
    "disclosed": "2026-12-01",
    "org": "Lorna Jane",
@@ -2705,6 +2849,22 @@
    "status": "Investigating",
    "added_at": "2026-12-12T07:33:00+11:00",
    "updated_at": "2026-12-12T07:33:00+11:00"
+  },
+  {
+   "id": "2026-11-27-la-trobe-university",
+   "disclosed": "2026-11-27",
+   "org": "La Trobe University (Turnitin supplier breach)",
+   "sector": "Education",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "La Trobe students (number not disclosed)",
+   "data_exposed": "La Trobe told students on 27 Nov 2026 that Turnitin, its assessment platform, had unauthorised access to some of its systems between 1 Oct and 23 Nov 2026 and that some data was taken from La Trobe's Turnitin environment. It may include names and student emails, assignment titles and similarity scores, and location details stored in photos in assignments. Turnitin says there's no sign submitted work was accessed and it holds no ID or bank details. Murdoch University (separate entry) was also affected.",
+   "action": "Students: expect phishing that pretends to be Turnitin or the university. Schools and universities: check whether Turnitin told you your tenant was affected, and strip location data from photos students submit.",
+   "source_name": "La Trobe University",
+   "source_url": "https://www.latrobe.edu.au/mylatrobe/important-information-about-turnitin/",
+   "status": "Confirmed",
+   "added_at": "2026-11-27T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-11-26-flight-centre",
@@ -2787,6 +2947,22 @@
    "updated_at": "2026-12-27T12:10:00+11:00"
   },
   {
+   "id": "2026-11-23-hazelbrook-general-practice",
+   "disclosed": "2026-11-23",
+   "org": "Hazelbrook General Practice",
+   "sector": "Healthcare (GP clinic)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "The clinic's reception email mailbox was accessed by an unknown third party.",
+   "action": "Patients: be wary of emails appearing to come from the practice; medical practices: MFA on shared reception mailboxes.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-11-23T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-11-20-hitachi-vantara",
    "disclosed": "2026-11-20",
    "org": "Hitachi Vantara",
@@ -2865,6 +3041,22 @@
    "status": "Investigating",
    "added_at": "2026-11-16T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-11-16-waterman-group-australia",
+   "disclosed": "2026-11-16",
+   "org": "Waterman Group Australia",
+   "sector": "Professional services",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Part of the firm's IT systems was accessed by an unauthorised third party.",
+   "action": "Clients: verify any bank-detail change requests by phone.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Investigating",
+   "added_at": "2026-11-16T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-11-16-snowys-camping",
@@ -2947,6 +3139,22 @@
    "updated_at": "2026-12-18T08:30:00+11:00"
   },
   {
+   "id": "2026-11-14-airtasker",
+   "disclosed": "2026-11-14",
+   "org": "Airtasker – customer support system",
+   "sector": "Online marketplace",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Customers who contacted support (those affected were emailed)",
+   "data_exposed": "Airtasker found on 10 Nov 2026, and closed the same day, unauthorised access to a system it uses to manage customer support enquiries; some customer information was downloaded. For most people that was name, email, phone and the content of their support enquiries, but some support tickets contained identity documents, card numbers or passwords that users had sent. Card details stored in Airtasker accounts were not involved, and accounts generally weren't accessed.",
+   "action": "Affected users: if you ever sent ID, a card number or a password to Airtasker support, treat it as exposed – change the password, watch the card, and consider a credit ban if ID was sent. Businesses: never let staff or customers paste IDs or card numbers into helpdesk tickets.",
+   "source_name": "Airtasker help centre",
+   "source_url": "https://support.airtasker.com/hc/en-gb/articles/64280722804505-November-2026-Third-Party-Security-Incident",
+   "status": "Confirmed",
+   "added_at": "2026-11-14T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-11-12-expedia",
    "disclosed": "2026-11-12",
    "org": "Expedia Group",
@@ -2977,6 +3185,22 @@
    "status": "Confirmed",
    "added_at": "2026-11-01T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-11-11-zenith-payments",
+   "disclosed": "2026-11-11",
+   "org": "Zenith Payments",
+   "sector": "Financial services (payments)",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Unauthorised activity confirmed; data types not stated.",
+   "action": "Merchants using Zenith: watch for fake invoices and payment-redirection emails.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-11-11T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-11-11-vcaa",
@@ -3155,6 +3379,22 @@
    "updated_at": "2026-12-11T23:30:00+11:00"
   },
   {
+   "id": "2026-10-30-the-calile-hotel",
+   "disclosed": "2026-10-30",
+   "org": "The Calile Hotel – loyalty app server",
+   "sector": "Hospitality",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "An external server supporting the hotel's loyalty app was accessed by an unknown party.",
+   "action": "Loyalty members: change your password and watch for booking-themed phishing.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-10-30T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-11-01-epichealth-medical-clinics",
    "disclosed": "2026-10-27",
    "org": "Epichealth Medical Clinics",
@@ -3251,6 +3491,22 @@
    "updated_at": "2026-12-11T23:30:00+11:00"
   },
   {
+   "id": "2026-10-16-poole-group",
+   "disclosed": "2026-10-16",
+   "org": "Poole Group",
+   "sector": "Professional services",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Listed on the LockBit ransomware leak site; data not described.",
+   "action": "Clients: verify payment requests by phone.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-10-16T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-10-16-connectwise-cloud-backup",
    "disclosed": "2026-10-16",
    "org": "ConnectWise Cloud Backup (formerly SkyKick) – M365 app identities abused",
@@ -3281,6 +3537,22 @@
    "status": "Unverified claim",
    "added_at": "2026-10-15T09:00:00+11:00",
    "updated_at": "2026-12-19T07:30:00+11:00"
+  },
+  {
+   "id": "2026-10-15-australian-psychological-society",
+   "disclosed": "2026-10-15",
+   "org": "Australian Psychological Society",
+   "sector": "Professional body",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Part of a system was accessed and member logins were suspended.",
+   "action": "Members: reset your APS password when prompted and watch for phishing.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-10-15T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-10-01-canva",
@@ -3507,6 +3779,38 @@
    "updated_at": "2026-12-26T07:30:00+11:00"
   },
   {
+   "id": "2026-09-08-verve-portraits",
+   "disclosed": "2026-09-08",
+   "org": "Verve Portraits",
+   "sector": "Photography",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Client photos and business data, claimed by the Settra group.",
+   "action": "Clients: watch for extortion or scam messages referencing your photos.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-09-08T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
+   "id": "2026-09-08-macquarrie-corporation",
+   "disclosed": "2026-09-08",
+   "org": "Macquarrie Corporation",
+   "sector": "Machinery / engineering",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Company and customer data, claimed stolen by the Storm group.",
+   "action": "Customers: be wary of invoices or bank-change emails claiming to be from Macquarrie.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-09-08T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-09-01-mathspace",
    "disclosed": "2026-09-07",
    "org": "Mathspace",
@@ -3553,6 +3857,38 @@
    "status": "Confirmed",
    "added_at": "2026-09-03T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-09-03-nsw-health",
+   "disclosed": "2026-09-03",
+   "org": "NSW Health – MedusaLocker claim (denied)",
+   "sector": "Government / health",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "MedusaLocker claims historical patient data from 1999 to 2026; NSW Health denies the claim.",
+   "action": "Patients: be wary of anyone contacting you quoting NSW Health records.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Unverified claim",
+   "added_at": "2026-09-03T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
+   "id": "2026-09-02-asahi",
+   "disclosed": "2026-09-02",
+   "org": "Asahi – Australian employee data (claim)",
+   "sector": "Manufacturing / beverages",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Australian Asahi employees (claimed)",
+   "data_exposed": "A threat actor claims to hold Australian Asahi employee data; not confirmed by the company.",
+   "action": "Asahi staff: watch for scams using HR details.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Unverified claim",
+   "added_at": "2026-09-02T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-09-01-stake-drivewealth",
@@ -3795,6 +4131,22 @@
    "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
+   "id": "2026-07-31-contact-group",
+   "disclosed": "2026-07-31",
+   "org": "Contact Group",
+   "sector": "Building services",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Part of the IT environment was affected; data not specified.",
+   "action": "Customers: verify payment requests by phone.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-07-31T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-07-27-west-african-resources",
    "disclosed": "2026-07-27",
    "org": "West African Resources",
@@ -3857,6 +4209,22 @@
    "status": "Confirmed",
    "added_at": "2026-07-01T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-07-13-royal-foods",
+   "disclosed": "2026-07-13",
+   "org": "Royal Foods",
+   "sector": "Food & agriculture",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Part of the internal IT environment was accessed; data not specified.",
+   "action": "Suppliers and customers: verify bank-detail change requests by phone.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-07-13T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-07-01-townsville-christian-college",
@@ -4115,6 +4483,22 @@
    "updated_at": "2026-12-11T23:30:00+11:00"
   },
   {
+   "id": "2026-06-01-tripod-farmers-group",
+   "disclosed": "2026-06-01",
+   "org": "Tripod Farmers Group",
+   "sector": "Food & agriculture",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Ransomware data theft; listed by Qilin after access around February 2026.",
+   "action": "Staff and suppliers: watch for scams using payroll or invoice details.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-06-01T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-06-01-reynella-east-college",
    "disclosed": "2026-06-01",
    "org": "Reynella East College (SA)",
@@ -4211,6 +4595,22 @@
    "updated_at": "2026-12-11T11:48:00+11:00"
   },
   {
+   "id": "2026-05-13-nsw-environment-protection-authority",
+   "disclosed": "2026-05-13",
+   "org": "NSW Environment Protection Authority – public register",
+   "sector": "Government",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Dangerous goods, radiation and pesticides licence documents were exposed on the public register.",
+   "action": "Licence holders: watch for scams quoting your licence details.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-05-13T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
    "id": "2026-05-06-champion-homes",
    "disclosed": "2026-05-06",
    "org": "Champion Homes",
@@ -4225,6 +4625,38 @@
    "status": "Confirmed",
    "added_at": "2026-05-06T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-05-05-scope-systems",
+   "disclosed": "2026-05-05",
+   "org": "Scope Systems (IT provider for mining; Pronto Xi hosting)",
+   "sector": "IT services",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Hosted services including Pronto Xi were disrupted; no data theft stated.",
+   "action": "Businesses using hosted ERP: make sure your provider has tested restores and an offline backup.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Resolved",
+   "added_at": "2026-05-05T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
+   "id": "2026-05-05-gregory-jewellers",
+   "disclosed": "2026-05-05",
+   "org": "Gregory Jewellers",
+   "sector": "Retail",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Data claimed stolen by the Kairos group (about 574 GB claimed); under investigation.",
+   "action": "Customers: watch for scam messages quoting past purchases.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Investigating",
+   "added_at": "2026-05-05T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-05-05-als",
@@ -4305,6 +4737,22 @@
    "status": "Confirmed",
    "added_at": "2026-04-14T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-04-11-mastercom",
+   "disclosed": "2026-04-11",
+   "org": "Mastercom",
+   "sector": "Telecommunications",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "Customer, HR and financial data published by INC Ransom.",
+   "action": "Customers: watch for scams using account details; verify any bank-change request.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Investigating",
+   "added_at": "2026-04-11T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-04-01-generation-development",
@@ -4449,6 +4897,38 @@
    "status": "Confirmed",
    "added_at": "2026-02-12T09:00:00+11:00",
    "updated_at": "2026-12-11T23:30:00+11:00"
+  },
+  {
+   "id": "2026-02-11-aeromedical-society-of-australasia",
+   "disclosed": "2026-02-11",
+   "org": "Aeromedical Society of Australasia",
+   "sector": "Not-for-profit",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "LockBit leak-site post with data publication threatened.",
+   "action": "Members: watch for phishing.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Confirmed",
+   "added_at": "2026-02-11T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
+  },
+  {
+   "id": "2026-02-04-ansell-limited",
+   "disclosed": "2026-02-04",
+   "org": "Ansell Limited (claim)",
+   "sector": "Manufacturing",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Not disclosed",
+   "data_exposed": "The 0apt group claims product formulas and supply-chain contracts; not confirmed by the company.",
+   "action": "Suppliers: verify any contract or payment change requests.",
+   "source_name": "Ironsights 2026 tracker",
+   "source_url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+   "status": "Unverified claim",
+   "added_at": "2026-02-04T09:00:00+11:00",
+   "updated_at": "2027-01-02T07:30:00+11:00"
   },
   {
    "id": "2026-01-15-vic-dept-education",
