@@ -1,6 +1,6 @@
 {
- "last_checked": "2027-01-01T07:30:00+11:00",
- "last_result": "1 new, 1 updated (Citrix NetScaler exploitation; HaloPSA CVE on CISA KEV)",
+ "last_checked": "2027-01-01T12:00:00+11:00",
+ "last_result": "2 new (Zoho customer records; VMware vCenter flaw exploited)",
  "incidents": [
   {
    "id": "2026-12-31-equifax-australia-credit-files",
@@ -33,6 +33,38 @@
    "status": "Confirmed",
    "added_at": "2026-12-31T19:00:00+11:00",
    "updated_at": "2026-12-31T19:00:00+11:00"
+  },
+  {
+   "id": "2026-12-30-zoho-customer-records",
+   "disclosed": "2026-12-30",
+   "org": "Zoho – customer records copied after employee accounts hijacked",
+   "sector": "SaaS (global; used by Australian businesses)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "A limited set of Zoho customers (number not disclosed)",
+   "data_exposed": "Zoho said on 30 Dec 2026 that a social-engineering attack compromised two employees' work accounts, and one was used to copy data from its internal customer-records system. Copied records may include business contact details (names, job titles, phone numbers, emails, company addresses), billing and subscription details, and records of communications with Zoho's sales and support teams. Zoho says customer logins and data stored in Zoho applications were not affected, and it has secured the accounts.",
+   "action": "Zoho customers (Zoho One, Books, CRM, Mail etc.): expect convincing fake Zoho invoices, renewal notices or payment-change requests – verify any billing request inside your Zoho admin console, not via email links, and warn finance staff and Zoho account admins.",
+   "source_name": "Zoho security notice / The Hacker News",
+   "source_url": "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/",
+   "status": "Confirmed",
+   "added_at": "2027-01-01T12:00:00+11:00",
+   "updated_at": "2027-01-01T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-30-vmware-vcenter-cve-2026-149566",
+   "disclosed": "2026-12-30",
+   "org": "VMware vCenter – command-injection flaw CVE-2026-149566 exploited",
+   "sector": "MSP software (global; used by Australian MSPs and their clients)",
+   "severity": "High",
+   "affected": null,
+   "affected_note": "Unpatched VMware vCenter Server",
+   "data_exposed": "CISA added CVE-2026-149566, a command-injection flaw in VMware vCenter Server that an authenticated administrator-level user can use to run commands, to its Known Exploited Vulnerabilities catalog on 30 Dec 2026, meaning it is being used in real attacks. vCenter compromise is a common step before ransomware encrypts virtual machines.",
+   "action": "vCenter owners: apply Broadcom's fix for CVE-2026-149566, keep vCenter off the internet and user networks, review vCenter admin and SSO accounts for unknown users, and make sure backups of VMs are offline or immutable.",
+   "source_name": "CISA KEV (via MSP Incidents)",
+   "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "status": "Confirmed",
+   "added_at": "2027-01-01T12:00:00+11:00",
+   "updated_at": "2027-01-01T12:00:00+11:00"
   },
   {
    "id": "2026-12-28-synnex-australia-partner-access",
