@@ -1,6 +1,6 @@
 {
- "last_checked": "2027-01-02T07:30:00+11:00",
- "last_result": "30 added from full-year cross-check (incl. La Trobe, Airtasker), Yotpo list updated",
+ "last_checked": "2027-01-02T12:00:00+11:00",
+ "last_result": "No new incidents, 1 updated (Cabrini Health)",
  "incidents": [
   {
    "affected": 4300,
@@ -2698,13 +2698,13 @@
    "severity": "Medium",
    "affected": null,
    "affected_note": "Not disclosed. Hacker claims ~178,000 patient encounter rows (FY2018–19)",
-   "data_exposed": "Cabrini confirmed a cyber incident involving unauthorised access to a single staff account. It told Cyber Daily on 16 Dec that the compromise reached patient health management data. On 9 Dec it texted patients that most data was administrative/business but included limited patient information. The '2027 Dataleaks' group claims patient encounter records, emergency contacts and billing files; those volumes are not verified.",
+   "data_exposed": "UPDATE 1 Jan 2027: a second, newer ransomware group, Wasp, listed Cabrini Health on its leak site with a 15 January publication deadline. It has not described any data; not confirmed by Cabrini, and it may be a re-listing of the earlier incident. Earlier: Cabrini confirmed a cyber incident involving unauthorised access to a single staff account. It told Cyber Daily on 16 Dec that the compromise reached patient health management data. On 9 Dec it texted patients that most data was administrative/business but included limited patient information. The '2027 Dataleaks' group claims patient encounter records, emergency contacts and billing files; those volumes are not verified.",
    "action": "Patients: be alert to scam contact quoting Cabrini visits or billing. Health businesses: a single compromised staff account was the entry point; enforce MFA and monitor for unusual mailbox/account activity.",
    "source_name": "Cyber Daily (exclusive)",
    "source_url": "https://www.cyberdaily.au/security/14599-exclusive-cabrini-health-investigating-cyber-incident-following-2027-dataleaks-hack-claims",
    "status": "Confirmed",
    "added_at": "2026-12-09T15:30:00+11:00",
-   "updated_at": "2026-12-16T18:23:00+11:00"
+   "updated_at": "2027-01-02T12:00:00+11:00"
   },
   {
    "id": "2026-12-03-albury-wodonga-health",
