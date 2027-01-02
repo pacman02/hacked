@@ -1,7 +1,39 @@
 {
- "last_checked": "2027-01-02T12:00:00+11:00",
- "last_result": "No new incidents, 1 updated (Cabrini Health)",
+ "last_checked": "2027-01-02T19:00:00+11:00",
+ "last_result": "4 new (WA FuelWatch, Summ, Energy Queensland recruitment provider, Plaud)",
  "incidents": [
+  {
+   "id": "2027-01-01-wa-dlgirs-fuelwatch",
+   "disclosed": "2027-01-01",
+   "org": "WA Dept of Local Government, Industry Regulation and Safety – FuelWatch",
+   "sector": "Government (WA)",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "WA motorists and fuel retailers (service disruption)",
+   "data_exposed": "The department detected cyber activity and shut the FuelWatch website and some other systems as a precaution while it reviews security before restoring them. No data loss has been reported.",
+   "action": "Fuel retailers: keep records of price notifications made by other means while FuelWatch is down, and ignore emails or texts claiming to be from FuelWatch or Consumer Protection asking you to log in.",
+   "source_name": "Assured Australian Breach and Attack Tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Investigating",
+   "added_at": "2027-01-02T19:00:00+11:00",
+   "updated_at": "2027-01-02T19:00:00+11:00"
+  },
+  {
+   "id": "2027-01-01-summ-crypto-tax-calculator",
+   "disclosed": "2027-01-01",
+   "org": "Summ (formerly Crypto Tax Calculator) – customer contact records via third party",
+   "sector": "Fintech (Australian crypto tax software)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Summ customers (number not disclosed)",
+   "data_exposed": "Customer contact records were accessed through a third-party platform, including emails and card brands and expiry dates. Crypto users are a favoured phishing target.",
+   "action": "Summ users: expect convincing phishing about your crypto tax report or exchange connections – never share private keys or write-access API keys, rotate your Summ password, and remove any exchange API keys you no longer need.",
+   "source_name": "Assured Australian Breach and Attack Tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Confirmed",
+   "added_at": "2027-01-02T19:00:00+11:00",
+   "updated_at": "2027-01-02T19:00:00+11:00"
+  },
   {
    "affected": 4300,
    "added_at": "2027-01-01T16:30:00+11:00",
@@ -17,6 +49,22 @@
    "source_name": "1News / SMH",
    "source_url": "https://1news.co.nz/2027/01/01/chemist-warehouse-website-offline-after-records-accessed",
    "status": "Confirmed"
+  },
+  {
+   "id": "2026-12-31-plaud-ai-recorder",
+   "disclosed": "2026-12-31",
+   "org": "Plaud AI voice recorder – recordings, transcripts and summaries accessed",
+   "sector": "SaaS (global; used by Australians)",
+   "severity": "Medium",
+   "affected": null,
+   "affected_note": "Some Plaud customer workspaces, including Australian users (number not disclosed)",
+   "data_exposed": "Plaud found on 15 Dec 2026, and told customers from 31 Dec, that an intruder accessed some recordings, transcripts and AI summaries in customer workspaces. It says devices and the service were not compromised and it has found no misuse, but has not said whether recordings were copied or how long access lasted. Recordings can hold confidential business conversations and details of people who aren't Plaud users.",
+   "action": "Businesses whose staff record meetings with Plaud: check whether you got an impact email, treat affected recordings as potentially exposed, and review whether confidential client meetings should be recorded to a cloud service at all.",
+   "source_name": "iTWire / Gizmo Times",
+   "source_url": "https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027",
+   "status": "Confirmed",
+   "added_at": "2027-01-02T19:00:00+11:00",
+   "updated_at": "2027-01-02T19:00:00+11:00"
   },
   {
    "affected": null,
@@ -65,6 +113,22 @@
    "status": "Confirmed",
    "added_at": "2026-12-31T12:00:00+11:00",
    "updated_at": "2026-12-31T12:00:00+11:00"
+  },
+  {
+   "id": "2026-12-31-energy-queensland-recruitment-provider",
+   "disclosed": "2026-12-31",
+   "org": "Energy Queensland – recruitment provider incident",
+   "sector": "Energy & utilities (Qld Government)",
+   "severity": "Low",
+   "affected": null,
+   "affected_note": "Energy Queensland job applicants and staff (not yet known)",
+   "data_exposed": "A recruitment provider's network showed suspicious activity; Energy Queensland is waiting to learn whether employee or applicant data was affected. Separate from its December metering-portal incident.",
+   "action": "Recent Energy Queensland, Energex or Ergon job applicants: be wary of job-offer or onboarding emails asking for ID, TFN or bank details.",
+   "source_name": "Assured Australian Breach and Attack Tracker",
+   "source_url": "https://assured.au/insights/australian-breach-tracker/",
+   "status": "Investigating",
+   "added_at": "2027-01-02T19:00:00+11:00",
+   "updated_at": "2027-01-02T19:00:00+11:00"
   },
   {
    "id": "2026-12-31-commsec-au10tix",
